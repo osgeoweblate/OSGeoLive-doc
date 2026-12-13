@@ -1,5 +1,9 @@
 #!/bin/bash
 
+SCRIPT_DIR=$(CDPATH= cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)
+REPO_ROOT=$(dirname -- "${SCRIPT_DIR}")
+OUTPUT_FILE="${REPO_ROOT}/menuselections.conf"
+
 DEFAULT_OSGEOLIVE_DIR="${HOME}/osgeolive/OSGeoLive"
 
 OSGEOLIVE_DIR="${1:-${DEFAULT_OSGEOLIVE_DIR}}"
@@ -16,8 +20,10 @@ if [ ! -f bin/install_icons_and_menus.sh ]; then
 fi
 
 MENUITEMS_FILE=$(mktemp "${TMPDIR:-/tmp}/osgeolive-menuitems.XXXXXX")
-trap 'rm -f -- "${MENUITEMS_FILE}"' EXIT
+MENUSELECTIONS_TMP=$(mktemp "${OUTPUT_FILE}.XXXXXX")
+trap 'rm -f -- "${MENUITEMS_FILE}" "${MENUSELECTIONS_TMP}"' EXIT
 
+{
 perl -ne 'print if /^DESKTOP_APPS=/ ... /###/' bin/install_icons_and_menus.sh | grep -v '#' > "${MENUITEMS_FILE}"
 source "${MENUITEMS_FILE}"
 
@@ -226,6 +232,14 @@ for APP in $DB_APPS ; do
   done
 done
 IFS=$' \t\n'
+} > "${MENUSELECTIONS_TMP}"
 
 
 popd > /dev/null || exit 1
+if [ -e "${OUTPUT_FILE}" ]; then
+  chmod --reference="${OUTPUT_FILE}" "${MENUSELECTIONS_TMP}" 2>/dev/null || chmod 644 "${MENUSELECTIONS_TMP}"
+else
+  chmod 644 "${MENUSELECTIONS_TMP}"
+fi
+mv -- "${MENUSELECTIONS_TMP}" "${OUTPUT_FILE}"
+echo "Wrote ${OUTPUT_FILE}"
