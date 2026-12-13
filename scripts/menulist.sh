@@ -6,9 +6,23 @@ OUTPUT_FILE="${REPO_ROOT}/menuselections.conf"
 
 DEFAULT_OSGEOLIVE_DIR="${HOME}/osgeolive/OSGeoLive"
 
+usage() {
+  echo "Usage: bash scripts/menulist.sh [OSGEOLIVE_DIR]"
+  echo
+  echo "Generate menuselections.conf from an OSGeoLive checkout."
+  echo "OSGEOLIVE_DIR defaults to ${DEFAULT_OSGEOLIVE_DIR}."
+  echo "The output is written to ${OUTPUT_FILE}."
+}
+
+if [ "${1:-}" = "-h" ] || [ "${1:-}" = "--help" ]; then
+  usage
+  exit 0
+fi
+
 OSGEOLIVE_DIR="${1:-${DEFAULT_OSGEOLIVE_DIR}}"
 if ! pushd "${OSGEOLIVE_DIR}" > /dev/null 2>&1; then
   echo "Error: OSGeoLive checkout not found: ${OSGEOLIVE_DIR}" >&2
+  usage >&2
   exit 1
 fi
 OSGEOLIVE_DIR=$(pwd -P)
@@ -16,6 +30,7 @@ OSGEOLIVE_DIR=$(pwd -P)
 if [ ! -f bin/install_icons_and_menus.sh ]; then
   echo "Error: ${OSGEOLIVE_DIR} does not look like an OSGeoLive checkout" >&2
   echo "Expected: ${OSGEOLIVE_DIR}/bin/install_icons_and_menus.sh" >&2
+  usage >&2
   exit 1
 fi
 
