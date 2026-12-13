@@ -141,3 +141,23 @@ Menu options:
 - `q` quits
 
 The default title is `{slug} for {project}` and the default project is `OSGeoLive-doc v<major>` from `CMakeLists.txt`. Turn dry-run OFF with `t` before using `c` to actually create issues. Use `scripts/create_labels.py` first if some labels are missing.
+
+## `check_menuselections.py`
+
+Compares `|menu_...|` substitutions used by the docs with the names defined in `menuselections.conf`. It never changes any file.
+
+- scans `doc/**/*.rst`
+- lists names defined in `menuselections.conf` but not used by the docs
+- lists names used by the docs but not defined in `menuselections.conf`
+- prints `(none)` for an empty list
+- ignores placeholders that only appear in template files such as `_template_quickstart.rst`
+- warns about names defined more than once
+- exits with code `1` when a real menu name used by the docs is not defined
+
+Usage (from the repository root):
+
+```bash
+python3 scripts/check_menuselections.py
+python3 scripts/check_menuselections.py --conf /path/to/menuselections.conf
+python3 scripts/check_menuselections.py --strict   # also report template placeholders
+```
