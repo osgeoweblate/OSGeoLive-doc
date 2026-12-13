@@ -15,8 +15,11 @@ if [ ! -f bin/install_icons_and_menus.sh ]; then
   exit 1
 fi
 
-perl -ne 'print if /^DESKTOP_APPS=/ ... /###/' bin/install_icons_and_menus.sh | grep -v '#' > menuitems.txt
-source "menuitems.txt"
+MENUITEMS_FILE=$(mktemp "${TMPDIR:-/tmp}/osgeolive-menuitems.XXXXXX")
+trap 'rm -f -- "${MENUITEMS_FILE}"' EXIT
+
+perl -ne 'print if /^DESKTOP_APPS=/ ... /###/' bin/install_icons_and_menus.sh | grep -v '#' > "${MENUITEMS_FILE}"
+source "${MENUITEMS_FILE}"
 
 function get_name {
   VALUE="$(git grep -A 10  '^\[Desktop Entry' $1  | grep '\-Name' | awk -F"-Name=" '{print $2}')"
