@@ -1,8 +1,13 @@
 #!/bin/bash
 
-DIR=$(git rev-parse --show-toplevel)
-pushd "${DIR}" > /dev/null || exit 1
+DEFAULT_OSGEOLIVE_DIR="${HOME}/osgeolive/OSGeoLive"
 
+OSGEOLIVE_DIR="${1:-${DEFAULT_OSGEOLIVE_DIR}}"
+if ! pushd "${OSGEOLIVE_DIR}" > /dev/null 2>&1; then
+  echo "Error: OSGeoLive checkout not found: ${OSGEOLIVE_DIR}" >&2
+  exit 1
+fi
+OSGEOLIVE_DIR=$(pwd -P)
 
 perl -ne 'print if /^DESKTOP_APPS=/ ... /###/' bin/install_icons_and_menus.sh | grep -v '#' > menuitems.txt
 source "menuitems.txt"
