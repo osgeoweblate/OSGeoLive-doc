@@ -9,6 +9,12 @@ if ! pushd "${OSGEOLIVE_DIR}" > /dev/null 2>&1; then
 fi
 OSGEOLIVE_DIR=$(pwd -P)
 
+if [ ! -f bin/install_icons_and_menus.sh ]; then
+  echo "Error: ${OSGEOLIVE_DIR} does not look like an OSGeoLive checkout" >&2
+  echo "Expected: ${OSGEOLIVE_DIR}/bin/install_icons_and_menus.sh" >&2
+  exit 1
+fi
+
 perl -ne 'print if /^DESKTOP_APPS=/ ... /###/' bin/install_icons_and_menus.sh | grep -v '#' > menuitems.txt
 source "menuitems.txt"
 
