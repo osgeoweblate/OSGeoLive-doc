@@ -139,8 +139,8 @@ for APP in $WEB_SERVICES ; do
         t="ETF --> $t" ;;
       geonetwork) MENU="$FILE-${t%% *}"
         t="GeoNetwork --> $t" ;;
-      52n)
-        MENU="$FILE${t:(-3)}-${t%% *}"
+      52nSOS)
+        MENU="$FILE-${t%% *}"
         t="52North --> $t" ;;
 
       deegree | re3gistry | ncWMS | pygeoapi | actinia)
