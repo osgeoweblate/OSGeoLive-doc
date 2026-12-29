@@ -4,24 +4,11 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 msgid ""
-msgstr ""
-"Project-Id-Version: OSGeoLive 17.0.0\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-02 14:41+0000\n"
-"Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
-"Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
-"gdal_quickstart/sv/>\n"
-"Language: sv\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+msgstr "Project-Id-Version: OSGeoLive 17.0.0\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2023-02-15 20:42-0600\nPO-Revision-Date: 2026-12-29 22:39+0000\nLast-Translator: Daniel Nylander <daniel@danielnylander.se>\nLanguage-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/gdal_quickstart/sv/>\nLanguage: sv\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/quickstart/gdal_quickstart.rst:21
 msgid "GDAL/OGR Quickstart"
-msgstr "GDAL/OGR Snabbstart"
+msgstr "Snabbstart för GDAL/OGR"
 
 #: ../../build/doc/quickstart/gdal_quickstart.rst:24
 msgid "This Quick Start is divided into two parts: GDAL (raster data) and OGR (vector data)."
@@ -43,7 +30,7 @@ msgstr "Utforska dina bilddata med gdalinfo"
 
 #: ../../build/doc/quickstart/gdal_quickstart.rst:31
 msgid "Format translations with gdal_translate"
-msgstr "Formatera översättningar med gdal_translate"
+msgstr "Konvertera format med gdal_translate"
 
 #: ../../build/doc/quickstart/gdal_quickstart.rst:32
 msgid "Reproject your data with gdalwarp"
@@ -55,7 +42,7 @@ msgstr "Mosaikera dina data med gdal_warp eller gdal_merge.py"
 
 #: ../../build/doc/quickstart/gdal_quickstart.rst:34
 msgid "Build a shapefile as a raster tileindex with gdaltindex"
-msgstr "Skapa en shapefil som ett raster tileindex med gdaltindex"
+msgstr "Skapa en shapefil som plattindex för raster med gdaltindex"
 
 #: ../../build/doc/quickstart/gdal_quickstart.rst:39
 msgid "OGR"
@@ -167,10 +154,7 @@ msgstr "Översättning"
 
 #: ../../build/doc/quickstart/gdal_quickstart.rst:135
 msgid "Translations are accomplished with the gdal_translate command. The default output format is GeoTIFF. The `-of` flag is used to select an output format and the -co flag is used to specify a creation option:"
-msgstr ""
-"Översättningar görs med kommandot gdal_translate. Standardformatet för "
-"utdata är GeoTIFF. Flaggan `-of` används för att välja ett utdataformat och "
-"flaggan -co används för att ange ett skapandealternativ:"
+msgstr "Formatkonvertering görs med kommandot gdal_translate. Standardformatet för utdata är GeoTIFF. Flaggan `-of` väljer utdataformat och flaggan -co anger ett alternativ för att skapa filen:"
 
 #: ../../build/doc/quickstart/gdal_quickstart.rst:143
 msgid "The `-ot` switch can be used to alter the output data type."
@@ -215,9 +199,7 @@ msgstr "Raster tileindex med gdaltindex"
 
 #: ../../build/doc/quickstart/gdal_quickstart.rst:181
 msgid "You can build a shapefile as a raster tileindex. For every image a polygon is generated with the bounds of the extent of the polygon and the path to the file."
-msgstr ""
-"Du kan bygga en shapefil som ett rastertileindex. För varje bild genereras "
-"en polygon med gränserna för polygonens utbredning och sökvägen till filen."
+msgstr "Du kan skapa ett plattindex för raster som en shapefil. För varje bild skapas en polygon som anger dess utbredning och sökvägen till filen."
 
 #: ../../build/doc/quickstart/gdal_quickstart.rst:189
 msgid "Have a look at your output shapefile with QGIS and ogrinfo (you will learn more about ogrinfo later in this tutorial)"
@@ -315,10 +297,7 @@ msgstr "Använd ogr2ogr för att konvertera data mellan filformat"
 
 #: ../../build/doc/quickstart/gdal_quickstart.rst:422
 msgid "You can use ogr2ogr to converts simple features data between file formats. You can use `--formats` to get the list of the supported formats with read/write information."
-msgstr ""
-"Du kan använda ogr2ogr för att konvertera enkla funktionsdata mellan "
-"filformat. Du kan använda `--formats` för att få en lista över de format som "
-"stöds med läs-/skrivinformation."
+msgstr "Du kan använda ogr2ogr för att konvertera data med enkla geografiska objekt mellan filformat. Med `--formats` får du en lista över format som stöds, med information om läs- och skrivstöd."
 
 #: ../../build/doc/quickstart/gdal_quickstart.rst:426
 msgid "Convert the countries to GML."
@@ -401,9 +380,9 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

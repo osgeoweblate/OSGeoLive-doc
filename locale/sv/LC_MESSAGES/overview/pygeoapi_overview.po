@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-04 09:45+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "pygeoapi_overview/sv/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/overview/pygeoapi_overview.rst:18
 msgid "pygeoapi"
@@ -38,15 +38,16 @@ msgid ""
 "RESTful OGC API endpoint using OpenAPI, GeoJSON, and HTML. pygeoapi is `open"
 " source <https://opensource.org>`_ and released under an `MIT`_ license."
 msgstr ""
-"`pygeoapi`_ är en `Python`_-serverimplementering av OGC API-sviten med "
-"standarder. Projektet uppstod som en del av nästa generations `OGC API`_-"
-"insatser 2018 och ger organisationer möjlighet att distribuera en RESTful "
-"OGC API-slutpunkt med OpenAPI, GeoJSON och HTML. pygeoapi är `öppen källkod "
-"<https://opensource.org>`_ och släpps under en `MIT`_-licens."
+"`pygeoapi`_ är en serverimplementering i `Python`_ av OGC:s familj av API-"
+"standarder. Projektet uppstod 2018 som en del av arbetet med nästa "
+"generations `OGC API`_ och gör det möjligt för organisationer att driftsätta "
+"en RESTful OGC API-slutpunkt med OpenAPI, GeoJSON och HTML. pygeoapi är "
+"programvara med `öppen källkod <https://opensource.org>`_ och ges ut under "
+"en `MIT`_-licens."
 
 #: ../../build/doc/overview/pygeoapi_overview.rstNone
 msgid "pygeoapi screenshot"
-msgstr "pygeoapi skärmdump"
+msgstr "Skärmbild av pygeoapi"
 
 #: ../../build/doc/overview/pygeoapi_overview.rst:33
 msgid "Core Features"
@@ -54,7 +55,7 @@ msgstr "Kärnfunktioner"
 
 #: ../../build/doc/overview/pygeoapi_overview.rst:35
 msgid "out of the box modern OGC API server"
-msgstr "en modern OGC API-server som levereras direkt ur lådan"
+msgstr "Modern OGC API-server som fungerar direkt utan extra konfiguration"
 
 #: ../../build/doc/overview/pygeoapi_overview.rst:36
 msgid "certified OGC Compliant and Reference Implementation"
@@ -75,8 +76,8 @@ msgid ""
 "out of the box data provider plugins for rasterio, GDAL/OGR, Elasticsearch, "
 "PostgreSQL/PostGIS"
 msgstr ""
-"out of the box dataleverantör plugins för rasterio, GDAL /OGR, "
-"Elasticsearch, PostgreSQL / PostGIS"
+"Medföljande insticksmoduler för datakällor i rasterio, GDAL/OGR, "
+"Elasticsearch och PostgreSQL/PostGIS"
 
 #: ../../build/doc/overview/pygeoapi_overview.rst:39
 msgid "easy to use OpenAPI / Swagger documentation for developers"
@@ -110,8 +111,8 @@ msgid ""
 "flexible: built on a robust plugin framework to build custom data "
 "connections, formats and processes"
 msgstr ""
-"flexibel: bygger på ett robust plugin-ramverk för att skapa anpassade "
-"datakopplingar, format och processer"
+"Flexibel: bygger på ett robust ramverk för insticksmoduler för att skapa "
+"anpassade datakopplingar, format och processer"
 
 #: ../../build/doc/overview/pygeoapi_overview.rst:46
 msgid ""
@@ -136,7 +137,7 @@ msgstr "Implementering: implementerar standard (bra)"
 
 #: ../../build/doc/overview/pygeoapi_overview.rst:55
 msgid "Compliant: conforms to OGC compliance requirements (great)"
-msgstr "Compliant: uppfyller OGC:s krav på efterlevnad (bra)"
+msgstr "Kompatibel: uppfyller OGC:s krav (bra)"
 
 #: ../../build/doc/overview/pygeoapi_overview.rst:56
 msgid ""
@@ -157,7 +158,7 @@ msgstr "`OGC API - Features`_"
 
 #: ../../build/doc/overview/pygeoapi_overview.rst:1
 msgid "Reference Implementation"
-msgstr "Referens Implementering"
+msgstr "Referensimplementering"
 
 #: ../../build/doc/overview/pygeoapi_overview.rst:1
 msgid "`OGC API - Coverages`_"
@@ -238,8 +239,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

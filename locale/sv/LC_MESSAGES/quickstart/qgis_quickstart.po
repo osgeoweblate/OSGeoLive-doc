@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-01-21 20:28+0000\n"
-"PO-Revision-Date: 2025-06-13 19:39+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "qgis_quickstart/sv/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/quickstart/qgis_quickstart.rst:36
 msgid "QGIS Quickstart"
@@ -26,8 +26,8 @@ msgstr "Snabbstart för QGIS"
 #: ../../build/doc/quickstart/qgis_quickstart.rst:38
 msgid "QGIS is a user-friendly Desktop GIS client which lets you visualize, manage, edit, analyse data and compose printable maps."
 msgstr ""
-"QGIS är en användarvänlig Desktop GIS-klient som låter dig visualisera, "
-"hantera, redigera, analysera data och skapa utskrivbara kartor."
+"QGIS är en användarvänlig GIS-klient för datorn som låter dig visualisera, "
+"hantera, redigera och analysera data samt skapa kartor för utskrift."
 
 #: ../../build/doc/quickstart/qgis_quickstart.rst:43
 msgid "Contents"
@@ -69,8 +69,8 @@ msgstr ""
 #: ../../build/doc/quickstart/qgis_quickstart.rst:59
 msgid "[3] Browser Panel: A spatial file browser allowing drag and drop content into the map frame."
 msgstr ""
-"[3] Panel för webbläsare: En spatial filbläddrare som gör det möjligt att "
-"dra och släppa innehåll i kartramen."
+"[3] Utforskarpanel: En filutforskare för geografiska data där du kan dra och "
+"släppa innehåll i kartrutan."
 
 #: ../../build/doc/quickstart/qgis_quickstart.rst:60
 msgid "[4] Layer Panel: Controls the map layers, their order, and visibility."
@@ -93,7 +93,7 @@ msgstr ""
 
 #: ../../build/doc/quickstart/qgis_quickstart.rst:0
 msgid "QGIS new project"
-msgstr "QGIS nytt projekt"
+msgstr "Nytt QGIS-projekt"
 
 #: ../../build/doc/quickstart/qgis_quickstart.rst:72
 msgid "Let's start by adding a vector layer to the map. Layers can be added to QGIS using the browser panel, located on the left of the screen."
@@ -104,7 +104,7 @@ msgstr ""
 #: ../../build/doc/quickstart/qgis_quickstart.rst:74
 #: ../../build/doc/quickstart/qgis_quickstart.rst:92
 msgid "Go the browser panel on the left of the screen."
-msgstr "Gå till webbläsarpanelen till vänster på skärmen."
+msgstr "Gå till utforskarpanelen till vänster på skärmen."
 
 #: ../../build/doc/quickstart/qgis_quickstart.rst:75
 #: ../../build/doc/quickstart/qgis_quickstart.rst:93
@@ -118,11 +118,11 @@ msgstr "Välj \"ne_10m_admin_0_countries.shp\"."
 #: ../../build/doc/quickstart/qgis_quickstart.rst:77
 #: ../../build/doc/quickstart/qgis_quickstart.rst:95
 msgid "Drag the layer from the browser panel and drop it in the map frame."
-msgstr "Dra lagret från webbläsarpanelen och släpp det i kartramen."
+msgstr "Dra lagret från utforskarpanelen och släpp det i kartrutan."
 
 #: ../../build/doc/quickstart/qgis_quickstart.rst:0
 msgid "QGIS browser add vector layer"
-msgstr "Lägg till vektorlager i QGIS-webbläsaren"
+msgstr "Lägg till vektorlager i QGIS-utforskaren"
 
 #: ../../build/doc/quickstart/qgis_quickstart.rst:83
 msgid "Once the layer has been dragged onto the map frame, you will see a layer showing countries."
@@ -142,7 +142,7 @@ msgstr "Välj \"HYP_50M_SR_W.tif\"."
 
 #: ../../build/doc/quickstart/qgis_quickstart.rst:None
 msgid "QGIS browser add raster layer"
-msgstr "Lägg till rasterlager i QGIS-webbläsaren"
+msgstr "Lägg till rasterlager i QGIS-utforskaren"
 
 #: ../../build/doc/quickstart/qgis_quickstart.rst:101
 msgid "Once the layer has been dragged onto the map frame, you will see a raster layer showing land cover and bathymetry."
@@ -166,7 +166,7 @@ msgstr "Välj :menuselection:`Projekt --> Spara`."
 
 #: ../../build/doc/quickstart/qgis_quickstart.rst:0
 msgid "QGIS save"
-msgstr "QGIS spara"
+msgstr "Spara i QGIS"
 
 #: ../../build/doc/quickstart/qgis_quickstart.rst:117
 msgid "Make the location to save the project '/home/user/desktop'."
@@ -194,7 +194,7 @@ msgstr ""
 
 #: ../../build/doc/quickstart/qgis_quickstart.rst:None
 msgid "QGIS saved project"
-msgstr "QGIS sparat projekt"
+msgstr "Sparat QGIS-projekt"
 
 #: ../../build/doc/quickstart/qgis_quickstart.rst:134
 msgid "Open an existing project"
@@ -249,7 +249,7 @@ msgstr ""
 
 #: ../../build/doc/quickstart/qgis_quickstart.rst:None
 msgid "QGIS Open project result"
-msgstr "QGIS Open projektresultat"
+msgstr "Resultat när ett QGIS-projekt öppnas"
 
 #: ../../build/doc/quickstart/qgis_quickstart.rst:160
 msgid "Layers can be turned on or off by clicking the checkbox next to the layer name in the layers panel. When a layer is turned on in the layer panel, the map frame will be updated to display the layer. A close up of the layer panel is shown below."
@@ -287,7 +287,7 @@ msgstr ""
 
 #: ../../build/doc/quickstart/qgis_quickstart.rst:None
 msgid "QGIS result of layer visibility changes"
-msgstr "QGIS-resultat av ändringar i lagerens synlighet"
+msgstr "Resultat av ändrad lagersynlighet i QGIS"
 
 #: ../../build/doc/quickstart/qgis_quickstart.rst:181
 msgid "In addition to controlling layer visibility, we can also change the order in which layers are drawn in the layer panel. This is done by selecting a layer in the layer panel and dragging it up or down the list. The order that the layers appear in the layer list is the order which they will draw on in the map frame."
@@ -426,13 +426,13 @@ msgstr "Styla dina lager"
 #: ../../build/doc/quickstart/qgis_quickstart.rst:238
 msgid "Layers can be styled in QGIS using the style dock. The style dock is not visible by default, but easily accessible via a button at the top of the layer panel as shown below."
 msgstr ""
-"Lager kan utformas i QGIS med hjälp av stildockan. Stildockan är inte synlig "
-"som standard, men är lättåtkomlig via en knapp högst upp i lagerpanelen "
-"enligt bilden nedan."
+"Lager kan utformas i QGIS med hjälp av stilpanelen. Stilpanelen är inte "
+"synlig som standard, men är lättåtkomlig via en knapp högst upp i "
+"lagerpanelen enligt bilden nedan."
 
 #: ../../build/doc/quickstart/qgis_quickstart.rst:None
 msgid "QGIS style dock"
-msgstr "Docka med QGIS-stil"
+msgstr "Stilpanel i QGIS"
 
 #: ../../build/doc/quickstart/qgis_quickstart.rst:245
 msgid "The above button acts as a toggle so the style dock can be easily hidden from view by clicking the same button again. When the style dock is enabled it will appear on the right-hand side of the screen ready to style the active layer highlighted in the layer panel."
@@ -450,12 +450,12 @@ msgstr ""
 
 #: ../../build/doc/quickstart/qgis_quickstart.rst:None
 msgid "QGIS style dock layer"
-msgstr "Dockningslager i QGIS-stil"
+msgstr "Lager i QGIS stilpanel"
 
 #: ../../build/doc/quickstart/qgis_quickstart.rst:255
 msgid "With the style dock now open, we can modify the colour and the width of the lines in the 'ne_10m_rivers_lakes_centrelines' layer. Let’s try modifying the colour first."
 msgstr ""
-"När stildockan nu är öppen kan vi ändra färgen och bredden på linjerna i "
+"När stilpanelen nu är öppen kan vi ändra färgen och bredden på linjerna i "
 "lagret \"ne_10m_rivers_lakes_centrelines\". Låt oss prova att ändra färgen "
 "först."
 
@@ -467,7 +467,7 @@ msgstr ""
 
 #: ../../build/doc/quickstart/qgis_quickstart.rst:0
 msgid "QGIS style dock color"
-msgstr "QGIS-stil för dockningsfärg"
+msgstr "Färg i QGIS stilpanel"
 
 #: ../../build/doc/quickstart/qgis_quickstart.rst:264
 msgid "In the 'Select Color' palette, move the cross-hair to your preferred colour."
@@ -485,7 +485,7 @@ msgstr ""
 
 #: ../../build/doc/quickstart/qgis_quickstart.rst:0
 msgid "QGIS style return"
-msgstr "Retur av QGIS-stil"
+msgstr "Tillbaka till stilförhandsgranskningen i QGIS"
 
 #: ../../build/doc/quickstart/qgis_quickstart.rst:276
 msgid "The symbol preview will be updated with the new colour, and so will the layer in the map frame."
@@ -495,13 +495,13 @@ msgstr ""
 
 #: ../../build/doc/quickstart/qgis_quickstart.rst:0
 msgid "QGIS style result"
-msgstr "Resultat i QGIS-stil"
+msgstr "Resultat av stiländringen i QGIS"
 
 #: ../../build/doc/quickstart/qgis_quickstart.rst:282
 msgid "In the style dock, we can also modify the size of the map features. To modify the thickness of the lines follow these steps:"
 msgstr ""
-"I stildockan kan vi också ändra storleken på kartfunktionerna. Följ dessa "
-"steg för att ändra linjernas tjocklek:"
+"I stilpanelen kan vi också ändra storleken på kartobjekten. Följ dessa steg "
+"för att ändra linjernas tjocklek:"
 
 #: ../../build/doc/quickstart/qgis_quickstart.rst:285
 msgid "Make sure that the 'ne_10m_rivers_lakes_centrelines' is selected at the top of the style panel."
@@ -515,7 +515,7 @@ msgstr "I stilpanelen anger du värdet \"0,5\" i inmatningen \"width\"."
 
 #: ../../build/doc/quickstart/qgis_quickstart.rst:0
 msgid "QGIS style width"
-msgstr "Bredd på QGIS-stil"
+msgstr "Linjebredd i QGIS stilpanel"
 
 #: ../../build/doc/quickstart/qgis_quickstart.rst:292
 msgid "Notice the line in the symbol preview increase in width, and so do the lines that are in the map frame."
@@ -571,9 +571,9 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

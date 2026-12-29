@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-16 19:00+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "osm_quickstart/sv/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/quickstart/osm_quickstart.rst:21
 msgid "OpenStreetMap Quickstart"
@@ -192,7 +192,7 @@ msgstr "Dubbelklicka på ikonen `QGIS`."
 
 #: ../../build/doc/quickstart/osm_quickstart.rst:115
 msgid "Go the browser panel on the left of the screen."
-msgstr "Gå till webbläsarpanelen till vänster på skärmen."
+msgstr "Gå till utforskarpanelen till vänster på skärmen."
 
 #: ../../build/doc/quickstart/osm_quickstart.rst:116
 msgid "Navigate to `PostGIS` and then to the database `osm_local`. You will find the data in the schema `public`."
@@ -335,9 +335,9 @@ msgstr ""
 #: ../../build/doc/quickstart/osm_quickstart.rst:184
 msgid "**.osm.bz2** contains raw OSM XML files `.osm`, `osm2pgsql`_ works well with them, find out more about working with them here https://wiki.openstreetmap.org/wiki/OSM_XML"
 msgstr ""
-"**.osm.bz2** innehåller råa OSM XML-filer `.osm`, `osm2pgsql`_ fungerar bra "
-"med dem, ta reda på mer om hur du arbetar med dem här https://wiki."
-"openstreetmap.org/wiki/OSM_XML"
+"**.osm.bz2** innehåller råa OSM-XML-filer med ändelsen `.osm`. Verktyget "
+"`osm2pgsql`_ fungerar bra med dem. Läs mer om hur du arbetar med dem här: "
+"https://wiki.openstreetmap.org/wiki/OSM_XML"
 
 #: ../../build/doc/quickstart/osm_quickstart.rst:188
 msgid "Overpass turbo"
@@ -360,8 +360,8 @@ msgstr "Öppna https://overpass-turbo.eu/"
 #: ../../build/doc/quickstart/osm_quickstart.rst:196
 msgid "Click on the button `Wizard` and paste the query to the search column `amenity=pub in \"Buenos Aires\"`"
 msgstr ""
-"Klicka på knappen `Wizard` och klistra in frågan i sökkolumnen `amenity=pub "
-"i \"Buenos Aires\"`"
+"Klicka på knappen `Wizard` och klistra in frågan i sökfältet `amenity=pub in "
+"\"Buenos Aires\"`"
 
 #: ../../build/doc/quickstart/osm_quickstart.rst:197
 msgid "Then click the button `build and run query`"
@@ -411,9 +411,9 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

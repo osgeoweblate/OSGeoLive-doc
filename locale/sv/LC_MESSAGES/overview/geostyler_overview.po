@@ -7,20 +7,7 @@
 # Anne Ylinen, 2020
 # 
 msgid ""
-msgstr ""
-"Project-Id-Version: OSGeoLive 17.0.0\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-16 19:00+0000\n"
-"Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
-"Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
-"geostyler_overview/sv/>\n"
-"Language: sv\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+msgstr "Project-Id-Version: OSGeoLive 17.0.0\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2023-02-15 20:42-0600\nPO-Revision-Date: 2026-12-29 22:39+0000\nLast-Translator: Daniel Nylander <daniel@danielnylander.se>\nLanguage-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/geostyler_overview/sv/>\nLanguage: sv\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/overview/geostyler_overview.rst:18
 msgid "GeoStyler"
@@ -32,12 +19,7 @@ msgid ""
 "maps with the help of a Graphical User Interface. The goal of GeoStyler is a"
 " universally applicable GUI that works with any given style format; be it "
 "SLD, QML, OpenLayers, etc."
-msgstr ""
-"GeoStyler är ett JavaScript-bibliotek med öppen källkod som gör det möjligt "
-"för användare att utforma kartor med hjälp av ett grafiskt "
-"användargränssnitt. Målet med GeoStyler är ett universellt tillämpligt GUI "
-"som fungerar med alla givna stilformat; vare sig det är SLD, QML, "
-"OpenLayers, etc."
+msgstr "GeoStyler är ett JavaScript-bibliotek med öppen källkod som låter användare stilsätta kartor via ett grafiskt gränssnitt. Målet är ett allmänt användbart gränssnitt som fungerar med olika stilformat, till exempel SLD, QML och OpenLayers."
 
 #: ../../build/doc/overview/geostyler_overview.rst:23
 msgid ""
@@ -48,15 +30,7 @@ msgid ""
 "already do the work for you. These include, among many others, Symbolizer "
 "Editors, RuleTables and a fully-fledged StyleEditor including filters and "
 "scale denominators."
-msgstr ""
-"GeoStyler tillhandahåller en uppsättning grafiska gränssnittskomponenter för "
-"kartstyling. Precis som i ett modulärt byggblockssystem kan alla komponenter "
-"staplas på varandra för att skapa ett snyggt användargränssnitt för dina "
-"webbapplikationer. För att förenkla installationen tillhandahåller vi också "
-"några komponenter på hög nivå (baserade på våra byggstenar) som redan gör "
-"jobbet åt dig. Dessa inkluderar, bland många andra, Symbolizer Editors, "
-"RuleTables och en fullfjädrad StyleEditor inklusive filter och "
-"skalnominatorer."
+msgstr "GeoStyler har en uppsättning gränssnittskomponenter för stilsättning av kartor. Komponenterna kan kombineras som byggblock för att skapa ett gränssnitt till en webbapplikation. För att förenkla uppsättningen finns även mer övergripande komponenter som bygger på dessa block, bland annat Symbolizer Editors, RuleTables och en komplett StyleEditor med filter och skalnämnare."
 
 #: ../../build/doc/overview/geostyler_overview.rst:28
 msgid ""
@@ -70,20 +44,11 @@ msgid ""
 "look at the data to be styled, we can connect to several datasources like "
 "WFS, Shapefiles and GeoJSON files. We plan on developing a data reader for "
 "the Geopackage format."
-msgstr ""
-"GeoStyler möjliggör dessutom översättning mellan flera stylingformat, t.ex. "
-"SLD, OpenLayers, QGIS, Mapbox. Eftersom vi följer konceptet med mikropaket "
-"kan dessa översättare (vi kallar dem parsers) användas som fristående "
-"bibliotek, utan att behöva inkludera UI-komponenterna som ett beroende. För "
-"närvarande har vi parsers för SLD, QGIS-styles, Mapbox-stilar, OpenLayers-"
-"stilar och Mapfiles. Ta en titt på implementeringar av StyleParser. Eftersom "
-"attributiv styling av geodata är enklare när du kan titta på de data som ska "
-"stylas, kan vi ansluta till flera datakällor som WFS, Shapefiles och GeoJSON-"
-"filer. Vi planerar att utveckla en dataläsare för Geopackage-formatet."
+msgstr "GeoStyler kan också konvertera mellan flera stilformat, bland annat SLD, OpenLayers, QGIS och Mapbox. Konverterarna, som vi kallar parsrar, är små paket som kan användas som fristående bibliotek utan beroende av gränssnittskomponenterna. Det finns parsrar för SLD, QGIS-stilar, Mapbox-stilar, OpenLayers-stilar och Mapfiles. Se implementationerna av StyleParser. Det är enklare att stilsätta geodata efter attribut om du kan se de data som ska stilsättas. Därför kan vi ansluta till datakällor som WFS, shapefiler och GeoJSON-filer. Vi planerar att utveckla en dataläsare för GeoPackage-formatet."
 
 #: ../../build/doc/overview/geostyler_overview.rstNone
 msgid "geostyler screenshot"
-msgstr "geostyler skärmdump"
+msgstr "Skärmbild av GeoStyler"
 
 #: ../../build/doc/overview/geostyler_overview.rst:42
 msgid "Core Features"
@@ -91,7 +56,7 @@ msgstr "Kärnfunktioner"
 
 #: ../../build/doc/overview/geostyler_overview.rst:43
 msgid "Generic - not bound to one format only"
-msgstr "Generisk - inte bunden till endast ett format"
+msgstr "Generellt gränssnitt som stöder flera format"
 
 #: ../../build/doc/overview/geostyler_overview.rst:44
 msgid "Supports common formats (e.g. SLD, QGIS) already out of the box"
@@ -107,19 +72,17 @@ msgstr ""
 
 #: ../../build/doc/overview/geostyler_overview.rst:46
 msgid "Has a GUI - but you are not required to use it"
-msgstr "Har ett GUI - men du behöver inte använda det"
+msgstr "Har ett grafiskt gränssnitt som är frivilligt att använda"
 
 #: ../../build/doc/overview/geostyler_overview.rst:47
 msgid "Extensible - you're invited to build your own data readers or parsers"
-msgstr "Utökningsbar - du kan bygga dina egna dataläsare eller parsers"
+msgstr "Kan utökas med egna dataläsare eller parsrar"
 
 #: ../../build/doc/overview/geostyler_overview.rst:48
 msgid ""
 "Continues to grow - we are planning new features (like a commandline "
 "interface, more parsers etc.) and small improvements"
-msgstr ""
-"Fortsätter att växa - vi planerar nya funktioner (t.ex. ett "
-"kommandoradsgränssnitt, fler parsers etc.) och små förbättringar"
+msgstr "Vi planerar nya funktioner, till exempel ett kommandoradsgränssnitt och fler parsrar, samt mindre förbättringar"
 
 #: ../../build/doc/overview/geostyler_overview.rst:51
 msgid "Implemented Standards"
@@ -171,7 +134,7 @@ msgstr "**API-gränssnitt:** JavaScript"
 
 #: ../../build/doc/overview/geostyler_overview.rst:72
 msgid "**Support:** Issues on https://github.com/geostyler/geostyler"
-msgstr "**Support:** Frågor på https://github.com/geostyler/geostyler"
+msgstr "**Support:** Ärenden på https://github.com/geostyler/geostyler"
 
 #: ../../build/doc/overview/geostyler_overview.rst:74
 msgid ""
@@ -197,8 +160,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

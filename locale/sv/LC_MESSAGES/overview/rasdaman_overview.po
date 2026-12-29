@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-02 14:41+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "rasdaman_overview/sv/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/overview/rasdaman_overview.rst:19
 msgid "Rasdaman"
@@ -40,12 +40,13 @@ msgid ""
 "optimization. Cloud/cluster parallelization is accomplished in a secure, "
 "administrator-controlled way."
 msgstr ""
-"Rasdaman är ett Array Database System som tillhandahåller flexibla, snabba, "
-"skalbara geotjänster för flerdimensionella spatio-temporala sensorer, "
-"bilder, simuleringar och statistikdata med obegränsad volym. Ad-hoc-åtkomst, "
-"extraktion, aggregering samt remix och analys möjliggörs genom ett NewSQL-"
-"rasterfrågespråk med mycket effektiv optimering på serversidan. "
-"Parallellisering i moln/kluster sker på ett säkert, administratörsstyrt sätt."
+"Rasdaman är ett databassystem för flerdimensionella arrayer som "
+"tillhandahåller flexibla, snabba och skalbara geotjänster för obegränsade "
+"mängder flerdimensionella sensor-, bild-, simulerings- och statistikdata med "
+"rumslig och tidsmässig anknytning. Ett NewSQL-frågespråk för raster "
+"möjliggör ad hoc-åtkomst, extraktion, aggregering, omkombinering och analys "
+"med effektiv optimering på serversidan. Parallellisering i moln och kluster "
+"sker på ett säkert sätt under administratörens kontroll."
 
 #: ../../build/doc/overview/rasdaman_overview.rst:26
 msgid ""
@@ -74,7 +75,7 @@ msgstr ""
 
 #: ../../build/doc/overview/rasdaman_overview.rstNone
 msgid "rasdaman screenshot"
-msgstr "rasdaman skärmdump"
+msgstr "Skärmbild av rasdaman"
 
 #: ../../build/doc/overview/rasdaman_overview.rst:40
 msgid "Core Features"
@@ -82,7 +83,7 @@ msgstr "Kärnfunktioner"
 
 #: ../../build/doc/overview/rasdaman_overview.rst:42
 msgid "truly multi-dimensional - 1-D, 2-D, 3-D, 4-D, and beyond"
-msgstr "verkligen flerdimensionell - 1-D, 2-D, 3-D, 4-D och ännu mer"
+msgstr "flerdimensionell på riktigt – 1-D, 2-D, 3-D, 4-D och mer"
 
 #: ../../build/doc/overview/rasdaman_overview.rst:43
 msgid ""
@@ -94,14 +95,15 @@ msgstr ""
 
 #: ../../build/doc/overview/rasdaman_overview.rst:44
 msgid "spatial indexing and adaptive tiling for fast data access"
-msgstr "spatial indexering och adaptiv tiling för snabb dataåtkomst"
+msgstr ""
+"spatial indexering och adaptiv uppdelning i plattor för snabb dataåtkomst"
 
 #: ../../build/doc/overview/rasdaman_overview.rst:45
 msgid ""
 "parallelization and \"tile streaming\" for unlimited scalability from laptop"
 " to cluster and cloud"
 msgstr ""
-"parallellisering och \"tile streaming\" för obegränsad skalbarhet från "
+"parallellisering och strömning av kartplattor för obegränsad skalbarhet från "
 "bärbar dator till kluster och moln"
 
 #: ../../build/doc/overview/rasdaman_overview.rst:46
@@ -109,8 +111,7 @@ msgid ""
 "support for the raster-relevant OGC standards, Reference Implementation for "
 "WCS Core and WCPS"
 msgstr ""
-"stöd för de rasterrelevanta OGC-standarderna, Reference Implementation för "
-"WCS Core och WCPS"
+"stöd för OGC:s rasterstandarder, referensimplementering för WCS Core och WCPS"
 
 #: ../../build/doc/overview/rasdaman_overview.rst:49
 msgid "Implemented Standards"
@@ -179,8 +180,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

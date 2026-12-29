@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-02 14:41+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "otb_overview/sv/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/overview/otb_overview.rst:17
 msgid "OTB"
@@ -40,14 +40,13 @@ msgid ""
 "optic/radar complementarities), many of which can be run on limited-"
 "resourced laptops."
 msgstr ""
-"ORFEO Toolbox Library (OTB) är ett högpresterande bibliotek för "
-"bildbehandling. Det används främst för bearbetning av stora "
-"fjärranalysbilder, t.ex. bilder som samlas in av radar, satelliter och "
-"flygfotografering. OTB innehåller verktyg för optiska bilder och radarbilder "
-"(tredimensionella aspekter, segmentering, klassificering, detektering av "
-"förändringar, texturanalys, mönstermatchning och komplementaritet mellan "
-"optiska bilder och radarbilder), varav många kan köras på bärbara datorer "
-"med begränsade resurser."
+"ORFEO Toolbox Library (OTB) är ett snabbt bibliotek för bildbehandling. Det "
+"används främst för att bearbeta stora fjärranalysbilder från radar, "
+"satelliter och flygfotografering. OTB har verktyg för optiska bilder och "
+"radarbilder, bland annat för tredimensionell analys, segmentering, "
+"klassificering, förändringsdetektering, texturanalys, mönstermatchning och "
+"kombination av optiska bilder och radarbilder. Många av verktygen kan köras "
+"på bärbara datorer med begränsade resurser."
 
 #: ../../build/doc/overview/otb_overview.rst:29
 msgid ""
@@ -56,10 +55,10 @@ msgid ""
 "Monteverdi, which is a fast viewer that allows users to vizualise multiple "
 "layers, and call OTB processing tools from a menu entry."
 msgstr ""
-"OTB levereras också med en uppsättning utbyggbara, färdiga verktyg för "
-"klassiska fjärranalysuppgifter och en helt integrerad applikation som heter "
-"Monteverdi, som är en snabb visare som gör det möjligt för användare att "
-"visualisera flera lager och anropa OTB-bearbetningsverktyg från en meny."
+"OTB levereras också med utbyggbara, färdiga verktyg för vanliga "
+"fjärranalysuppgifter och det helt integrerade programmet Monteverdi. Det är "
+"en snabb bildvisare som låter användaren visa flera lager och starta OTB:s "
+"bearbetningsverktyg från en meny."
 
 #: ../../build/doc/overview/otb_overview.rst:34
 msgid ""
@@ -75,7 +74,7 @@ msgstr ""
 
 #: ../../build/doc/overview/otb_overview.rstNone
 msgid "otb screenshot"
-msgstr "otb skärmdump"
+msgstr "Skärmbild av OTB"
 
 #: ../../build/doc/overview/otb_overview.rst:46
 msgid "Core Features"
@@ -106,11 +105,11 @@ msgstr "bildfusion"
 
 #: ../../build/doc/overview/otb_overview.rst:54
 msgid "filtering: blurring, denoising, enhancement..."
-msgstr "filtrering: oskärpa, denoising, förstärkning..."
+msgstr "filtrering: oskärpa, brusreducering, förbättring …"
 
 #: ../../build/doc/overview/otb_overview.rst:55
 msgid "feature extraction: interest points, alignments, lines..."
-msgstr "extrahering av funktioner: intressepunkter, inriktningar, linjer ..."
+msgstr "extrahering av särdrag: intressepunkter, linjeringar, linjer …"
 
 #: ../../build/doc/overview/otb_overview.rst:56
 msgid "object detection"
@@ -121,12 +120,12 @@ msgid ""
 "large scale image segmentation: region growing, mean-shift, watershed, level"
 " sets..."
 msgstr ""
-"storskalig bildsegmentering: regionväxling, medelvärdesförskjutning, "
-"vattendelare, nivåuppsättningar ..."
+"storskalig bildsegmentering: regionväxning, medelförskjutning, vattendelare, "
+"nivåmängder …"
 
 #: ../../build/doc/overview/otb_overview.rst:58
 msgid "sample selection framework for training"
-msgstr "ramverk för urval av stickprov för utbildning"
+msgstr "ramverk för urval av stickprov för träning"
 
 #: ../../build/doc/overview/otb_overview.rst:59
 msgid ""
@@ -212,8 +211,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

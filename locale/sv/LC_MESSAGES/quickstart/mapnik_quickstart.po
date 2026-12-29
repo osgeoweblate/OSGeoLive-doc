@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-01-21 20:28+0000\n"
-"PO-Revision-Date: 2025-06-02 14:41+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "mapnik_quickstart/sv/>\n"
@@ -17,18 +17,18 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/quickstart/mapnik_quickstart.rst:21
 msgid "Mapnik Quickstart"
-msgstr "Mapnik Snabbstart"
+msgstr "Snabbstart för Mapnik"
 
 #: ../../build/doc/quickstart/mapnik_quickstart.rst:23
 msgid "Mapnik is an toolkit for developing mapping applications. Above all Mapnik is about making beautiful maps. It is easily extensible and suitable for both desktop and web development."
 msgstr ""
-"Mapnik är en verktygslåda för utveckling av kartapplikationer. Framför allt "
-"handlar Mapnik om att göra vackra kartor. Den är lätt att bygga ut och "
-"lämpar sig för både desktop- och webbutveckling."
+"Mapnik är en verktygslåda för att utveckla kartapplikationer. Framför allt "
+"handlar Mapnik om att skapa vackra kartor. Det är lätt att bygga ut och "
+"lämpar sig för både skrivbords- och webbutveckling."
 
 #: ../../build/doc/quickstart/mapnik_quickstart.rst:27
 msgid "Contents"
@@ -137,9 +137,9 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

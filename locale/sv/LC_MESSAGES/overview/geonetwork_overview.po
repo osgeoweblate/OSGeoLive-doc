@@ -7,24 +7,11 @@
 # Anne Ylinen, 2019
 # 
 msgid ""
-msgstr ""
-"Project-Id-Version: OSGeoLive 17.0.0\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-04 09:45+0000\n"
-"Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
-"Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
-"geonetwork_overview/sv/>\n"
-"Language: sv\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+msgstr "Project-Id-Version: OSGeoLive 17.0.0\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2023-02-15 20:42-0600\nPO-Revision-Date: 2026-12-29 22:39+0000\nLast-Translator: Daniel Nylander <daniel@danielnylander.se>\nLanguage-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/geonetwork_overview/sv/>\nLanguage: sv\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/overview/geonetwork_overview.rst:18
 msgid "GeoNetwork"
-msgstr "GeoNätverk"
+msgstr "GeoNetwork"
 
 #: ../../build/doc/overview/geonetwork_overview.rst:21
 msgid "Metadata Catalog"
@@ -36,15 +23,11 @@ msgid ""
 "referenced resources. It provides powerful metadata editing and search "
 "functions, an embedded interactive web map viewer, and is based upon Open "
 "Standards."
-msgstr ""
-"GeoNetwork OpenSource är en katalogapplikation för hantering av resurser med "
-"spatial referens. Den innehåller kraftfulla redigerings- och sökfunktioner "
-"för metadata, en inbäddad interaktiv webbkartvisare och är baserad på öppna "
-"standarder."
+msgstr "GeoNetwork OpenSource är en katalogapplikation för att hantera georefererade resurser. Den har kraftfulla verktyg för att redigera och söka i metadata och en inbäddad interaktiv webbkartvisare. Den bygger på öppna standarder."
 
 #: ../../build/doc/overview/geonetwork_overview.rstNone
 msgid "geonetwork screenshot"
-msgstr "geonetwork skärmdump"
+msgstr "Skärmbild av GeoNetwork"
 
 #: ../../build/doc/overview/geonetwork_overview.rst:32
 msgid "Core Features"
@@ -52,24 +35,19 @@ msgstr "Kärnfunktioner"
 
 #: ../../build/doc/overview/geonetwork_overview.rst:33
 msgid "Immediate search access to local and distributed geospatial catalogues"
-msgstr ""
-"Omedelbar sökåtkomst till lokala och distribuerade geospatiala kataloger"
+msgstr "Direkt sökåtkomst till lokala och distribuerade geospatiala kataloger"
 
 #: ../../build/doc/overview/geonetwork_overview.rst:34
 msgid ""
 "Up and downloading of data, graphics, documents, pdf files and any other "
 "content type"
-msgstr ""
-"Upp- och nedladdning av data, grafik, dokument, pdf-filer och andra typer av "
-"innehåll"
+msgstr "Upp- och nedladdning av data, grafik, dokument, PDF-filer och andra innehållstyper"
 
 #: ../../build/doc/overview/geonetwork_overview.rst:35
 msgid ""
 "An interactive Web Map Viewer to combine Web Map Services from distributed "
 "servers around the world"
-msgstr ""
-"En interaktiv Web Map Viewer för att kombinera webbkarttjänster från "
-"distribuerade servrar runt om i världen"
+msgstr "En interaktiv webbkartvisare som kombinerar webbkarttjänster från servrar över hela världen"
 
 #: ../../build/doc/overview/geonetwork_overview.rst:36
 msgid ""
@@ -80,15 +58,13 @@ msgstr ""
 
 #: ../../build/doc/overview/geonetwork_overview.rst:37
 msgid "Online editing of metadata with a powerful template system"
-msgstr "Online-redigering av metadata med ett kraftfullt mallsystem"
+msgstr "Redigering av metadata på webben med ett kraftfullt mallsystem"
 
 #: ../../build/doc/overview/geonetwork_overview.rst:38
 msgid ""
 "Native support for ISO19115/ISO19119/ISO19139/ISO19110 and Dublin Core "
 "formatted metadata"
-msgstr ""
-"Stöd för metadata i ISO19115/ISO19119/ISO19139/ISO19110- och Dublin Core-"
-"format"
+msgstr "Inbyggt stöd för metadata i formaten ISO19115/ISO19119/ISO19139/ISO19110 och Dublin Core"
 
 #: ../../build/doc/overview/geonetwork_overview.rst:39
 msgid ""
@@ -102,7 +78,7 @@ msgstr ""
 
 #: ../../build/doc/overview/geonetwork_overview.rst:40
 msgid "Fine-grained access control"
-msgstr "Finkornig åtkomstkontroll"
+msgstr "Detaljerad åtkomstkontroll"
 
 #: ../../build/doc/overview/geonetwork_overview.rst:41
 msgid "Group and user management"
@@ -118,11 +94,11 @@ msgstr "Implementerade standarder"
 
 #: ../../build/doc/overview/geonetwork_overview.rst:47
 msgid "OGC Catalogue Service-Web (CSW) 2.0.2 ISO"
-msgstr "OGC katalogtjänst på webben (CSW) 2.0.2 ISO"
+msgstr "OGC:s katalogtjänst för webben (CSW) 2.0.2 ISO"
 
 #: ../../build/doc/overview/geonetwork_overview.rst:48
 msgid "Open Archives Initiatives (OAI-PMH)"
-msgstr "Initiativ för öppna arkiv (OAI-PMH)"
+msgstr "Initiativet för öppna arkiv (OAI-PMH)"
 
 #: ../../build/doc/overview/geonetwork_overview.rst:49
 msgid "OpenSearch-Geo / INSPIRE Atom"
@@ -154,7 +130,7 @@ msgstr "**Webbplats:** https://geonetwork-opensource.org"
 
 #: ../../build/doc/overview/geonetwork_overview.rst:61
 msgid "**Licence:** GNU General Public License (GPL) version 2"
-msgstr "* * Licens: * * GNU General Public License (GPL) version 2"
+msgstr "**Licens:** GNU General Public License (GPL) version 2"
 
 #: ../../build/doc/overview/geonetwork_overview.rst:63
 msgid "**Software Version:** |version-geonetwork|"
@@ -190,8 +166,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

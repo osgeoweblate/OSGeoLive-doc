@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-04 09:45+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "nc_dataset_overview/sv/>\n"
@@ -20,11 +20,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/overview/nc_dataset_overview.rst:14
 msgid "North Carolina USA Educational dataset"
-msgstr "North Carolina USA Pedagogisk dataset"
+msgstr "Pedagogisk datamängd för North Carolina, USA"
 
 #: ../../build/doc/overview/nc_dataset_overview.rst:17
 msgid "Map Data"
@@ -37,10 +37,10 @@ msgid ""
 "sources provided by the North Carolina state and local government agencies "
 "and Global Land Cover Facility (GLCF)."
 msgstr ""
-"Denna dataset är en omfattande samling av raster-, vektor- och bilddata som "
-"täcker delar av North Carolina (NC), USA, framtagen från offentliga "
-"datakällor som tillhandahålls av North Carolina State och lokala myndigheter "
-"och Global Land Cover Facility (GLCF)."
+"Datamängden är en omfattande samling raster-, vektor- och bilddata som "
+"täcker delar av North Carolina (NC), USA. Den har sammanställts från "
+"offentliga datakällor som tillhandahålls av delstatliga och lokala "
+"myndigheter i North Carolina och Global Land Cover Facility (GLCF)."
 
 #: ../../build/doc/overview/nc_dataset_overview.rst:23
 msgid ""
@@ -60,18 +60,18 @@ msgstr "hela delstaten NC med rasterdata med 500 meters upplösning;"
 
 #: ../../build/doc/overview/nc_dataset_overview.rst:29
 msgid "South-west Wake County with raster data at resolutions 30m-10m; and"
-msgstr "Sydvästra Wake County med rasterdata i upplösningarna 30m-10m; och"
+msgstr "sydvästra Wake County med rasterdata i upplösningarna 30 m–10 m, och"
 
 #: ../../build/doc/overview/nc_dataset_overview.rst:31
 msgid ""
 "a small watershed in rural area with data resolutions of 1m-3m (see image)."
 msgstr ""
-"ett litet avrinningsområde på landsbygden med dataupplösningar på 1m-3m (se "
-"bild)."
+"ett litet avrinningsområde på landsbygden med upplösningar på 1–3 m (se "
+"bilden)."
 
 #: ../../build/doc/overview/nc_dataset_overview.rstNone
 msgid "nc_dataset screenshot"
-msgstr "nc_dataset skärmdump"
+msgstr "Skärmbild av datamängden för North Carolina"
 
 #: ../../build/doc/overview/nc_dataset_overview.rst:40
 msgid "Core Features"
@@ -83,10 +83,9 @@ msgid ""
 "data, specifically selected to cover the wide needs of teaching introductory"
 " GIS courses and providing examples for software help pages and tutorials."
 msgstr ""
-"Raster-, vektor- och KML-kartlager på läns- och delstatsnivå med "
-"fullständiga metadata, särskilt utvalda för att täcka de breda behoven för "
-"undervisning i inledande GIS-kurser och tillhandahålla exempel för "
-"hjälpsidor och handledning för programvara."
+"Raster-, vektor- och KML-kartlager på county- och delstatsnivå med "
+"fullständiga metadata, särskilt utvalda för grundläggande GIS-kurser och som "
+"exempel i programmets hjälpsidor och handledningar."
 
 #: ../../build/doc/overview/nc_dataset_overview.rst:44
 msgid ""
@@ -105,7 +104,7 @@ msgstr "Datauppsättningar"
 
 #: ../../build/doc/overview/nc_dataset_overview.rst:51
 msgid "Cultural Vector Data Themes:"
-msgstr "Teman för kulturella vektordata:"
+msgstr "Teman för administrativa och kulturella vektordata:"
 
 #: ../../build/doc/overview/nc_dataset_overview.rst:51
 msgid ""
@@ -113,19 +112,19 @@ msgid ""
 "blocks, and much more."
 msgstr ""
 "Innehåller politiska gränser, vägar, busshållplatser, brandstationer, "
-"folkbokföringsblock och mycket mer."
+"folkräkningsområden och mycket mer."
 
 #: ../../build/doc/overview/nc_dataset_overview.rst:54
 msgid "Physical Vector Data Themes:"
-msgstr "Fysiska vektordata Teman:"
+msgstr "Teman för fysiska vektordata:"
 
 #: ../../build/doc/overview/nc_dataset_overview.rst:54
 msgid ""
 "Includes LiDAR aerial elevation measurements, contour lines, streams, "
 "precipitation, and much more."
 msgstr ""
-"Inkluderar LiDAR-flygmätningar, höjdkurvor, vattendrag, nederbörd och mycket "
-"mer."
+"Innehåller LiDAR-baserade höjdmätningar från luften, höjdkurvor, vattendrag, "
+"nederbörd och mycket mer."
 
 #: ../../build/doc/overview/nc_dataset_overview.rst:58
 msgid "Raster Data Themes:"
@@ -180,8 +179,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

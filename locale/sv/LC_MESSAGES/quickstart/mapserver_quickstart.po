@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-01-21 20:28+0000\n"
-"PO-Revision-Date: 2025-06-13 19:39+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "mapserver_quickstart/sv/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/quickstart/mapserver_quickstart.rst:27
 msgid "MapServer Quickstart"
@@ -26,6 +26,9 @@ msgstr "Snabbstart för MapServer"
 #: ../../build/doc/quickstart/mapserver_quickstart.rst:29
 msgid "MapServer is an `Open Source <https://opensource.org/>`_ server based application that allows you to publish geographic map images and vector data through the internet using |OGCS| such as |WMS|, |WFS| and |WCS|."
 msgstr ""
+"MapServer är ett serverbaserat program med `öppen källkod <https://"
+"opensource.org/>`_ som gör det möjligt att publicera geografiska kartbilder "
+"och vektordata via internet med hjälp av |OGCS| som |WMS|, |WFS| och |WCS|."
 
 #: ../../build/doc/quickstart/mapserver_quickstart.rst:37
 msgid "Contents"
@@ -49,11 +52,11 @@ msgstr "Vad är en Mapfile?"
 #: ../../build/doc/quickstart/mapserver_quickstart.rst:51
 msgid "The `Mapfile <https://mapserver.org/mapfile/index.html>`_ is the configuration file that MapServer uses to render geospatial data as images or vector data. Its main purpose is to define the layers it can draw, how to read necessary data, and how to render it (e.g. color, symbol, label, etc...)."
 msgstr ""
-"Mapfile <https://mapserver.org/mapfile/index.html>`_ är den "
+"En `Mapfile <https://mapserver.org/mapfile/index.html>`_ är den "
 "konfigurationsfil som MapServer använder för att återge geospatiala data som "
-"bilder eller vektordata. Dess huvudsyfte är att definiera vilka lager som "
-"kan ritas, hur nödvändiga data ska läsas och hur de ska återges (t.ex. färg, "
-"symbol, etikett osv.)."
+"bilder eller vektordata. Den anger vilka lager som kan ritas, hur data ska "
+"läsas och hur de ska återges, till exempel med färger, symboler och "
+"etiketter."
 
 #: ../../build/doc/quickstart/mapserver_quickstart.rst:57
 msgid "Creating my first Mapfile"
@@ -62,10 +65,14 @@ msgstr "Skapar min första Mapfile"
 #: ../../build/doc/quickstart/mapserver_quickstart.rst:59
 msgid "Open any text editor (e.g. :menuselection:`Applications --> Accessories --> FeatherPad`)."
 msgstr ""
+"Öppna en valfri textredigerare (t.ex. :menuselection:`Applications --> "
+"Accessories --> FeatherPad`)."
 
 #: ../../build/doc/quickstart/mapserver_quickstart.rst:61
 msgid "Create the file \"mapserver_quickstart.map\" in your home directory: :file:`/home/user/mapserver_quickstart.map`"
 msgstr ""
+"Skapa filen \"mapserver_quickstart.map\" i din hemkatalog: :file:`/home/user/"
+"mapserver_quickstart.map`"
 
 #: ../../build/doc/quickstart/mapserver_quickstart.rst:64
 msgid "Put the following content in it::"
@@ -107,6 +114,8 @@ msgstr ""
 #: ../../build/doc/quickstart/mapserver_quickstart.rst:118
 msgid "SHAPEPATH: sets a base path for file-based data (e.g. shapefiles or tiff images)."
 msgstr ""
+"SHAPEPATH: anger en basväg för filbaserade data (t.ex. shapefiler eller tiff-"
+"bilder)."
 
 #: ../../build/doc/quickstart/mapserver_quickstart.rst:121
 msgid "If we look closer at the **LAYER** in our Mapfile, we'll see that it contains a bunch of properties and objects too. Among them are:"
@@ -135,15 +144,15 @@ msgstr ""
 #: ../../build/doc/quickstart/mapserver_quickstart.rst:130
 msgid "CLASS: determines how to draw a layer (styling). We'll cover this object in more detail later."
 msgstr ""
-"CLASS: bestämmer hur du ska rita ett lager (styling). Vi kommer att gå "
-"igenom detta objekt mer i detalj senare."
+"CLASS: anger hur ett lager ska ritas (stilsättning). Vi går igenom det här "
+"objektet närmare senare."
 
 #: ../../build/doc/quickstart/mapserver_quickstart.rst:135
 msgid "A complete list of the available objects and properties a Mapfile can have can be found in the `MapServer documentation page <https://mapserver.org/mapfile/index.html>`_."
 msgstr ""
-"En fullständig lista över tillgängliga objekt och egenskaper som en Mapfile "
-"kan ha finns på dokumentationssidan för MapServer <https://mapserver.org/"
-"mapfile/index.html>`_."
+"En fullständig lista över tillgängliga objekt och egenskaper för en Mapfile "
+"finns på `dokumentationssidan för MapServer <https://mapserver.org/mapfile/"
+"index.html>`_."
 
 #: ../../build/doc/quickstart/mapserver_quickstart.rst:142
 msgid "Render a map image with MapServer using a WMS **GetMap** request"
@@ -184,17 +193,21 @@ msgstr "Rendera en kartbild med MapServer med hjälp av kommandoraden"
 #: ../../build/doc/quickstart/mapserver_quickstart.rst:175
 msgid "Although MapServer is geared towards web applications, it can also produce images on the command line. This can be useful if you are looking for repetitive mapping, or while debugging."
 msgstr ""
-"Även om MapServer är inriktat på webbapplikationer kan det också producera "
-"bilder på kommandoraden. Detta kan vara användbart om du letar efter "
-"repetitiv mappning eller vid felsökning."
+"MapServer är främst avsett för webbapplikationer men kan också skapa bilder "
+"från kommandoraden. Det kan vara användbart för återkommande kartritning "
+"eller vid felsökning."
 
 #: ../../build/doc/quickstart/mapserver_quickstart.rst:179
 msgid "Open a terminal (:menuselection:`Applications --> System Tools --> Terminal Emulator`) and type::"
 msgstr ""
+"Öppna en terminal (:menuselection:`Applications --> System Tools --> "
+"Terminal Emulator`) och skriv::"
 
 #: ../../build/doc/quickstart/mapserver_quickstart.rst:184
 msgid "If this command runs successfully, you are able to see your rendered map at file:///home/user/mymap.png."
 msgstr ""
+"Om kommandot körs framgångsrikt kan du se din renderade karta på file:///"
+"home/user/mymap.png."
 
 #: ../../build/doc/quickstart/mapserver_quickstart.rst:190
 msgid "Add a new layer to the Mapfile to serve a local Shapefile"
@@ -239,16 +252,27 @@ msgstr "Utforma ett lager med hjälp av Mapfile-konfigurationer"
 #: ../../build/doc/quickstart/mapserver_quickstart.rst:235
 msgid "**What will I learn ?** You will see an example of styling elements inside a layer depending on some of its data properties."
 msgstr ""
-"**Vad får jag lära mig?** Du kommer att få se ett exempel på styling av "
-"element i ett lager beroende på några av dess dataegenskaper."
+"**Vad får jag lära mig?** Du får se ett exempel på hur objekt i ett lager "
+"får olika stilar beroende på sina dataegenskaper."
 
 #: ../../build/doc/quickstart/mapserver_quickstart.rst:238
 msgid "In a Mapfile, a LAYER object can contain an infinite number of CLASS objects. These are used to style the elements contained in the spatial data file (DATA). For example, if we look closer at our \"ne_10m_lakes\" data file using a tool such as `ogrinfo <https://gdal.org/ogrinfo.html>`_, we'll see the geometry and attribute definitions it contains. These attribute values can be used as a way to draw the elements inside a dataset differently using multiple CLASS objects."
 msgstr ""
+"I en Mapfile kan ett LAYER-objekt innehålla ett oändligt antal CLASS-objekt. "
+"Dessa används för att utforma de element som ingår i den rumsliga datafilen "
+"(DATA). Om vi till exempel tittar närmare på vår datafil \"ne_10m_lakes\" "
+"med hjälp av ett verktyg som `ogrinfo <https://gdal.org/ogrinfo.html>`_, ser "
+"vi de geometri- och attributdefinitioner som den innehåller. Dessa "
+"attributvärden kan användas som ett sätt att rita elementen i en "
+"datauppsättning på olika sätt med hjälp av flera CLASS-objekt."
 
 #: ../../build/doc/quickstart/mapserver_quickstart.rst:246
 msgid "In our \"ne_10m_lakes\" dataset, we have a *ScaleRank* attribute, which seems to be related to the size of the lakes. We can use this as a way to render the lakes differently. In the LAYER object, we'll add another CLASS object just before our current one::"
 msgstr ""
+"I vår datauppsättning \"ne_10m_lakes\" har vi ett *ScaleRank*-attribut som "
+"verkar vara relaterat till sjöarnas storlek. Vi kan använda detta som ett "
+"sätt att återge sjöarna på olika sätt. I LAYER-objektet lägger vi till ett "
+"annat CLASS-objekt precis före vårt nuvarande::"
 
 #: ../../build/doc/quickstart/mapserver_quickstart.rst:271
 msgid "What does our new CLASS object do? It basically tells MapServer to draw the elements having the \"ScaleRank\" property equal to \"0\" or \"1\" with a black outline. Class objects are always read from the top to the bottom for each feature to be drawn. When a feature matches the \"EXPRESSION\" specified in a class, that class is going to render the feature. If the feature does not match a class the next class is checked. If a feature does not match any class then it is not rendered at all but if the last class in a layer contains no EXPRESSION then that class acts as a default. The LAYER \"CLASSITEM\" property tells MapServer which attribute to use when evaluating EXPRESSIONs defined in the CLASS objects."
@@ -325,7 +349,7 @@ msgstr ""
 
 #: ../../build/doc/quickstart/mapserver_quickstart.rst:319
 msgid "What Next?"
-msgstr ""
+msgstr "Vad händer härnäst?"
 
 #: ../../build/doc/quickstart/mapserver_quickstart.rst:321
 msgid "This is a simple example, but you can do much, much more. The MapServer project website contains many resources to help you get started. Here's a few resources to check out next:"
@@ -370,9 +394,9 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

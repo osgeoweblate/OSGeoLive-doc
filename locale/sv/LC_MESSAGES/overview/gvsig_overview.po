@@ -7,28 +7,15 @@
 # Anne Ylinen, 2019
 # 
 msgid ""
-msgstr ""
-"Project-Id-Version: OSGeoLive 17.0.0\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-13 19:39+0000\n"
-"Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
-"Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
-"gvsig_overview/sv/>\n"
-"Language: sv\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+msgstr "Project-Id-Version: OSGeoLive 17.0.0\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2023-02-15 20:42-0600\nPO-Revision-Date: 2026-12-29 22:39+0000\nLast-Translator: Daniel Nylander <daniel@danielnylander.se>\nLanguage-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/gvsig_overview/sv/>\nLanguage: sv\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/overview/gvsig_overview.rst:19
 msgid "gvSIG Desktop"
-msgstr "gvSIG Skrivbord"
+msgstr "gvSIG Desktop"
 
 #: ../../build/doc/overview/gvsig_overview.rst:22
 msgid "Desktop GIS"
-msgstr "Desktop GIS"
+msgstr "GIS för skrivbordet"
 
 #: ../../build/doc/overview/gvsig_overview.rst:24
 msgid ""
@@ -40,15 +27,7 @@ msgid ""
 "range of tools for working with geographic information (query, layout "
 "creation, geoprocessing, networks, etc.), which turns gvSIG into the ideal "
 "tool for users working in the land realm."
-msgstr ""
-"gvSIG_ är en GIS-applikation (Geographic Information System) som är utformad "
-"för att fånga, lagra, hantera, analysera och distribuera alla typer av "
-"geografisk information för att lösa komplexa förvaltnings- och "
-"planeringsproblem. gvSIG är känt för sitt användarvänliga gränssnitt och för "
-"att kunna hantera alla vanliga vektor- och rasterformat. Det har ett brett "
-"utbud av verktyg för att arbeta med geografisk information (frågor, skapande "
-"av layout, geoprocessing, nätverk etc.), vilket gör gvSIG till det perfekta "
-"verktyget för användare som arbetar inom markområdet."
+msgstr "gvSIG_ är ett geografiskt informationssystem (GIS) för skrivbordet som är avsett för att samla in, lagra, hantera, analysera och tillgängliggöra alla slags georefererade uppgifter för att lösa komplexa förvaltnings- och planeringsproblem. gvSIG är känt för sitt användarvänliga gränssnitt och för stödet för alla vanliga vektor- och rasterformat. Det har många verktyg för geografisk information, bland annat för sökning, layout, geobearbetning och nätverk, vilket gör det väl lämpat för markförvaltning."
 
 #: ../../build/doc/overview/gvsig_overview.rst:26
 msgid "gvSIG is known for:"
@@ -65,9 +44,7 @@ msgstr ""
 msgid ""
 "being easily extendible, allowing continuous application enhancement, as "
 "well as enabling the development of tailor-made solutions."
-msgstr ""
-"är lätt att bygga ut, vilket möjliggör kontinuerlig förbättring av "
-"applikationerna och utveckling av skräddarsydda lösningar."
+msgstr "är lätt att bygga ut, vilket gör det möjligt att fortlöpande förbättra programmet och utveckla skräddarsydda lösningar."
 
 #: ../../build/doc/overview/gvsig_overview.rst:30
 msgid ""
@@ -87,7 +64,7 @@ msgstr ""
 
 #: ../../build/doc/overview/gvsig_overview.rstNone
 msgid "gvsig screenshot"
-msgstr "gvsig skärmdump"
+msgstr "Skärmbild av gvSIG"
 
 #: ../../build/doc/overview/gvsig_overview.rst:40
 msgid "Core Features"
@@ -101,13 +78,7 @@ msgid ""
 "selection by many selection types, data tables with statistics, ordering, "
 "table relations, table linking, layout manager, geoprocessing tools, CAD, "
 "raster processing, etc."
-msgstr ""
-"Ger vanliga GIS-verktyg som dataladdning, kartnavigering, fråga "
-"kartinformation som alfanumerisk information, avståndsmätning, tematisk "
-"kartografi, legendutgåva med vanliga legendtyper, märkning, funktionsval med "
-"många urvalstyper, datatabeller med statistik, ordning, tabellrelationer, "
-"tabellänkning, layouthanterare, geoprocessverktyg, CAD, rasterbearbetning "
-"etc."
+msgstr "Tillhandahåller vanliga GIS-verktyg för att läsa in data, navigera på kartan, söka efter kartinformation som alfanumeriska uppgifter, mäta avstånd, skapa tematiska kartor, redigera teckenförklaringar med vanliga typer, sätta etiketter, välja objekt på olika sätt och hantera datatabeller med statistik, sortering, tabellrelationer och tabellänkar. Här ingår även layouthantering, geobearbetningsverktyg, CAD och rasterbearbetning."
 
 #: ../../build/doc/overview/gvsig_overview.rst:44
 msgid "Interoperable: able to work with most known data formats:"
@@ -127,15 +98,13 @@ msgstr "databaser: PostGIS, MySQL, Oracle, ArcSDE"
 
 #: ../../build/doc/overview/gvsig_overview.rst:49
 msgid "remote: OGC standards (WMS, WMTS, WFS, WCS), OSM, ECWP, ArcIMS"
-msgstr "fjärrkontroll: OGC-standarder (WMS, WMTS, WFS, WCS), OSM, ECWP, ArcIMS"
+msgstr "fjärrtjänster: OGC-standarder (WMS, WMTS, WFS, WCS), OSM, ECWP, ArcIMS"
 
 #: ../../build/doc/overview/gvsig_overview.rst:51
 msgid ""
 "Discovery services client to localize data resources within an SDI "
 "(catalogue and gazeteer services)"
-msgstr ""
-"Discovery services-klient för att lokalisera dataresurser inom en SDI "
-"(katalog- och gazeteer-tjänster)"
+msgstr "Klient för söktjänster som lokaliserar dataresurser inom en geodatainfrastruktur (katalog- och ortnamnstjänster)"
 
 #: ../../build/doc/overview/gvsig_overview.rst:53
 msgid "Catalogues: Z3950, SRW, CSW (ISO/19115 and ebRIM)"
@@ -143,7 +112,7 @@ msgstr "Kataloger: Z3950, SRW, CSW (ISO/19115 och ebRIM)"
 
 #: ../../build/doc/overview/gvsig_overview.rst:54
 msgid "Gazetteers: ADL, WFS, WFS-G"
-msgstr "Gazetteers: ADL, WFS, WFS-G"
+msgstr "Ortnamnsregister: ADL, WFS, WFS-G"
 
 #: ../../build/doc/overview/gvsig_overview.rst:56
 msgid "More than 300 geoalgorithms via SEXTANTE library"
@@ -159,7 +128,7 @@ msgstr "vektordata: modifiera, skapa och ta bort element"
 
 #: ../../build/doc/overview/gvsig_overview.rst:61
 msgid "command console typical element in CAD software"
-msgstr "kommandokonsol typiskt element i CAD-programvara"
+msgstr "Kommandokonsol, ett typiskt inslag i CAD-program"
 
 #: ../../build/doc/overview/gvsig_overview.rst:62
 msgid "tools like help, grid, command stack, complex element selections"
@@ -189,7 +158,7 @@ msgstr "export, klippning"
 
 #: ../../build/doc/overview/gvsig_overview.rst:70
 msgid "look up tables, histogram"
-msgstr "slå upp tabeller, histogram"
+msgstr "uppslagstabeller, histogram"
 
 #: ../../build/doc/overview/gvsig_overview.rst:71
 msgid "filters, vectorization"
@@ -197,7 +166,7 @@ msgstr "filter, vektorisering"
 
 #: ../../build/doc/overview/gvsig_overview.rst:72
 msgid "overviews and regions of interest management"
-msgstr "översikter och intresseområden förvaltning"
+msgstr "hantering av översikter och intresseområden"
 
 #: ../../build/doc/overview/gvsig_overview.rst:74
 msgid "3D View"
@@ -221,7 +190,7 @@ msgstr "Importera/exportera symboluppsättningar"
 
 #: ../../build/doc/overview/gvsig_overview.rst:81
 msgid "Map sheets composer"
-msgstr "Kartblad kompositör"
+msgstr "Verktyg för att sammanställa kartblad"
 
 #: ../../build/doc/overview/gvsig_overview.rst:82
 msgid "Charts"
@@ -233,11 +202,11 @@ msgstr "Avancerade symbologiverktyg"
 
 #: ../../build/doc/overview/gvsig_overview.rst:84
 msgid "Advanced labelling tools"
-msgstr "Avancerade märkningsverktyg"
+msgstr "Avancerade etiketteringsverktyg"
 
 #: ../../build/doc/overview/gvsig_overview.rst:85
 msgid "Publishing extension"
-msgstr "Förlängning av publicering"
+msgstr "Utökning för publicering"
 
 #: ../../build/doc/overview/gvsig_overview.rst:86
 msgid "Portable views"
@@ -265,7 +234,7 @@ msgstr "Ladda WMS-, WMTS-, WFS- och WCS-lager"
 
 #: ../../build/doc/overview/gvsig_overview.rst:95
 msgid "Export/import of SLD legends"
-msgstr "Export/import av SLD-legendarer"
+msgstr "Export/import av SLD-teckenförklaringar"
 
 #: ../../build/doc/overview/gvsig_overview.rst:96
 msgid "Export/import of Web Map Context (WMC)"
@@ -277,7 +246,7 @@ msgstr "Sökning i kataloger med CSW (ISO/19115 och ebRIM)"
 
 #: ../../build/doc/overview/gvsig_overview.rst:98
 msgid "Search on gazetteers using WFS-G recommendation"
-msgstr "Sök i gazetteers med hjälp av WFS-G-rekommendation"
+msgstr "Sök i ortnamnsregister enligt WFS-G-rekommendationen"
 
 #: ../../build/doc/overview/gvsig_overview.rst:101
 msgid "Details"
@@ -289,7 +258,7 @@ msgstr "**Webbplats:** http://www.gvsig.com/es"
 
 #: ../../build/doc/overview/gvsig_overview.rst:105
 msgid "**Licence:** GNU General Public License (GPL) version 2"
-msgstr "* * Licens: * * GNU General Public License (GPL) version 2"
+msgstr "**Licens:** GNU General Public License (GPL) version 2"
 
 #: ../../build/doc/overview/gvsig_overview.rst:107
 msgid "**Software Version:** |version-gvsig|"
@@ -330,8 +299,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

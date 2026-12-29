@@ -4,24 +4,11 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 msgid ""
-msgstr ""
-"Project-Id-Version: OSGeoLive 17.0.0\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-01-21 20:28+0000\n"
-"PO-Revision-Date: 2025-06-13 19:39+0000\n"
-"Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
-"Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
-"grass_quickstart/sv/>\n"
-"Language: sv\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+msgstr "Project-Id-Version: OSGeoLive 17.0.0\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2023-01-21 20:28+0000\nPO-Revision-Date: 2026-12-29 22:39+0000\nLast-Translator: Daniel Nylander <daniel@danielnylander.se>\nLanguage-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/grass_quickstart/sv/>\nLanguage: sv\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/quickstart/grass_quickstart.rst:22
 msgid "GRASS GIS Quickstart"
-msgstr "GRASS GIS Snabbstart"
+msgstr "Snabbstart för GRASS GIS"
 
 #: ../../build/doc/quickstart/grass_quickstart.rst:24
 msgid "GRASS GIS is a powerful GIS which lets you visualize, manage, analyse and edit geospatial data."
@@ -70,13 +57,7 @@ msgstr ""
 
 #: ../../build/doc/quickstart/grass_quickstart.rst:49
 msgid "If you are on a netbook with a very small display (800x600 resolution) the startup screen might get a little scrunched and the [*Start GRASS*] button hidden behind the location and mapset lists. If this happens to you the solution is to drag the corner of the window to make it a little bigger. You might have to move the window up past the top of the screen a bit to get the room (hold down the Alt key and left-click drag the window to move it)."
-msgstr ""
-"Om du använder en netbook med en mycket liten skärm (800x600 upplösning) kan "
-"startskärmen bli lite skrynklig och knappen [*Starta GRASS*] döljs bakom "
-"listorna över platser och kartor. Om detta händer dig är lösningen att dra i "
-"fönstrets hörn för att göra det lite större. Du kanske måste flytta fönstret "
-"en bit upp förbi skärmens överkant för att få plats (håll ned Alt-tangenten "
-"och vänsterklicka på fönstret för att flytta det)."
+msgstr "På en liten skärm (800x600) kan startskärmen bli trång och knappen [*Start GRASS*] döljas bakom listorna över platser och kartuppsättningar. Dra i ett hörn för att göra fönstret större. Du kan behöva flytta fönstret en bit ovanför skärmens överkant för att få plats. Håll då ned Alt och dra fönstret med vänster musknapp."
 
 #: ../../build/doc/quickstart/grass_quickstart.rst:63
 msgid "Display a map"
@@ -90,7 +71,7 @@ msgstr ""
 
 #: ../../build/doc/quickstart/grass_quickstart.rst:71
 msgid "Go into the `GIS Layer Manager` window."
-msgstr "Gå in i fönstret `GIS Layer Manager`."
+msgstr "Öppna fönstret `GIS Layer Manager`."
 
 #: ../../build/doc/quickstart/grass_quickstart.rst:72
 msgid "Click on the checkerboard toolbar button with a \"+\" on it."
@@ -98,9 +79,7 @@ msgstr "Klicka på knappen i verktygsfältet med ett \"+\" på."
 
 #: ../../build/doc/quickstart/grass_quickstart.rst:73
 msgid "Select the map name you want from the \"*map to be displayed*\" pull-down list, and click :guilabel:`Ok`."
-msgstr ""
-"Välj det kartnamn du vill ha i rullgardinsmenyn \"*karta som ska visas*\" "
-"och klicka på :guilabel:`Ok`."
+msgstr "Välj kartnamnet i rullgardinsmenyn \"*map to be displayed*\" och klicka på :guilabel:`Ok`"
 
 #: ../../build/doc/quickstart/grass_quickstart.rst:74
 msgid "Click on the toolbar button with a \"+\" and a bent poly-line which looks a bit like a \"V\"."
@@ -260,14 +239,7 @@ msgstr ""
 
 #: ../../build/doc/quickstart/grass_quickstart.rst:192
 msgid "Now you may be thinking to yourself that these fonts are a bit bare. That's easily fixed in the `GIS Layer Manager` menus open :menuselection:`Settings --> Preferences` and in the Map Display tab click the [*Set font*] button, choose one (for example DajVu Sans Bold), and then [*Save*] or [*Save for this session only*] in the Preferences window. You will have to do a full re-render to see the change so click on the re-render button the first in the `Map Display` window. The fonts will now be much prettier."
-msgstr ""
-"Nu kanske du tänker att de här teckensnitten är lite tunna. Det är lätt att "
-"åtgärda i menyerna i `GIS Layer Manager` öppna :menuselection:`Inställningar "
-"--> Inställningar` och på fliken Kartvisning klicka på knappen [*Set font*], "
-"välj ett (till exempel DajVu Sans Bold) och sedan [*Save*] eller [*Save for "
-"this session only*] i inställningsfönstret. Du måste göra en fullständig "
-"omrendering för att se förändringen, så klicka på omrenderingsknappen först "
-"i fönstret `Map Display`. Teckensnitten kommer nu att vara mycket snyggare."
+msgstr "Teckensnitten kan ändras i `GIS Layer Manager`. Öppna :menuselection:`Settings --> Preferences` och klicka på [*Set font*] på fliken Map Display. Välj ett teckensnitt, till exempel DejaVu Sans Bold, och sedan [*Save*] eller [*Save for this session only*] i inställningsfönstret. Klicka på knappen för omrendering, den första i fönstret `Map Display`, för att se ändringen."
 
 #: ../../build/doc/quickstart/grass_quickstart.rst:202
 msgid "Work with vector modules"
@@ -320,50 +292,15 @@ msgstr "Hantera attribut och variationer för denna variabla produkt"
 
 #: ../../build/doc/quickstart/grass_quickstart.rst:244
 msgid "Next we'll add some attributes to those new areas, containing the average elevation in each basin. In the Vector menu select :menuselection:`Update attributes --> Update area attributes from raster`. Use ``basin_areas`` as the vector polygon map, and select the ``elevation`` raster map to calculate the statistics from; set the the \"Column prefix for new attribute columns\" to ``elev``, and click [*Run*]; then close the dialog when it is finished. You can query the values in the `Map Display` window using the fourth icon from the left and after verifying that the vector-areas map is selected in the `Layer List`, clicking on a vector area in the map canvas."
-msgstr ""
-"Därefter lägger vi till några attribut till de nya områdena, som innehåller "
-"den genomsnittliga höjden i varje bassäng. I vektormenyn väljer du "
-":menuselection:`Uppdatera attribut --> Uppdatera områdesattribut från raster`"
-". Använd ``basin_areas`` som vektorpolygonkarta och välj rasterkartan "
-"``elevation`` att beräkna statistiken från; ställ in \"Column prefix for new "
-"attribute columns\" till ``elev`` och klicka på [*Run*]; stäng sedan "
-"dialogen när den är klar. Du kan fråga efter värdena i fönstret `Map Display`"
-" genom att använda den fjärde ikonen från vänster och efter att ha "
-"kontrollerat att kartan med vektorområden är vald i `Layer List`, klicka på "
-"ett vektorområde i kartbilden."
+msgstr "Därefter lägger vi till attribut med medelhöjden i varje avrinningsområde. Välj :menuselection:`Update attributes --> Update area attributes from raster` i vektormenyn. Använd ``basin_areas`` som vektorpolygonkarta och välj rasterkartan ``elevation`` för att beräkna statistiken. Ange ``elev`` som värde för \"Column prefix for new attribute columns\" och klicka på [*Run*]. Stäng dialogrutan när körningen är klar. I `Map Display` kan du fråga efter värdena med den fjärde ikonen från vänster. Kontrollera att vektorområdeskartan är vald i `Layer List` och klicka sedan på ett område i kartvyn."
 
 #: ../../build/doc/quickstart/grass_quickstart.rst:253
 msgid "You can now re-colorize the areas based on the average elevation values using the ``v.colors`` module. In the Vector menu select :menuselection:`Manage colors --> Color tables`. Select ``basin_areas`` for the input vector map, as \"Source value\" select ``attr`` instead of ``cat``. Then, in the \"Define\" tab choose the ``elev_average`` attribute column for the column containing the numeric range. The colors we want to copy from the `elevation` raster map, so we select it as the name for \"Raster map from which to copy color table\". After clicking [*Run*] you need to refresh the map display (first icon from left) to see the updated basins map."
-msgstr ""
-"Du kan nu färglägga områdena baserat på de genomsnittliga höjdvärdena med "
-"hjälp av modulen ``v.colors``. I vektormenyn väljer du :menuselection:`"
-"Hantera färger --> Färgtabeller`. Välj ``basin_areas`` för den ingående "
-"vektorkartan, som \"Source value\" välj ``attr`` istället för ``cat``. På "
-"fliken \"Definiera\" väljer du sedan attributkolumnen ``elev_average`` för "
-"den kolumn som innehåller det numeriska intervallet. Färgerna vill vi "
-"kopiera från rasterkartan `elevation`, så vi väljer den som namn för \"Raster"
-" map from which to copy color table\". När du har klickat på [*Kör*] måste "
-"du uppdatera kartvisningen (första ikonen från vänster) för att se den "
-"uppdaterade bassängkartan."
+msgstr "Du kan nu färglägga områdena efter medelhöjden med modulen ``v.colors``. Välj :menuselection:`Manage colors --> Color tables` i vektormenyn. Välj ``basin_areas`` som indatakarta och ``attr`` i stället för ``cat`` som \"Source value\". På fliken \"Define\" väljer du attributkolumnen ``elev_average`` för det numeriska intervallet. Välj rasterkartan `elevation` som källa för färgtabellen i \"Raster map from which to copy color table\". Klicka på [*Run*] och uppdatera kartvisningen med den första ikonen från vänster."
 
 #: ../../build/doc/quickstart/grass_quickstart.rst:263
 msgid "Now let's look at the attribute table and SQL builder in more detail. In the `Layer Manager` click the table icon (\"Show attribute data for selected vector map\"), it is second from the left on the bottom row. This will open a view of the database table attached to the selected vector map. For now we'll just do a *Simple* database query to find watershed basins without a lot of variation in them. Where it says ``SELECT * FROM basin_areas WHERE`` pick ``elev_stddev`` from the pull down list for the standard deviation statistic, then select ``<`` from the relation list and in the text box to its right enter ``< 50`` and click [*Apply*]. You'll notice the number of loaded records in the information bar along the bottom of the window has shrunk, and that all of the rows with large values for standard deviation (std. dev.) are now gone from the displayed table. Right-click on the table data and choose ``Select all``. Again right-click on the table data and this time choose ``Highlight selected features``. You should see e.g. alluvial flood basins and mesas show up in the ``Map Display``."
-msgstr ""
-"Låt oss nu titta på attributtabellen och SQL-byggaren mer i detalj. I `Layer "
-"Manager` klickar du på tabellikonen (\"Show attribute data for selected "
-"vector map\"), den är andra från vänster på den nedre raden. Detta öppnar en "
-"vy över databastabellen som är kopplad till den valda vektorkartan. Nu ska "
-"vi bara göra en *enkel* databasfråga för att hitta avrinningsområden utan så "
-"mycket variation. Där det står ``SELECT * FROM basin_areas WHERE`` välj "
-"``elev_stddev`` från rullgardinsmenyn för standardavvikelsestatistiken, välj "
-"sedan ``<`` från relationslistan och ange ``< 50`` i textrutan till höger "
-"och klicka på [*Apply*]. Du kommer att märka att antalet inlästa poster i "
-"informationsfältet längst ned i fönstret har minskat och att alla rader med "
-"stora värden för standardavvikelse (std. dev.) nu har försvunnit från den "
-"tabell som visas. Högerklicka på tabelldata och välj ``Select all``. "
-"Högerklicka igen på tabelldata och välj den här gången ``Highlight selected "
-"features``. Du bör se att t.ex. alluviala översvämningsbassänger och mesas "
-"dyker upp i \"Map Display\"."
+msgstr "Låt oss nu titta på attributtabellen och SQL-byggaren mer i detalj. I `Layer Manager` klickar du på tabellikonen (\"Show attribute data for selected vector map\"), den är andra från vänster på den nedre raden. Detta öppnar en vy över databastabellen som är kopplad till den valda vektorkartan. Nu ska vi bara göra en *enkel* databasfråga för att hitta avrinningsområden utan så mycket variation. Där det står ``SELECT * FROM basin_areas WHERE`` välj ``elev_stddev`` från rullgardinsmenyn för standardavvikelsestatistiken, välj sedan ``<`` från relationslistan och ange ``< 50`` i textrutan till höger och klicka på [*Apply*]. Du kommer att märka att antalet inlästa poster i informationsfältet längst ned i fönstret har minskat och att alla rader med stora värden för standardavvikelse (std. dev.) nu har försvunnit från den tabell som visas. Högerklicka på tabelldata och välj ``Select all``. Högerklicka igen på tabelldata och välj den här gången ``Highlight selected features``. Du bör se att t.ex. alluviala översvämningsbassänger och mesas dyker upp i ``Map Display``."
 
 #: ../../build/doc/quickstart/grass_quickstart.rst:280
 msgid "View a 3D visualization"
@@ -497,9 +434,9 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

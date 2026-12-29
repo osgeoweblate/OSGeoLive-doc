@@ -7,20 +7,7 @@
 # Anne Ylinen, 2019
 # 
 msgid ""
-msgstr ""
-"Project-Id-Version: OSGeoLive 17.0.0\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-13 19:39+0000\n"
-"Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
-"Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
-"geomoose_overview/sv/>\n"
-"Language: sv\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+msgstr "Project-Id-Version: OSGeoLive 17.0.0\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2023-02-15 20:42-0600\nPO-Revision-Date: 2026-12-29 22:39+0000\nLast-Translator: Daniel Nylander <daniel@danielnylander.se>\nLanguage-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/geomoose_overview/sv/>\nLanguage: sv\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/overview/geomoose_overview.rst:19
 msgid "GeoMoose"
@@ -38,14 +25,7 @@ msgid ""
 "originated). It extends the functionality of MapServer and OpenLayers to "
 "provide built in services, like drill-down identify operations for viewing "
 "and organising many layers, selection operations and dataset searches."
-msgstr ""
-"GeoMoose är ett webbläsarbaserat kartramverk för visning av distribuerade "
-"kartografiska data. Det är särskilt användbart för att hantera spatiala och "
-"icke spatiala data inom läns-, stads- och kommunkontor (från vilka GeoMoose "
-"härstammar). Det utökar funktionaliteten i MapServer och OpenLayers för att "
-"tillhandahålla inbyggda tjänster, som drill-down-identifieringsoperationer "
-"för visning och organisering av många lager, urvalsoperationer och dataset-"
-"sökningar."
+msgstr "GeoMoose är ett webbläsarbaserat kartramverk för att visa distribuerade kartdata. Det är särskilt användbart för att hantera rumsliga och icke-rumsliga data på läns-, stads- och kommunkontor, där GeoMoose utvecklades. Det utökar MapServer och OpenLayers med inbyggda tjänster för bland annat stegvis identifiering, visning och organisering av många lager, urval och sökning i datamängder."
 
 #: ../../build/doc/overview/geomoose_overview.rst:26
 msgid ""
@@ -70,7 +50,7 @@ msgstr ""
 
 #: ../../build/doc/overview/geomoose_overview.rstNone
 msgid "geomoose screenshot"
-msgstr "geomoose skärmdump"
+msgstr "Skärmbild av GeoMoose"
 
 #: ../../build/doc/overview/geomoose_overview.rst:37
 msgid "Core Features"
@@ -78,7 +58,7 @@ msgstr "Kärnfunktioner"
 
 #: ../../build/doc/overview/geomoose_overview.rst:39
 msgid "Distributed data maintenance amongst multiple owners."
-msgstr "Distribuerat datahantering bland flera ägare."
+msgstr "Distribuerat underhåll av data med flera ägare."
 
 #: ../../build/doc/overview/geomoose_overview.rst:40
 msgid "Access maps from: MapServer, Tilecache, ArcGIS REST, WMS, WFS."
@@ -97,13 +77,11 @@ msgstr "Upptäck och filtrera från datakataloger."
 msgid ""
 "Tools: measure, drawing, query, fading, re-order, jump-to zoom, coordinate "
 "readouts, ..."
-msgstr ""
-"Verktyg: mäta, rita, fråga, blekna, ordna om, hoppa till zoom, "
-"koordinatavläsning, ..."
+msgstr "Verktyg för mätning, ritning, sökning, genomskinlighet, omordning, zoomning till en vald plats och visning av koordinater, med mera."
 
 #: ../../build/doc/overview/geomoose_overview.rst:44
 msgid "Displays: MapViewer, Side Menu, Navigation, Tabbed User Controls."
-msgstr "Visar: MapViewer, sidomeny, navigering, flikar Användarkontroller."
+msgstr "Visningskomponenter: MapViewer, sidomeny, navigering och användarkontroller med flikar."
 
 #: ../../build/doc/overview/geomoose_overview.rst:45
 msgid ""
@@ -115,15 +93,13 @@ msgstr ""
 
 #: ../../build/doc/overview/geomoose_overview.rst:46
 msgid "Integration with Mapserver."
-msgstr "Integration med Mapserver."
+msgstr "Integration med MapServer."
 
 #: ../../build/doc/overview/geomoose_overview.rst:47
 msgid ""
 "Modular design facilitates integration with non-spatial systems (such as "
 "asset management)."
-msgstr ""
-"Modulär design underlättar integration med icke-spatiala system (t.ex. "
-"tillgångshantering)."
+msgstr "Den modulära utformningen underlättar integration med icke-geografiska system, till exempel system för tillgångshantering."
 
 #: ../../build/doc/overview/geomoose_overview.rst:48
 msgid "Publish almost unlimited number of layers."
@@ -143,7 +119,7 @@ msgstr "WMS (klient)"
 
 #: ../../build/doc/overview/geomoose_overview.rst:54
 msgid "WFS (client)"
-msgstr "WFS (kund)"
+msgstr "WFS (klient)"
 
 #: ../../build/doc/overview/geomoose_overview.rst:57
 msgid "Details"
@@ -177,8 +153,7 @@ msgstr ""
 #: ../../build/doc/overview/geomoose_overview.rst:69
 msgid ""
 "**Community Support:** https://www.geomoose.org/info/mailing_lists.html"
-msgstr ""
-"**Support till samhället:** https://www.geomoose.org/info/mailing_lists.html"
+msgstr "**Hjälp från användargemenskapen:** https://www.geomoose.org/info/mailing_lists.html"
 
 #: ../../build/doc/overview/geomoose_overview.rst:75
 msgid "Quickstart"
@@ -198,8 +173,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-02 14:41+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "marble_quickstart/sv/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/quickstart/marble_quickstart.rst:22
 msgid "Marble Quickstart"
@@ -27,9 +27,9 @@ msgstr "Snabbstart för Marble"
 msgid "Marble is an open source KDE Education Project program similar to NASA World Wind or Google Earth. Besides choosing any number of maps to view on your globe (including OpenStreetMap), you are encouraged to include a KDE Marble widget in your application."
 msgstr ""
 "Marble är ett KDE Education Project-program med öppen källkod som liknar "
-"NASA World Wind eller Google Earth. Förutom att välja valfritt antal kartor "
-"att visa på din jordglob (inklusive OpenStreetMap), uppmuntras du att "
-"inkludera en KDE Marble-widget i din applikation."
+"NASA World Wind eller Google Earth. Förutom att välja bland ett stort antal "
+"kartor att visa på jordgloben, inklusive OpenStreetMap, uppmuntras du att "
+"inkludera en KDE Marble-widget i ditt program."
 
 #: ../../build/doc/quickstart/marble_quickstart.rst:27
 msgid "Contents"
@@ -182,9 +182,9 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

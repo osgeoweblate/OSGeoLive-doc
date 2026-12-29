@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-08-17 21:19+0000\n"
-"PO-Revision-Date: 2025-06-13 19:39+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "qfield_quickstart/sv/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 "Generated-By: Babel 2.11.0\n"
 
 #: ../../build/doc/quickstart/qfield_quickstart.rst:9
@@ -26,7 +26,7 @@ msgstr "Detta projekt ingår endast på OSGeoLives virtuella maskindisk (VMDK)"
 
 #: ../../build/doc/quickstart/qfield_quickstart.rst:16
 msgid "QField Quickstart"
-msgstr "QField Snabbstart"
+msgstr "Snabbstart för QField"
 
 #: ../../build/doc/quickstart/qfield_quickstart.rst:18
 msgid ""
@@ -145,9 +145,9 @@ msgid ""
 "multiple layers, in this case here \"airports\" and \"County "
 "Boundaries\"."
 msgstr ""
-"Du kan identifiera funktioner genom att klicka på dem. I itasca-projektet "
-"finns det flera identifierbara lager, så du kommer att få resultat från "
-"flera lager, i det här fallet här \"flygplatser\" och \"länsgränser\"."
+"Du kan identifiera objekt genom att klicka på dem. I Itasca-projektet finns "
+"flera lager där objekt kan identifieras, så du får resultat från flera "
+"lager, i det här fallet ”airports” och ”County Boundaries”."
 
 #: ../../build/doc/quickstart/qfield_quickstart.rst:73
 msgid ""
@@ -155,9 +155,8 @@ msgid ""
 " the identification panel. You will see all attributes of this feature "
 "appear."
 msgstr ""
-"Om du vill granska attributen för en av funktionerna klickar du på "
-"funktionen i identifieringspanelen. Du kommer att se alla attribut för denna "
-"funktion visas."
+"Om du vill granska attributen för ett objekt klickar du på det i "
+"identifieringspanelen. Då visas alla objektets attribut."
 
 #: ../../build/doc/quickstart/qfield_quickstart.rst
 msgid "The hamburger menu"
@@ -209,8 +208,8 @@ msgid ""
 "digitize mode:"
 msgstr ""
 "Som standard öppnas QField i läs-/visningsläge och du kan inte göra några "
-"ändringar i redan befintliga geometrier eller lägga till nya funktioner. För "
-"att gå till digitaliseringsläge:"
+"ändringar i redan befintliga geometrier eller lägga till nya objekt. För att "
+"gå till digitaliseringsläge:"
 
 #: ../../build/doc/quickstart/qfield_quickstart.rst:106
 msgid "Click the hamburger menu on the top left corner, so you see the legend."
@@ -336,8 +335,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

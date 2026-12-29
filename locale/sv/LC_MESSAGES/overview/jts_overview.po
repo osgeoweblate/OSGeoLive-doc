@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-04 09:45+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "jts_overview/sv/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/overview/jts_overview.rst:14
 msgid "JTS"
@@ -33,10 +33,10 @@ msgid ""
 "implementation of fundamental algorithms for processing linear geometry on "
 "the 2-dimensional Cartesian plane."
 msgstr ""
-"JTS är ett bibliotek med öppen källkod som innehåller spatiala predikat och "
-"funktioner för bearbetning av geometrier. Det ger en komplett, konsekvent "
-"och robust implementering av grundläggande algoritmer för bearbetning av "
-"linjär geometri i det 2-dimensionella kartesiska planet."
+"JTS är ett bibliotek med öppen källkod för rumsliga predikat och funktioner "
+"som bearbetar geometrier. Det innehåller en fullständig, konsekvent och "
+"robust implementation av grundläggande algoritmer för linjär geometri i det "
+"tvådimensionella kartesiska planet."
 
 #: ../../build/doc/overview/jts_overview.rst:20
 msgid ""
@@ -44,10 +44,9 @@ msgid ""
 "experiment with geometry through an interactive desktop interface. JTS "
 "stability is ensured through an extensive test suite."
 msgstr ""
-"JTS innehåller \"JTS Test Builder\" som gör det möjligt för användare att "
-"köra tester och experimentera med geometri via ett interaktivt "
-"skrivbordsgränssnitt. JTS stabilitet säkerställs genom en omfattande "
-"testsvit."
+"Med \"JTS Test Builder\" kan du köra tester och experimentera med geometri i "
+"ett interaktivt skrivbordsgränssnitt. En omfattande testsvit säkerställer "
+"JTS stabilitet."
 
 #: ../../build/doc/overview/jts_overview.rst:24
 msgid ""
@@ -55,14 +54,13 @@ msgid ""
 ":doc:`geos_overview`, which is a C++ port of JTS, is used by most C based "
 "applications. Additional ports are available for C# and JavaScript."
 msgstr ""
-"JTS används av de flesta Java-baserade Open Source geospatiala "
-"applikationer, och :doc:`geos_overview`, som är en C++-port av JTS, används "
-"av de flesta C-baserade applikationer. Ytterligare portar finns tillgängliga "
-"för C# och JavaScript."
+"JTS används av de flesta Java-baserade geospatiala applikationer med öppen "
+"källkod. :doc:`geos_overview`, en C++-port av JTS, används av de flesta C-"
+"baserade applikationer. Det finns även portar för C# och JavaScript."
 
 #: ../../build/doc/overview/jts_overview.rstNone
 msgid "jts screenshot"
-msgstr "jts skärmdump"
+msgstr "Skärmbild av JTS"
 
 #: ../../build/doc/overview/jts_overview.rst:35
 msgid "Core Features"
@@ -74,7 +72,7 @@ msgstr "Geometrisk modell (punkt, linje, område)"
 
 #: ../../build/doc/overview/jts_overview.rst:38
 msgid "Geometry operations (e.g., intersect, union, within, etc.)"
-msgstr "Geometriska operationer (t.ex. skärning, förening, inom, etc.)"
+msgstr "Geometriska operationer (t.ex. skärning, union och inneslutning)"
 
 #: ../../build/doc/overview/jts_overview.rst:39
 msgid "Precision handling"
@@ -92,8 +90,8 @@ msgstr "Metriska funktioner (t.ex. kartesiskt 2D-avstånd, Hausdorff-avstånd)"
 msgid ""
 "Spatial algorithms (e.g. buffer creation, line offsets, line simplification)"
 msgstr ""
-"Spatiala algoritmer (t.ex. skapande av buffert, linjeoffset, förenkling av "
-"linjer)"
+"Rumsliga algoritmer (t.ex. buffertskapande, parallellförskjutning och "
+"förenkling av linjer)"
 
 #: ../../build/doc/overview/jts_overview.rst:43
 msgid "Geometric math functions (e.g., angles, distances, etc.)"
@@ -101,7 +99,8 @@ msgstr "Geometriska matematiska funktioner (t.ex. vinklar, avstånd etc.)"
 
 #: ../../build/doc/overview/jts_overview.rst:44
 msgid "Spatial structures (e.g. Quadtree and R-tree, Delauney triangulation)"
-msgstr "Spatiala strukturer (t.ex. Quadtree och R-tree, Delauney-triangulering)"
+msgstr ""
+"Rumsliga strukturer (t.ex. kvartsträd och R-träd, Delaunay-triangulering)"
 
 #: ../../build/doc/overview/jts_overview.rst:45
 msgid "Input/Output (e.g., WKT, GML)"
@@ -117,7 +116,7 @@ msgstr "Format som stöds"
 
 #: ../../build/doc/overview/jts_overview.rst:51
 msgid "Well Known Text (WKT) and Well Known Binary (WKB)"
-msgstr "Välkänd text (WKT) och välkänd binär (WKB)"
+msgstr "Well Known Text (WKT) och Well Known Binary (WKB)"
 
 #: ../../build/doc/overview/jts_overview.rst:52
 msgid "GML 2"
@@ -125,7 +124,7 @@ msgstr "GML 2"
 
 #: ../../build/doc/overview/jts_overview.rst:53
 msgid "Java Swing/AWT writing"
-msgstr "Java Swing/AWT-skrivning"
+msgstr "Skrivning med Java Swing/AWT"
 
 #: ../../build/doc/overview/jts_overview.rst:56
 msgid "Implemented Standards"
@@ -133,7 +132,7 @@ msgstr "Implementerade standarder"
 
 #: ../../build/doc/overview/jts_overview.rst:58
 msgid "OGC Simple Features for SQL (SFSQL)"
-msgstr "OGC enkla funktioner för SQL (SFSQL)"
+msgstr "OGC Simple Features for SQL (SFSQL)"
 
 #: ../../build/doc/overview/jts_overview.rst:61
 msgid "Details"
@@ -169,8 +168,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

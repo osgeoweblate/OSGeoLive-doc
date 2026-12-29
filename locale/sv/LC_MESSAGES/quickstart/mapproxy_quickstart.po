@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-01-21 20:28+0000\n"
-"PO-Revision-Date: 2025-06-13 19:39+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "mapproxy_quickstart/sv/>\n"
@@ -17,18 +17,18 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/quickstart/mapproxy_quickstart.rst:22
 msgid "MapProxy Quickstart"
-msgstr "MapProxy Snabbstart"
+msgstr "Snabbstart för MapProxy"
 
 #: ../../build/doc/quickstart/mapproxy_quickstart.rst:24
 msgid "MapProxy is *the* swiss army knife for all WMS and tile services. It caches, accelerates and transforms data from existing map services and serves any desktop or web GIS client."
 msgstr ""
-"MapProxy är *den* schweiziska armékniven för alla WMS- och plattjänster. Den "
-"cachelagrar, accelererar och transformerar data från befintliga karttjänster "
-"och betjänar alla GIS-klienter på skrivbordet eller webben."
+"MapProxy är ett mångsidigt verktyg för WMS- och plattjänster. Det "
+"cachelagrar, snabbar upp och omvandlar data från befintliga karttjänster och "
+"levererar dem till GIS-klienter på skrivbordet eller webben."
 
 #: ../../build/doc/quickstart/mapproxy_quickstart.rst:None
 msgid "MapProxy diagram"
@@ -37,8 +37,8 @@ msgstr "MapProxy-diagram"
 #: ../../build/doc/quickstart/mapproxy_quickstart.rst:31
 msgid "MapProxy is not only a tile cache solution, but also offers many new and innovative features like full support for WMS clients."
 msgstr ""
-"MapProxy är inte bara en tile cache-lösning, utan erbjuder också många nya "
-"och innovativa funktioner som fullt stöd för WMS-klienter."
+"MapProxy är en lösning för att cachelagra kartplattor och erbjuder bland "
+"annat fullt stöd för WMS-klienter."
 
 #: ../../build/doc/quickstart/mapproxy_quickstart.rst:34
 msgid "Contents"
@@ -79,6 +79,8 @@ msgstr "Visa i desktop GIS"
 #: ../../build/doc/quickstart/mapproxy_quickstart.rst:51
 msgid "You can add MapProxy in any WMS Desktop GIS like uDig, QGIS or gvSIG. The service URL is: `<http://localhost:8011/service?>`_"
 msgstr ""
+"Du kan lägga till MapProxy i alla WMS Desktop GIS som uDig, QGIS eller "
+"gvSIG. Tjänstens URL Är: `<http://localhost:8011/service?>`_"
 
 #: ../../build/doc/quickstart/mapproxy_quickstart.rst:53
 msgid "The MapProxy example configuration contains a few layers that use different map engines and map data. See below for more details about each layer."
@@ -88,11 +90,13 @@ msgstr ""
 
 #: ../../build/doc/quickstart/mapproxy_quickstart.rst:60
 msgid "MapProxy example in uDig"
-msgstr ""
+msgstr "Exempel på MapProxy i uDig"
 
 #: ../../build/doc/quickstart/mapproxy_quickstart.rst:60
 msgid "Single WMS layer with data from two cascaded sources and `FeatureInformation` from one source."
 msgstr ""
+"Ett WMS-lager med data från två kaskadkällor och `FeatureInformation` från "
+"en källa."
 
 #: ../../build/doc/quickstart/mapproxy_quickstart.rst:63
 msgid "Available layers"
@@ -203,9 +207,9 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

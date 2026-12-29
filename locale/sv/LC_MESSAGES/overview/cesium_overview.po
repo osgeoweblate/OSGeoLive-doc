@@ -7,20 +7,7 @@
 # Anne Ylinen, 2019
 # 
 msgid ""
-msgstr ""
-"Project-Id-Version: OSGeoLive 17.0.0\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-02 14:41+0000\n"
-"Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
-"Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
-"cesium_overview/sv/>\n"
-"Language: sv\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+msgstr "Project-Id-Version: OSGeoLive 17.0.0\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2023-02-15 20:42-0600\nPO-Revision-Date: 2026-12-29 22:39+0000\nLast-Translator: Daniel Nylander <daniel@danielnylander.se>\nLanguage-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/cesium_overview/sv/>\nLanguage: sv\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/overview/cesium_overview.rst:13
 msgid "Cesium"
@@ -40,15 +27,11 @@ msgid ""
 "browser without any plugins. It uses WebGL for hardware-accelerated "
 "graphics, and is cross-platform, cross-browser, and tuned for dynamic-data "
 "visualization."
-msgstr ""
-"Cesium är ett JavaScript-bibliotek för att skapa 3D-glober och 2D-kartor i "
-"en webbläsare utan några plugins. Det använder WebGL för hårdvaruaccelererad "
-"grafik och är plattformsoberoende, webbläsaroberoende och anpassat för "
-"visualisering av dynamisk data."
+msgstr "Cesium är ett JavaScript-bibliotek för att skapa 3D-glober och 2D-kartor i en webbläsare utan insticksmoduler. Det använder WebGL för hårdvaruaccelererad grafik, fungerar på flera plattformar och i flera webbläsare och är anpassat för visualisering av dynamiska data."
 
 #: ../../build/doc/overview/cesium_overview.rstNone
 msgid "cesium screenshot"
-msgstr "cesium skärmdump"
+msgstr "Skärmbild av Cesium"
 
 #: ../../build/doc/overview/cesium_overview.rst:30
 msgid "Core Features"
@@ -89,9 +72,7 @@ msgstr "Rita 3D-modeller med hjälp av COLLADA och glTF."
 #: ../../build/doc/overview/cesium_overview.rst:38
 msgid ""
 "Use `plugins <https://cesium.com/platform/cesiumjs/>`_ to extend Cesium."
-msgstr ""
-"Använd `plugins <https://cesium.com/platform/cesiumjs/>`_ för att utöka "
-"Cesium."
+msgstr "Utöka Cesium med `insticksmoduler <https://cesium.com/platform/cesiumjs/>`_."
 
 #: ../../build/doc/overview/cesium_overview.rst:40
 msgid "Built for Performance and Precision:"
@@ -101,17 +82,13 @@ msgstr "Byggd för prestanda och precision:"
 msgid ""
 "Optimized WebGL with batching and culling efficiently uses hardware-"
 "accelerated graphics."
-msgstr ""
-"Optimerad WebGL med batching och culling använder hårdvaruaccelererad grafik "
-"på ett effektivt sätt."
+msgstr "Optimerad WebGL använder hårdvaruaccelererad grafik effektivt genom att gruppera anrop och sålla bort osynliga objekt."
 
 #: ../../build/doc/overview/cesium_overview.rst:43
 msgid ""
 "Draw a wide range of geometries including polylines, polygons, billboards, "
 "labels, extrusions, and corridors."
-msgstr ""
-"Rita ett brett spektrum av geometrier, inklusive polylinjer, polygoner, "
-"skyltar, etiketter, profiler och korridorer."
+msgstr "Rita många typer av geometrier, däribland polylinjer, polygoner, bildskyltar, etiketter, extruderingar och korridorer."
 
 #: ../../build/doc/overview/cesium_overview.rst:44
 msgid ""
@@ -133,9 +110,7 @@ msgstr "Styr kameran och skapa flygbanor."
 msgid ""
 "Use standard widgets to control animation time, select imagery layers, and "
 "zoom to a location."
-msgstr ""
-"Använd standardwidgets för att styra animationstiden, välja bildlager och "
-"zooma till en plats."
+msgstr "Använd standardwidgetar för att styra animationstiden, välja bildlager och zooma till en plats."
 
 #: ../../build/doc/overview/cesium_overview.rst:48
 msgid "One API, Three Views:"
@@ -202,8 +177,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

@@ -4,20 +4,7 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 msgid ""
-msgstr ""
-"Project-Id-Version: OSGeoLive 17.0.0\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-01-21 20:28+0000\n"
-"PO-Revision-Date: 2025-06-13 19:39+0000\n"
-"Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
-"Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
-"eoxserver_quickstart/sv/>\n"
-"Language: sv\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+msgstr "Project-Id-Version: OSGeoLive 17.0.0\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2023-01-21 20:28+0000\nPO-Revision-Date: 2026-12-29 22:39+0000\nLast-Translator: Daniel Nylander <daniel@danielnylander.se>\nLanguage-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/eoxserver_quickstart/sv/>\nLanguage: sv\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/quickstart/eoxserver_quickstart.rst:19
 msgid "EOxServer Quickstart"
@@ -25,14 +12,7 @@ msgstr "Snabbstart för EOxServer"
 
 #: ../../build/doc/quickstart/eoxserver_quickstart.rst:21
 msgid "EOxServer is a server for presenting big Earth Observation (EO) data archives and metadata via Open Standards. It builds upon an Open Source stack of software which includes Python, :doc:`MapServer <../overview/mapserver_overview>`, Django/GeoDjango, :doc:`GDAL <../overview/gdal_overview>`, :doc:`PROJ <../overview/proj_overview>` and a :doc:`SpatiaLite <../overview/spatialite_overview>` or :doc:`PostGIS <../overview/postgis_overview>` database."
-msgstr ""
-"EOxServer är en server för presentation av stora dataarkiv och metadata för "
-"jordobservation (EO) via öppna standarder. Den bygger på en Open Source-"
-"stack av programvara som inkluderar Python, :doc:`MapServer <../overview/"
-"mapserver_overview>`, Django/GeoDjango, :doc:`GDAL <../overview/"
-"gdal_overview>`, :doc:`PROJ <../overview/proj_overview>` och en :doc:`"
-"SpatiaLite <../overview/spatialite_overview>` eller :doc:`PostGIS <../"
-"overview/postgis_overview>` databas."
+msgstr "EOxServer är en server för att visa stora arkiv med jordobservationsdata (EO) och metadata via öppna standarder. Den bygger på programvara med öppen källkod, bland annat Python, :doc:`MapServer <../overview/mapserver_overview>`, Django/GeoDjango, :doc:`GDAL <../overview/gdal_overview>`, :doc:`PROJ <../overview/proj_overview>` och en databas i :doc:`SpatiaLite <../overview/spatialite_overview>` eller :doc:`PostGIS <../overview/postgis_overview>`."
 
 #: ../../build/doc/quickstart/eoxserver_quickstart.rst:30
 msgid "This Quick Start describes how to:"
@@ -40,8 +20,7 @@ msgstr "Denna snabbstart beskriver hur du gör:"
 
 #: ../../build/doc/quickstart/eoxserver_quickstart.rst:32
 msgid "Use the Web Client to view, filter, subset, and download EO data"
-msgstr ""
-"Använd webbklienten för att visa, filtrera, dela upp och ladda ner EO-data"
+msgstr "Använd webbklienten för att visa, filtrera, välja ut och ladda ner EO-data"
 
 #: ../../build/doc/quickstart/eoxserver_quickstart.rst:33
 msgid "Use the Admin Client to inspect EO data archives"
@@ -63,7 +42,7 @@ msgstr ""
 
 #: ../../build/doc/quickstart/eoxserver_quickstart.rst:None
 msgid "EOxServer demonstration start"
-msgstr "Start av demonstration av EOxServer"
+msgstr "Start av EOxServer-demonstrationen"
 
 #: ../../build/doc/quickstart/eoxserver_quickstart.rst:49
 msgid "Work with the Web Client"
@@ -99,33 +78,19 @@ msgstr ""
 #: ../../build/doc/quickstart/eoxserver_quickstart.rst:None
 #: ../../build/doc/quickstart/eoxserver_quickstart.rst:None
 msgid "EOxServer demonstration embedded client outlines"
-msgstr "EOxServer demonstration av inbäddad klient skisserar"
+msgstr "Översikt över den inbäddade EOxServer-klienten"
 
 #: ../../build/doc/quickstart/eoxserver_quickstart.rst:69
 msgid "The Layer Selection widget can be expanded by clicking the cogwheel on the top left and it allows you to enable or disable the visibility and configure the rendering of the layers. Also, you can show or hide the streets-overlay and select the background layer. The Filters tab in this widget enables querying for different spatial and temporal values."
-msgstr ""
-"Widgeten Layer Selection kan expanderas genom att klicka på kugghjulet "
-"längst upp till vänster och gör det möjligt att aktivera eller inaktivera "
-"synligheten och konfigurera renderingen av lagren. Du kan också visa eller "
-"dölja gatuöverlägget och välja bakgrundslager. Fliken Filters i den här "
-"widgeten gör det möjligt att söka efter olika spatiala och tidsmässiga "
-"värden."
+msgstr "Du kan expandera widgeten Layer Selection genom att klicka på kugghjulet längst upp till vänster. Där kan du visa eller dölja lager och ställa in hur de renderas. Du kan också visa eller dölja gatulagret och välja bakgrundslager. På fliken Filters kan du söka efter olika rumsliga och tidsmässiga värden."
 
 #: ../../build/doc/quickstart/eoxserver_quickstart.rst:79
 msgid "Similar to a map, you can zoom and pan the currently visible time of interest and select a time of interest by drawing on the area containing the red dots. You can also hover on a dot to see the dataset ID. By clicking on the dot, the map automatically zooms to the extent of the dataset."
-msgstr ""
-"På samma sätt som på en karta kan du zooma och panorera den aktuella "
-"intressanta tiden och välja en intressant tid genom att rita på det område "
-"som innehåller de röda prickarna. Du kan också hålla muspekaren över en "
-"punkt för att se datasetets ID. Genom att klicka på punkten zoomar kartan "
-"automatiskt till datasetets omfattning."
+msgstr "Precis som på en karta kan du zooma och panorera i tidsvyn och välja en tid genom att rita i området med de röda punkterna. Håll muspekaren över en punkt för att se datamängdens id. När du klickar på punkten zoomar kartan automatiskt till datamängdens utsträckning."
 
 #: ../../build/doc/quickstart/eoxserver_quickstart.rst:88
 msgid "When a spatial filter is enabled, you can draw a bounding box, polygon or point directly on the map. The drawn feature is used for querying within the Download Tool."
-msgstr ""
-"När ett spatialt filter är aktiverat kan du rita en bounding box, polygon "
-"eller punkt direkt på kartan. Den ritade funktionen används för frågor i "
-"Download Tool."
+msgstr "När ett rumsligt filter är aktiverat kan du rita en begränsningsruta, polygon eller punkt direkt på kartan. Det ritade objektet används för sökningar i Download Tool."
 
 #: ../../build/doc/quickstart/eoxserver_quickstart.rst:95
 msgid "You can get more information of available services and metadata on the selected product by hovering on the product in the search results widget and clicking on the icon in the top right."
@@ -136,11 +101,7 @@ msgstr ""
 
 #: ../../build/doc/quickstart/eoxserver_quickstart.rst:103
 msgid "When the Download Tool is enabled, a query to the server is sent. This query includes the selected time of interest and bounding box. The results are shown in the Download widget, where you can select the format, projection and datasets to download."
-msgstr ""
-"När Download Tool är aktiverat skickas en fråga till servern. Denna fråga "
-"inkluderar den valda intressanta tiden och avgränsningsrutan. Resultaten "
-"visas i widgeten Download, där du kan välja format, projektion och dataset "
-"som ska laddas ner."
+msgstr "När Download Tool aktiveras skickas en sökning till servern. Den omfattar vald tid och begränsningsruta. Resultaten visas i widgeten Download, där du kan välja format, projektion och datamängder att ladda ner."
 
 #: ../../build/doc/quickstart/eoxserver_quickstart.rst:108
 msgid "This was a quick introduction to the EOxServer Web Client. Please refer to the `online documentation <https://docs.eoxserver.org/en/stable/users/services/webclient.html>`_ for more information on this topic."
@@ -161,40 +122,31 @@ msgstr ""
 
 #: ../../build/doc/quickstart/eoxserver_quickstart.rst:None
 msgid "EOxServer demonstration admin client login"
-msgstr "EOxServer demonstration admin klient inloggning"
+msgstr "Inloggning i EOxServers adminklient"
 
 #: ../../build/doc/quickstart/eoxserver_quickstart.rst:123
 msgid "The `Admin Client` is Djangos standard admin and allows you to configure the available data. Please feel free to explore the client. More information can be found in the `operations' guide <https://docs.eoxserver.org/en/stable/users/operations/index.html>`_."
-msgstr ""
-"\"Admin Client\" är Djangos standardadministratör och låter dig konfigurera "
-"tillgängliga data. Känn dig fri att utforska klienten. Mer information finns "
-"i guiden `operations' <https://docs.eoxserver.org/en/stable/users/operations/"
-"index.html>`_."
+msgstr "`Admin Client` är Djangos inbyggda administrationsgränssnitt och låter dig konfigurera tillgängliga data. Utforska gärna klienten. Mer information finns i `drifthandboken <https://docs.eoxserver.org/en/stable/users/operations/index.html>`_."
 
 #: ../../build/doc/quickstart/eoxserver_quickstart.rst:None
 msgid "EOxServer demonstration admin client start"
-msgstr "EOxServer demonstration admin klient start"
+msgstr "Start av EOxServers adminklient"
 
 #: ../../build/doc/quickstart/eoxserver_quickstart.rst:132
 msgid "For example, you can inspect the collection that is loaded by default by clicking the \"Collections\" link and then the \"MER_FRS_1P_RGB_reduced\" link."
-msgstr ""
-"Du kan till exempel inspektera den samling som laddas som standard genom att "
-"klicka på länken \"Samlingar\" och sedan på länken \"MER_FRS_1P_RGB_reduced\""
-"."
+msgstr "Du kan till exempel granska samlingen som läses in som standard genom att klicka på länken \"Collections\" och sedan på \"MER_FRS_1P_RGB_reduced\"."
 
 #: ../../build/doc/quickstart/eoxserver_quickstart.rst:None
 msgid "EOxServer demonstration admin client Dataset Series"
-msgstr "EOxServer demonstration admin klient Dataset Serie"
+msgstr "Datamängdsserier i EOxServers adminklient"
 
 #: ../../build/doc/quickstart/eoxserver_quickstart.rst:139
 msgid "You can preview the coverages by going back and clicking on the \"Coverages\" link."
-msgstr ""
-"Du kan förhandsgranska skydden genom att gå tillbaka och klicka på länken "
-"\"Skydd\"."
+msgstr "Du kan förhandsgranska täckningarna genom att gå tillbaka och klicka på länken \"Coverages\"."
 
 #: ../../build/doc/quickstart/eoxserver_quickstart.rst:None
 msgid "EOxServer demonstration admin client Dataset Series Management"
-msgstr "EOxServer demonstration admin klient Dataset Seriehantering"
+msgstr "Hantering av datamängdsserier i EOxServers adminklient"
 
 #: ../../build/doc/quickstart/eoxserver_quickstart.rst:146
 msgid "What Next?"
@@ -215,9 +167,7 @@ msgstr ""
 
 #: ../../build/doc/quickstart/eoxserver_quickstart.rst:153
 msgid "Read the `EOxServer Operations' Guide <https://docs.eoxserver.org/en/stable/users/operations/index.html>`_."
-msgstr ""
-"Läs Handbok för drift av OxServer <https://docs.eoxserver.org/en/stable/"
-"users/operations/index.html>`_."
+msgstr "Läs `EOxServers driftshandbok <https://docs.eoxserver.org/en/stable/users/operations/index.html>`_."
 
 #: ../../build/doc/quickstart/eoxserver_quickstart.rst:154
 msgid "Read the `EOxServer Basics <https://docs.eoxserver.org/en/stable/users/basics.html>`_."
@@ -243,9 +193,9 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

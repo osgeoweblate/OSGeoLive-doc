@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-04 09:45+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "qgis_overview/sv/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/overview/qgis_overview.rst:20
 msgid "QGIS"
@@ -28,7 +28,7 @@ msgstr "QGIS"
 
 #: ../../build/doc/overview/qgis_overview.rst:23
 msgid "Desktop GIS"
-msgstr "Desktop GIS"
+msgstr "GIS för skrivbordet"
 
 #: ../../build/doc/overview/qgis_overview.rst:25
 msgid ""
@@ -41,16 +41,16 @@ msgid ""
 "numerous vector, raster and database formats and functionality."
 msgstr ""
 "QGIS är en användarvänlig GIS-klient med öppen källkod där du kan "
-"visualisera, hantera, redigera och analysera data samt skapa utskrivbara "
-"kartor. Den innehåller kraftfulla analytiska funktioner genom integration "
-"med :doc:`GRASS <grass_overview>`, :doc:`SAGA <saga_overview>`, :doc:`Orfeo "
-"Toolbox <otb_overview>` , :doc:`GDAL/OGR <gdal_overview>` och många andra "
+"visualisera, hantera, redigera och analysera data samt skapa kartor för "
+"utskrift. Det har kraftfulla analysfunktioner genom integration med "
+":doc:`GRASS <grass_overview>`, :doc:`SAGA <saga_overview>`, :doc:`Orfeo "
+"Toolbox <otb_overview>`, :doc:`GDAL/OGR <gdal_overview>` och många andra "
 "algoritmleverantörer. Det körs på Linux, Unix, Mac OSX och Windows och "
-"stöder många vektor-, raster- och databasformat och funktionalitet."
+"stöder många vektor-, raster- och databasformat."
 
 #: ../../build/doc/overview/qgis_overview.rstNone
 msgid "qgis screenshot"
-msgstr "qgis skärmdump"
+msgstr "Skärmbild av QGIS"
 
 #: ../../build/doc/overview/qgis_overview.rst:36
 msgid "Core Features"
@@ -62,7 +62,7 @@ msgstr "Användarvänligt grafiskt användargränssnitt:"
 
 #: ../../build/doc/overview/qgis_overview.rst:40
 msgid "identify/select features"
-msgstr "identifiera/välja funktioner"
+msgstr "identifiera och välja objekt"
 
 #: ../../build/doc/overview/qgis_overview.rst:41
 msgid "edit/view/search attributes"
@@ -74,11 +74,11 @@ msgstr "projektion i realtid"
 
 #: ../../build/doc/overview/qgis_overview.rst:43
 msgid "print composer"
-msgstr "skriv ut kompositör"
+msgstr "utskriftslayout"
 
 #: ../../build/doc/overview/qgis_overview.rst:44
 msgid "feature labeling"
-msgstr "märkning av funktioner"
+msgstr "etikettering av objekt"
 
 #: ../../build/doc/overview/qgis_overview.rst:45
 msgid "change vector and raster symbology"
@@ -86,7 +86,7 @@ msgstr "ändra vektor- och rastersymboler"
 
 #: ../../build/doc/overview/qgis_overview.rst:46
 msgid "add a graticule layer"
-msgstr "lägg till ett graticule-lager"
+msgstr "lägg till ett gradnätslager"
 
 #: ../../build/doc/overview/qgis_overview.rst:47
 msgid "and more ..."
@@ -109,20 +109,18 @@ msgid ""
 "most vector formats: including ESRI shapefiles, MapInfo, SDTS and GML, "
 "OpenStreetMap vectors"
 msgstr ""
-"de flesta vektorformat: inklusive ESRI shapefiler, MapInfo, SDTS och GML, "
+"de flesta vektorformat, inklusive Esri Shapefile, MapInfo, SDTS och GML samt "
 "OpenStreetMap-vektorer"
 
 #: ../../build/doc/overview/qgis_overview.rst:53
 msgid ""
 "raster formats such as digital elevation models, aerial photography or "
 "landsat imagery"
-msgstr ""
-"rasterformat såsom digitala höjdmodeller, flygfotografier eller landsat-"
-"bilder"
+msgstr "rasterformat som digitala höjdmodeller, flygfoton eller Landsat-bilder"
 
 #: ../../build/doc/overview/qgis_overview.rst:54
 msgid "GRASS locations and mapsets"
-msgstr "GRASS-platser och kartor"
+msgstr "GRASS-projekt och kartuppsättningar"
 
 #: ../../build/doc/overview/qgis_overview.rst:55
 msgid "online spatial data served as OGC-compliant WMS, WMTS, WFS or WCS"
@@ -131,7 +129,7 @@ msgstr ""
 
 #: ../../build/doc/overview/qgis_overview.rst:56
 msgid "2.5D rendering support"
-msgstr "2.Stöd för 5D-rendering"
+msgstr "Stöd för 2,5D-rendering"
 
 #: ../../build/doc/overview/qgis_overview.rst:58
 msgid "Create, edit and export spatial data using:"
@@ -143,15 +141,15 @@ msgstr "digitaliseringsverktyg för GRASS- och shapefilformat"
 
 #: ../../build/doc/overview/qgis_overview.rst:61
 msgid "the georeferencer plugin"
-msgstr "plugin för georeferenser"
+msgstr "insticksmodulen för georeferering"
 
 #: ../../build/doc/overview/qgis_overview.rst:62
 msgid ""
 "GPS tools to import and export GPX format, convert other GPS formats to GPX,"
 " or down/upload directly to a GPS unit"
 msgstr ""
-"GPS-verktyg för import och export av GPX-format, konvertering av andra GPS-"
-"format till GPX eller nedladdning/uppladdning direkt till en GPS-enhet"
+"GPS-verktyg för att importera och exportera GPX, konvertera andra GPS-format "
+"till GPX eller överföra data direkt till och från en GPS-enhet"
 
 #: ../../build/doc/overview/qgis_overview.rst:64
 msgid ""
@@ -163,7 +161,7 @@ msgstr ""
 
 #: ../../build/doc/overview/qgis_overview.rst:66
 msgid "map algebra"
-msgstr "karta algebra"
+msgstr "kartalgebra"
 
 #: ../../build/doc/overview/qgis_overview.rst:67
 msgid "terrain analysis"
@@ -199,7 +197,7 @@ msgstr "Publicera på internet"
 
 #: ../../build/doc/overview/qgis_overview.rst:75
 msgid "Extensible plugin architecture"
-msgstr "Utökad plugin-arkitektur"
+msgstr "Utbyggbar arkitektur för insticksmoduler"
 
 #: ../../build/doc/overview/qgis_overview.rst:78
 msgid "Implemented Standards"
@@ -219,11 +217,11 @@ msgstr "**Webbplats:** https://www.qgis.org/"
 
 #: ../../build/doc/overview/qgis_overview.rst:87
 msgid "**Licence:** GNU General Public License (GPL) version 2"
-msgstr "* * Licens: * * GNU General Public License (GPL) version 2"
+msgstr "**Licens:** GNU General Public License (GPL) version 2"
 
 #: ../../build/doc/overview/qgis_overview.rst:89
 msgid "**Software Version:** |version-qgis|"
-msgstr "**Software Version:** |version-qgis|"
+msgstr "**Programversion:** |version-qgis|"
 
 #: ../../build/doc/overview/qgis_overview.rst:91
 msgid "**Supported Platforms:** Windows, Linux, Mac, Unix"
@@ -232,7 +230,8 @@ msgstr "**Plattformar som stöds:** Windows, Linux, Mac, UNIX"
 #: ../../build/doc/overview/qgis_overview.rst:93
 msgid "**Community Support:** https://qgis.org/en/site/forusers/support.html"
 msgstr ""
-"**Support till samhället:** https://qgis.org/en/site/forusers/support.html"
+"**Stöd från användargemenskapen:** https://qgis.org/en/site/forusers/"
+"support.html"
 
 #: ../../build/doc/overview/qgis_overview.rst:95
 msgid ""
@@ -260,8 +259,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

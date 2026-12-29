@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-02 14:41+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "jupyter_quickstart/sv/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/quickstart/jupyter_quickstart.rst:20
 msgid "Jupyter Notebook Quickstart"
@@ -26,10 +26,10 @@ msgstr "Snabbstart för Jupyter Notebook"
 #: ../../build/doc/quickstart/jupyter_quickstart.rst:22
 msgid "The Jupyter Notebook is a web application that allows you to create and share documents that contain live code, equations, visualizations and explanatory text. Uses include: data cleaning and transformation, numerical simulation, statistical modeling, machine learning and much more."
 msgstr ""
-"Jupyter Notebook är en webbapplikation som gör att du kan skapa och dela "
-"dokument som innehåller livekod, ekvationer, visualiseringar och förklarande "
-"text. Användningsområden inkluderar: datarengöring och transformation, "
-"numerisk simulering, statistisk modellering, maskininlärning och mycket mer."
+"Jupyter Notebook är en webbapplikation för att skapa och dela dokument med "
+"körbar kod, ekvationer, visualiseringar och förklarande text. "
+"Användningsområdena omfattar datarensning och dataomvandling, numerisk "
+"simulering, statistisk modellering och maskininlärning."
 
 #: ../../build/doc/quickstart/jupyter_quickstart.rst:28
 msgid "This Quick Start describes how to:"
@@ -41,11 +41,11 @@ msgstr "Starta en Jupyter Notebook-server"
 
 #: ../../build/doc/quickstart/jupyter_quickstart.rst:31
 msgid "Load a jupyter notebook"
-msgstr "Ladda en jupyter-anteckningsbok"
+msgstr "Ladda en Jupyter-anteckningsbok"
 
 #: ../../build/doc/quickstart/jupyter_quickstart.rst:32
 msgid "Interact with python code"
-msgstr "Interagera med pythonkod"
+msgstr "Arbeta med Python-kod"
 
 #: ../../build/doc/quickstart/jupyter_quickstart.rst:34
 msgid "Contents"
@@ -104,8 +104,8 @@ msgstr ""
 #: ../../build/doc/quickstart/jupyter_quickstart.rst:75
 msgid "Cell-> Run All: will run all the cells and show the results If everything worked as planned you should be able to see the results at the bottom of the page."
 msgstr ""
-"Cell-> Run All: kommer att köra alla celler och visa resultaten Om allt "
-"fungerade som planerat bör du kunna se resultaten längst ner på sidan."
+"Cell-> Run All: kör alla celler och visar resultaten. Om allt fungerade som "
+"planerat bör du se resultaten längst ner på sidan."
 
 #: ../../build/doc/quickstart/jupyter_quickstart.rst:79
 msgid "Have a look at the results after running all the cells."
@@ -136,22 +136,20 @@ msgstr "Låt oss nu ändra lite i koden."
 #: ../../build/doc/quickstart/jupyter_quickstart.rst:107
 msgid "In In [10] a filter was defined for the countries. Only the continent ``Africa`` is selected from the countries:"
 msgstr ""
-"I [10] definierades ett filter för länderna. Endast kontinenten ``Afrika`` "
-"är vald från länderna:"
+"I [10] definierades ett filter för länderna. Endast kontinenten ``Africa`` "
+"väljs ut:"
 
 #: ../../build/doc/quickstart/jupyter_quickstart.rst:114
 msgid "Therefore in the plot there is only the continent ``Africa``."
-msgstr "Därför finns det i handlingen bara kontinenten \"Afrika\"."
+msgstr "Diagrammet visar därför bara kontinenten ``Africa``."
 
 #: ../../build/doc/quickstart/jupyter_quickstart.rst:119
 msgid "Change the selection to ``Asia`` and rund the two cells again."
-msgstr "Ändra valet till ``Asien`` och runda de två cellerna igen."
+msgstr "Ändra valet till ``Asia`` och kör de två cellerna igen."
 
 #: ../../build/doc/quickstart/jupyter_quickstart.rst:125
 msgid "As result you will see that instead of ``Africa`` there will be ``Asia`` in the plot."
-msgstr ""
-"Som resultat kommer du att se att istället för ``Afrika`` kommer det att "
-"finnas ``Asien`` i diagrammet."
+msgstr "Då ser du att diagrammet visar ``Asia`` i stället för ``Africa``."
 
 #: ../../build/doc/quickstart/jupyter_quickstart.rst:131
 msgid "What Next?"
@@ -190,9 +188,9 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

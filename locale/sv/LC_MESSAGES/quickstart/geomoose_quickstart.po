@@ -4,24 +4,11 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 msgid ""
-msgstr ""
-"Project-Id-Version: OSGeoLive 17.0.0\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-04 09:45+0000\n"
-"Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
-"Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
-"geomoose_quickstart/sv/>\n"
-"Language: sv\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+msgstr "Project-Id-Version: OSGeoLive 17.0.0\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2023-02-15 20:42-0600\nPO-Revision-Date: 2026-12-29 22:39+0000\nLast-Translator: Daniel Nylander <daniel@danielnylander.se>\nLanguage-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/geomoose_quickstart/sv/>\nLanguage: sv\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/quickstart/geomoose_quickstart.rst:21
 msgid "GeoMoose Quickstart"
-msgstr "GeoMoose Snabbstart"
+msgstr "Snabbstart för GeoMoose"
 
 #: ../../build/doc/quickstart/geomoose_quickstart.rst:23
 msgid "GeoMoose is a browser based mapping framework for displaying distributed cartographic data. It is particularly useful for managing spatial and non-spatial data within county, city and municipal offices (from which GeoMoose originated)."
@@ -64,7 +51,7 @@ msgstr ""
 
 #: ../../build/doc/quickstart/geomoose_quickstart.rst:0
 msgid "GeoMoose Screenshot"
-msgstr "GeoMoose skärmdump"
+msgstr "Skärmbild av GeoMoose"
 
 #: ../../build/doc/quickstart/geomoose_quickstart.rst:43
 msgid "The Interfaces presented above shows:"
@@ -176,33 +163,19 @@ msgstr ""
 
 #: ../../build/doc/quickstart/geomoose_quickstart.rst:91
 msgid "Select features"
-msgstr "Välj funktioner"
+msgstr "Välj objekt"
 
 #: ../../build/doc/quickstart/geomoose_quickstart.rst:92
 msgid "You can select features from a Point, Line, Polygon, or from an existing feature. To start, click on the \"Select Features\" icon (mouse cursor icon), pick point, line, polygon and start drawing your selection in the map. You can double click the last point to finish the drawing process. If you want to adjust your selection you can do that with the \"Modify Feature\" option."
-msgstr ""
-"Du kan välja funktioner från en punkt, linje, polygon eller från en "
-"befintlig funktion. Börja med att klicka på ikonen \"Select Features\" "
-"(muspekarikonen), välj punkt, linje, polygon och börja rita ditt val på "
-"kartan. Du kan dubbelklicka på den sista punkten för att avsluta "
-"ritprocessen. Om du vill justera ditt val kan du göra det med alternativet "
-"\"Modify Feature\"."
+msgstr "Du kan välja objekt från en punkt, linje, polygon eller från en befintlig objekt. Börja med att klicka på ikonen \"Select Features\" (muspekarikonen), välj punkt, linje, polygon och börja rita ditt val på kartan. Du kan dubbelklicka på den sista punkten för att avsluta ritprocessen. Om du vill justera ditt val kan du göra det med alternativet \"Modify Feature\"."
 
 #: ../../build/doc/quickstart/geomoose_quickstart.rst:94
 msgid "You also have the option to select features based on a buffered version of what you drew. The default is to buffer by \"0\" which does nothing. Positive values expand what you drew by that distance, negative values shrink your drawing."
-msgstr ""
-"Du har också möjlighet att välja funktioner baserat på en buffrad version av "
-"det du ritade. Standardinställningen är att buffra med \"0\", vilket inte "
-"gör någonting. Positiva värden expanderar det du ritade med det avståndet, "
-"negativa värden krymper din ritning."
+msgstr "Du har också möjlighet att välja objekt baserat på en buffrad version av det du ritade. Standardinställningen är att buffra med \"0\", vilket inte gör någonting. Positiva värden expanderar det du ritade med det avståndet, negativa värden krymper din ritning."
 
 #: ../../build/doc/quickstart/geomoose_quickstart.rst:96
 msgid "Select which layer you want to select features from using the \"Query Layer\" select-box. Note: not all layers can be used with the Select Features tool. To be available for selection, a layer needs to be a vector layer and be configured for selection in the mapbook."
-msgstr ""
-"Välj vilket lager du vill välja funktioner från med hjälp av valboxen \"Query"
-" Layer\". Observera: Alla lager kan inte användas med verktyget Select "
-"Features. För att vara tillgängligt för urval måste ett lager vara ett "
-"vektorlager och konfigureras för urval i kartboken."
+msgstr "Välj vilket lager du vill välja objekt från med hjälp av valboxen \"Query Layer\". Observera: Alla lager kan inte användas med verktyget Select Features. För att vara tillgängligt för urval måste ett lager vara ett vektorlager och konfigureras för urval i kartboken."
 
 #: ../../build/doc/quickstart/geomoose_quickstart.rst:101
 msgid "You may need to scroll down in the \"Super Tab\" to find the \"Go\" button if your browser window is small."
@@ -212,11 +185,7 @@ msgstr ""
 
 #: ../../build/doc/quickstart/geomoose_quickstart.rst:106
 msgid "Finally, click the \"Go\" button to actually select the features. GeoMoose will return a summary of what was selected in the Super Tab as well, highlight the selected features on the map, and show an attribute table of the selected features."
-msgstr ""
-"Klicka slutligen på knappen \"Go\" för att faktiskt välja funktionerna. "
-"GeoMoose returnerar en sammanfattning av vad som valdes i Super Tab, "
-"markerar de valda objekten på kartan och visar en attributtabell för de "
-"valda objekten."
+msgstr "Klicka slutligen på knappen \"Go\" för att välja objekten. GeoMoose visar också en sammanfattning av urvalet i Super Tab, markerar de valda objekten på kartan och visar en attributtabell för dem."
 
 #: ../../build/doc/quickstart/geomoose_quickstart.rst:111
 msgid "If you hover over a line in the table, the corresponding feature on the map will be highlighted. Additionally, you can use the funnel icons in the table header to further filter results, and use the triangle icons in the table header to sort results. The results can be downloaded as a CSV file using the download icon to the top and left of the table."
@@ -230,7 +199,7 @@ msgstr ""
 
 #: ../../build/doc/quickstart/geomoose_quickstart.rst:115
 msgid "Search for features"
-msgstr "Sök efter funktioner"
+msgstr "Sök efter objekt"
 
 #: ../../build/doc/quickstart/geomoose_quickstart.rst:117
 msgid "You can also search for features by attribute. To start, hover over the \"Search\" menu in the toolbar and then click on the \"Search Parcels\" icon. Enter your search parameters in the Super Tab then click the \"Go!\" button."
@@ -311,9 +280,9 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-13 19:39+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "otb_quickstart/sv/>\n"
@@ -17,11 +17,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/quickstart/otb_quickstart.rst:22
 msgid "OTB Quickstart"
-msgstr "OTB Snabbstart"
+msgstr "Snabbstart för OTB"
 
 #: ../../build/doc/quickstart/otb_quickstart.rst:24
 msgid "ORFEO Toolbox library (OTB) is a high performance library for image processing targeted on remote sensing."
@@ -61,8 +61,8 @@ msgstr ""
 #: ../../build/doc/quickstart/otb_quickstart.rst:35
 msgid "CLI (command line interface). All applications can be called from a terminal starting with `otbcli_` plus the application name."
 msgstr ""
-"CLI (kommandoradsgränssnitt). Alla program kan anropas från en terminal som "
-"börjar med `otbcli_` plus programmets namn."
+"CLI (kommandoradsgränssnitt). Alla program kan anropas från en terminal med "
+"`otbcli_` följt av programmets namn."
 
 #: ../../build/doc/quickstart/otb_quickstart.rst:36
 msgid "GUI (a standalone graphical user interface in Qt). The applications can be called from a terminal with the alias `otbgui_` plus the application name. Another option is to use a small launcher (available in the :menuselection:`menu --> Geospatial --> Spatial Tools --> OTB Launcher`)."
@@ -106,9 +106,8 @@ msgstr "Visa metadatainformation i en bild"
 #: ../../build/doc/quickstart/otb_quickstart.rst:53
 msgid "You can get all the metadata information contained in an image with the command : `otbcli_ReadImageInfo` The unique parameter is the Input image file name, for example::"
 msgstr ""
-"Du kan hämta all metadatainformation som finns i en bild med kommandot: "
-"`otbcli_ReadImageInfo` Den unika parametern är namnet på bildfilen, till "
-"exempel::"
+"Du kan hämta all metadata i en bild med kommandot `otbcli_ReadImageInfo`. "
+"Den enda parametern är indatabildens filnamn, till exempel::"
 
 #: ../../build/doc/quickstart/otb_quickstart.rst:59
 msgid "Calculator on image bands"
@@ -117,10 +116,10 @@ msgstr "Kalkylator på bildband"
 #: ../../build/doc/quickstart/otb_quickstart.rst:61
 msgid "The `otbcli_otbBandMath` provides an efficient way to perform mathematical operation on image bands. The syntax is quite simple. For example to substrate two bands to study the image differences on the images `lsat7_2002_10.tif` and `lsat7_2002_20.tif`, just use the command::"
 msgstr ""
-"`otbcli_otbBandMath` ger ett effektivt sätt att utföra matematiska "
-"operationer på bildband. Syntaxen är ganska enkel. För att t.ex. substrera "
-"två band för att studera bildskillnaderna på bilderna `lsat7_2002_10.tif` "
-"och `lsat7_2002_20.tif`, använd bara kommandot::"
+"Med `otbcli_otbBandMath` kan du utföra matematiska operationer på bildband. "
+"Syntaxen är enkel. Om du till exempel vill subtrahera två band för att "
+"studera skillnaderna mellan bilderna `lsat7_2002_10.tif` och "
+"`lsat7_2002_20.tif` använder du följande kommando::"
 
 #: ../../build/doc/quickstart/otb_quickstart.rst:66
 msgid "The application is able to perform complex mathematical operations over images (threshold, logarithmic rescaling, etc). This homebrewed digital calculator is also bundled with custom functions allowing you to compute a full expression. For example, as remote sensing images measure physical values, it is possible to extract several indices with physical meaning like the NDVI (Normalized Difference Vegetation Index) for the vegetation. With the calculator you're able to compute the NDVI on a multispectral sensors images by doing::"
@@ -136,8 +135,8 @@ msgstr ""
 #: ../../build/doc/quickstart/otb_quickstart.rst:71
 msgid "The file `lsat7_2002_30.tif` corresponds to Landsat 7 red channel, `lsat7_2002_40.tif` corresponds to Near Infra-Red."
 msgstr ""
-"Filen `lsat7_2002_30.tif` motsvarar Landsat 7 röd kanal, `lsat7_2002_40.tif` "
-"motsvarar Near Infra-Red."
+"Filen `lsat7_2002_30.tif` motsvarar Landsat 7:s röda kanal och "
+"`lsat7_2002_40.tif` den nära infraröda kanalen."
 
 #: ../../build/doc/quickstart/otb_quickstart.rst:73
 msgid "You can then visualize input images and the result with the command ::"
@@ -172,10 +171,9 @@ msgstr "Utföra segmentering"
 #: ../../build/doc/quickstart/otb_quickstart.rst:97
 msgid "The OTB *Segmentation* application allows to produce a raster segmentation output with different algorithms and to scale up to large raster by producing vector outputs that you can import in a GIS software. There are four segmentation methods available in the application:"
 msgstr ""
-"OTB *Segmentation*-applikationen gör det möjligt att producera en "
-"rastersegmenteringsutgång med olika algoritmer och att skala upp till stora "
-"raster genom att producera vektorutdata som du kan importera i en GIS-"
-"programvara. Det finns fyra segmenteringsmetoder tillgängliga i programmet:"
+"OTB-programmet *Segmentation* kan segmentera raster med olika algoritmer och "
+"hantera stora raster genom att skapa vektordata som kan importeras i ett GIS-"
+"program. Programmet har fyra segmenteringsmetoder:"
 
 #: ../../build/doc/quickstart/otb_quickstart.rst:102
 msgid "Mean-Shift"
@@ -228,9 +226,9 @@ msgstr ""
 #: ../../build/doc/quickstart/otb_quickstart.rst:135
 msgid "OTB also includes a framework to perform tile-wise segmentation of very large images with theoretical guarantees of getting identical results to those without tiling called LSMS_."
 msgstr ""
-"OTB innehåller också ett ramverk för att utföra segmentering av mycket stora "
-"bilder med teoretiska garantier för att få identiska resultat som utan "
-"segmentering, kallat LSMS_."
+"OTB innehåller också ramverket LSMS_ för plattvis segmentering av mycket "
+"stora bilder, med teoretiska garantier för att resultatet blir identiskt med "
+"segmentering utan plattor."
 
 #: ../../build/doc/quickstart/otb_quickstart.rst:141
 msgid "OTB in QGis"
@@ -319,8 +317,8 @@ msgstr "Se även detaljerad dokumentation om OTB-applikationer_"
 #: ../../build/doc/quickstart/otb_quickstart.rst:202
 msgid "OTB courses with Pleiades images to learn how to use OTB applications and Monteverdi"
 msgstr ""
-"OTB-kurser med Plejaderna-bilder för att lära sig använda OTB-applikationer "
-"och Monteverdi"
+"OTB-kurser med bilder från Pléiades för dig som vill lära dig använda OTB-"
+"programmen och Monteverdi"
 
 #: ../../build/doc/quickstart/otb_quickstart.rst:204
 msgid "Follow the courses_ to learn more about OTB (see section Tutorials)."
@@ -336,9 +334,9 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

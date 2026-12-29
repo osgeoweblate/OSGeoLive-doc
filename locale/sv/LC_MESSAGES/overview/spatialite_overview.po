@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-04 09:45+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "spatialite_overview/sv/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/overview/spatialite_overview.rst:15
 msgid "SpatiaLite"
@@ -32,7 +32,9 @@ msgstr "Spatial databas"
 
 #: ../../build/doc/overview/spatialite_overview.rst:20
 msgid "SpatiaLite is an SQLite_ database engine with spatial functions added."
-msgstr "SpatiaLite är en SQLite_-databasmotor med spatiala funktioner."
+msgstr ""
+"SpatiaLite är en databasmotor baserad på SQLite_ med tillagda rumsliga "
+"funktioner."
 
 #: ../../build/doc/overview/spatialite_overview.rst:22
 msgid ""
@@ -40,14 +42,14 @@ msgid ""
 "to use and very lightweight. Each SQLite database is simply a file. You can "
 "freely copy it, compress it, and port it between Windows, Linux, MacOs etc."
 msgstr ""
-"SQLite är ett databashanteringssystem (DBMS) som är enkelt, robust, "
-"lättanvänt och mycket lättviktigt. Varje SQLite-databas är helt enkelt en "
-"fil. Du kan fritt kopiera den, komprimera den och porta den mellan Windows, "
-"Linux, MacOs etc."
+"SQLite är ett enkelt, robust och lättanvänt databashanteringssystem (DBMS) "
+"med låg resursförbrukning. Varje SQLite-databas är en enda fil. Du kan fritt "
+"kopiera och komprimera den och flytta den mellan Windows, Linux, macOS med "
+"flera."
 
 #: ../../build/doc/overview/spatialite_overview.rstNone
 msgid "spatialite screenshot"
-msgstr "spatialite skärmdump"
+msgstr "Skärmbild av SpatiaLite"
 
 #: ../../build/doc/overview/spatialite_overview.rst:33
 msgid "Core Features"
@@ -71,13 +73,13 @@ msgstr "Användarvänligt GUI"
 
 #: ../../build/doc/overview/spatialite_overview.rst:40
 msgid "Standard WKT and WKB formats"
-msgstr "Standard WKT- och WKB-format"
+msgstr "Standardformaten WKT och WKB"
 
 #: ../../build/doc/overview/spatialite_overview.rst:41
 msgid ""
 "SQL spatial functions such as AsText(), GeomFromText(), Area(), PointN() ..."
 msgstr ""
-"SQL spatiala funktioner som AsText(), GeomFromText(), Area(), PointN() ..."
+"Spatiala SQL-funktioner som AsText(), GeomFromText(), Area(), PointN() ..."
 
 #: ../../build/doc/overview/spatialite_overview.rst:42
 msgid ""
@@ -103,12 +105,12 @@ msgstr "Importera och exportera till shapefiler"
 msgid ""
 "Coordinate reprojection via PROJ.4 and EPSG geodetic parameters dataset"
 msgstr ""
-"Återprojicering av koordinater via PROJ.4 och EPSG:s dataset med geodetiska "
+"Omprojektion av koordinater via PROJ.4 och EPSG:s datamängd med geodetiska "
 "parametrar"
 
 #: ../../build/doc/overview/spatialite_overview.rst:47
 msgid "Locale charsets via GNU libiconv"
-msgstr "Lokalt teckensnitt via GNU libiconv"
+msgstr "Teckenuppsättningar för lokaler via GNU libiconv"
 
 #: ../../build/doc/overview/spatialite_overview.rst:48
 msgid "Spatial Index based on the SQLite's RTree extension"
@@ -135,14 +137,14 @@ msgid ""
 "Specific support for ISO-Metadata, SLD/SE styles and SVG graphics.XML "
 "documents can be queried using standard XPath syntax."
 msgstr ""
-"Åtkomst till XML-dokument, lagrade BLOB-komprimerade binära objekt, "
-"inklusive syntaktiska \"välformade\" och XSF-schema valideringsbegränsade "
-"kontroller. Specifikt stöd för ISO-Metadata, SLD/SE-stilar och SVG-grafik. "
-"XML-dokument kan efterfrågas med hjälp av standard XPath-syntax."
+"Åtkomst till XML-dokument som lagrats som komprimerade binärobjekt (BLOB), "
+"med kontroll av syntaktisk välformning och validering mot XSF-scheman. "
+"Särskilt stöd finns för ISO-metadata, SLD/SE-stilar och SVG-grafik. XML-"
+"dokument kan sökas med vanlig XPath-syntax."
 
 #: ../../build/doc/overview/spatialite_overview.rst:52
 msgid "Query external WFS servers."
-msgstr "Fråga efter externa WFS-servrar."
+msgstr "Gör frågor mot externa WFS-servrar."
 
 #: ../../build/doc/overview/spatialite_overview.rst:53
 msgid ""
@@ -198,8 +200,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

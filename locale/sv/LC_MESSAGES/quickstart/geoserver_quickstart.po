@@ -4,20 +4,7 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 msgid ""
-msgstr ""
-"Project-Id-Version: OSGeoLive 17.0.0\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-01-21 20:28+0000\n"
-"PO-Revision-Date: 2025-06-13 19:39+0000\n"
-"Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
-"Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
-"geoserver_quickstart/sv/>\n"
-"Language: sv\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+msgstr "Project-Id-Version: OSGeoLive 17.0.0\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2023-01-21 20:28+0000\nPO-Revision-Date: 2026-12-29 22:39+0000\nLast-Translator: Daniel Nylander <daniel@danielnylander.se>\nLanguage-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/geoserver_quickstart/sv/>\nLanguage: sv\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:28
 msgid "GeoServer Quickstart"
@@ -25,11 +12,7 @@ msgstr "Snabbstart för GeoServer"
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:30
 msgid "GeoServer is a java application for serving maps (and data) for other clients (such as web browsers) to draw. GeoServer comes with a browser-based management interface and connects to multiple data sources at the back end."
-msgstr ""
-"GeoServer är en java-applikation för att servera kartor (och data) som andra "
-"klienter (t.ex. webbläsare) kan rita. GeoServer levereras med ett "
-"webbläsarbaserat hanteringsgränssnitt och ansluter till flera datakällor på "
-"baksidan."
+msgstr "GeoServer är ett Java-program som tillhandahåller kartor och data som andra klienter (t.ex. webbläsare) kan rita upp. GeoServer har ett webbläsarbaserat administrationsgränssnitt och ansluter till flera datakällor i bakgrunden."
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:34
 msgid "This Quick Start describes how to:"
@@ -41,7 +24,7 @@ msgstr "lägga till en vektor- och rasterdatakälla i GeoServer"
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:37
 msgid "apply color to map features using styling"
-msgstr "applicera färg på kartfunktioner med hjälp av styling"
+msgstr "geografiska objekt färgsätts med hjälp av stilar"
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:38
 msgid "test the layers in a simple web map"
@@ -147,12 +130,11 @@ msgstr ""
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:101
 msgid "Click on :guilabel:`Add new Store`. You will see this page:"
-msgstr ""
-"Klicka på :guilabel:`Lägg till ny butik`. Du kommer att se den här sidan:"
+msgstr "Klicka på :guilabel:`Lägg till ny datakälla`. Då visas den här sidan:"
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:0
 msgid "The New Store page"
-msgstr "Sidan Ny butik"
+msgstr "Sidan Ny datakälla"
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:108
 msgid "Select the :guilabel:`Directory of spatial files`. You will see the following:"
@@ -160,7 +142,7 @@ msgstr "Välj :guilabel:`Directory of spatial files`. Du kommer att se följande
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:0
 msgid "Filling in the New Store page"
-msgstr "Fylla i sidan för den nya butiken"
+msgstr "Fylla i sidan för den nya datakällan"
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:115
 msgid "Type in a name for the Data Store (for example, *Natural Earth*) and fill in the URL to the data set - in this case :file:`/usr/local/share/data/natural_earth2/`. You can use the browse button to find the directory if your data is somewhere else."
@@ -239,71 +221,71 @@ msgstr ""
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:159
 msgid "To get started, lets style the Land and Ocean datasets. You can create SLD files using a simple text editor, but sometimes a graphical editor is better. There are several options here but |UG| allows you to open the shapefiles directly and apply simple styles using a GUI. It also provides a simple editor to modify the XML if I need to."
-msgstr ""
+msgstr "För att komma igång kan vi utforma datauppsättningarna Land och Ocean. Du kan skapa SLD-filer med hjälp av en enkel textredigerare, men ibland är en grafisk redigerare bättre. Det finns flera alternativ här men |UG| låter dig öppna shapefilerna direkt och tillämpa enkla stilar med hjälp av ett GUI. Det ger också en enkel redigerare för att ändra XML vid behov."
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:166
 msgid "Using |UG| to create simple styles"
-msgstr ""
+msgstr "Använda |UG| för att skapa enkla stilar"
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:170
 msgid "For more details on how to use |UG| see the :doc:`uDig Quickstart <../quickstart/udig_quickstart>`"
-msgstr ""
+msgstr "Mer information om hur du använder |UG| finns i :doc:`uDig Quickstart <../quickstart/udig_quickstart>`"
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:172
 msgid "Open |UG| and add the shapefiles (using the add data button in the top left hand corner)."
-msgstr ""
+msgstr "Öppna |UG| och lägg till shapefilerna (med hjälp av knappen Lägg till data i det övre vänstra hörnet)."
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:174
 msgid "Drag the ne_10m_land and ne_10m_ocean tables into the map window. |UG| automatically applies a style (so you can see the data)."
-msgstr ""
+msgstr "Dra tabellerna ne_10m_land och ne_10m_ocean till kartfönstret. |UG| tillämpar automatiskt en stil (så att du kan se data)."
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:0
 msgid "Default Styling in uDig"
-msgstr ""
+msgstr "Standardstil i uDig"
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:182
 msgid "In the :ref:`Layer list <Layer_list>` select the style button (it looks like an artist's palette)."
-msgstr ""
+msgstr "I :ref:`Layer list <Layer_list>` väljer du stilknappen (den ser ut som en konstnärspalett)."
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:None
 msgid "The Layer list window"
-msgstr ""
+msgstr "Fönstret Lista över lager"
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:191
 msgid "This will open the :ref:`Style Pane <Style_Pane>`."
-msgstr ""
+msgstr "Detta öppnar :ref:`Style Pane <Style_Pane>`."
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:192
 msgid "In the simple window we can easily select a nice blue for the oceans by clicking on the colored box on the fill tab and choosing from the color picker it produces. We can also increase the opacity of the fill to 100% to make the color look better. Pick the same blue for the border color so it will match."
-msgstr ""
+msgstr "I det enkla fönstret kan vi enkelt välja en lämplig blå färg för haven genom att klicka på den färgade rutan på fliken för fyllning och välja från färgväljaren som öppnas. Vi kan också öka fyllningens opacitet till 100 % för att få färgen att se bättre ut. Välj samma blå färg för kantfärgen så att den matchar."
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:0
 msgid "The Style Pane"
-msgstr ""
+msgstr "Fönstret Stil"
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:204
 msgid "Click ``OK`` and |UG| will display the changes."
-msgstr ""
+msgstr "Klicka på ``OK`` och |UG| kommer att visa ändringarna."
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:0
 msgid "Blue Oceans"
-msgstr ""
+msgstr "Blå oceaner"
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:211
 msgid "Repeat the steps above to change the color of the land layer. You can use the ``define custom colors`` section to create your preferred color."
-msgstr ""
+msgstr "Upprepa stegen ovan för att ändra färg på landlagret. I avsnittet ``define custom colors`` kan du skapa den färg du vill ha."
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:0
 msgid "Defining a nicer land color"
-msgstr ""
+msgstr "Definiera en finare markfärg"
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:219
 msgid "This gives a nice looking basic world map."
-msgstr ""
+msgstr "Detta ger en snygg grundläggande världskarta."
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:None
 msgid "A basic word map"
-msgstr ""
+msgstr "En enkel världskarta"
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:227
 msgid "Adding the style to GeoServer"
@@ -327,9 +309,7 @@ msgstr ""
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:235
 msgid "Select the ``Add New Style`` link. At the bottom of that page is a file upload box and a browse button."
-msgstr ""
-"Välj länken ``Lägg till ny stil``. Längst ner på den sidan finns en "
-"filuppladdningsruta och en bläddringsknapp."
+msgstr "Välj länken ``Add New Style``. Längst ner på den sidan finns en filuppladdningsruta och en bläddringsknapp."
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:237
 msgid "Clicking browse to find the files you just saved."
@@ -401,7 +381,7 @@ msgstr ""
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:294
 msgid ":doc:`uDig <../overview/udig_overview>`"
-msgstr ""
+msgstr ":doc:`uDig <../overview/udig_overview>`"
 
 #: ../../build/doc/quickstart/geoserver_quickstart.rst:295
 msgid ":doc:`OpenLayers <../overview/openlayers_overview>`"
@@ -527,9 +507,9 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

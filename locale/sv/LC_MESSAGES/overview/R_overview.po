@@ -7,20 +7,7 @@
 # Anne Ylinen, 2020
 # 
 msgid ""
-msgstr ""
-"Project-Id-Version: OSGeoLive 17.0.0\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-13 19:39+0000\n"
-"Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
-"Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
-"r_overview/sv/>\n"
-"Language: sv\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+msgstr "Project-Id-Version: OSGeoLive 17.0.0\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2023-02-15 20:42-0600\nPO-Revision-Date: 2026-12-29 22:39+0000\nLast-Translator: Daniel Nylander <daniel@danielnylander.se>\nLanguage-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/r_overview/sv/>\nLanguage: sv\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/overview/R_overview.rst:14
 msgid "R"
@@ -38,13 +25,7 @@ msgid ""
 "(modules that extend the capabilities of R) that provide access to a huge "
 "number of traditional and state of the art algorithms (). R and its packages"
 " are able to process point, line, polygon, networks, grid data (etc.)."
-msgstr ""
-"R är en kraftfull, allmänt använd mjukvarumiljö för statistiska beräkningar "
-"och grafik som utmärker sig för att analysera och bearbeta geografiska "
-"datamängder. Geospatiala analysfunktioner inom R finns tillgängliga i R-"
-"paket (moduler som utökar funktionerna i R) som ger tillgång till ett stort "
-"antal traditionella och toppmoderna algoritmer (). R och dess paket kan "
-"bearbeta punkt-, linje-, polygon-, nätverks-, rutnätsdata (etc.)."
+msgstr "R är en kraftfull och flitigt använd miljö för statistiska beräkningar och grafik som lämpar sig väl för att analysera och bearbeta geografiska datamängder. R-paket (moduler som utökar R:s funktioner) ger tillgång till många traditionella och avancerade algoritmer. R och dess paket kan bearbeta bland annat punkt-, linje-, polygon-, nätverks- och rutnätsdata."
 
 #: ../../build/doc/overview/R_overview.rst:27
 msgid ""
@@ -56,16 +37,7 @@ msgid ""
 "drastically reduce computational time and increase these capability. Several"
 " packages provide connection with other OSGeo tools and software. You can "
 "easily plug R with GRASS-GIS, Qgis, postgreSQL and postGIS."
-msgstr ""
-"Användarna kan utföra ett brett spektrum av uppgifter, t.ex. "
-"bildklassificering, statistisk analys för att dra slutsatser om spatiala "
-"relationer och mönster, och andra uppgifter som anges i kärnfunktionerna "
-"nedan. De funktioner som är tillgängliga via R kompletterar och förbättrar "
-"de funktioner som finns i GIS- och bildbehandlingsprogram. Genom att använda "
-"paket för parallellisering kan användare drastiskt minska beräkningstiden "
-"och öka denna kapacitet. Flera paket tillhandahåller anslutning till andra "
-"OSGeo-verktyg och programvara. Du kan enkelt ansluta R till GRASS-GIS, Qgis, "
-"postgreSQL och postGIS."
+msgstr "Användare kan utföra många uppgifter, till exempel bildklassificering och statistiska analyser för att dra slutsatser om rumsliga relationer och mönster bland objekt, samt de uppgifter som anges bland kärnfunktionerna nedan. R kompletterar och utvecklar funktionerna i GIS- och bildbehandlingsprogram. Med paket för parallellisering kan beräkningstiden minskas avsevärt och kapaciteten ökas. Flera paket ger anslutningar till andra OSGeo-verktyg och program. R kan enkelt kopplas till GRASS GIS, QGIS, PostgreSQL och PostGIS."
 
 #: ../../build/doc/overview/R_overview.rst:36
 msgid ""
@@ -100,7 +72,7 @@ msgstr ""
 
 #: ../../build/doc/overview/R_overview.rstNone
 msgid "R screenshot"
-msgstr "R skärmdump"
+msgstr "Skärmbild av R"
 
 #: ../../build/doc/overview/R_overview.rst:57
 msgid "Core Features"
@@ -118,15 +90,12 @@ msgstr ""
 msgid ""
 "Currently (2017/08/11), the CRAN package repository features 11239 available"
 " packages."
-msgstr ""
-"För närvarande (2017/08/11) innehåller CRAN-paketförrådet 11239 tillgängliga "
-"paket."
+msgstr "Den 2017-08-11 innehöll CRAN:s paketförråd 11 239 tillgängliga paket."
 
 #: ../../build/doc/overview/R_overview.rst:61
 msgid ""
 "Hundreds of community contributed add-on packages for spatial statistics"
-msgstr ""
-"Hundratals tilläggspaket för spatial statistik som tagits fram av samhället"
+msgstr "Hundratals tilläggspaket för rumslig statistik från användargemenskapen"
 
 #: ../../build/doc/overview/R_overview.rst:62
 msgid "Classes for spatial data"
@@ -158,7 +127,7 @@ msgstr "Kraftfulla algoritmer för rasterbearbetning"
 
 #: ../../build/doc/overview/R_overview.rst:69
 msgid "Remote sensing"
-msgstr "Avkänning på distans"
+msgstr "Fjärranalys"
 
 #: ../../build/doc/overview/R_overview.rst:70
 msgid "Bayesian spatial analysis"
@@ -191,8 +160,7 @@ msgstr "**Plattformar som stöds:** Windows, Linux, Mac, UNIX"
 #: ../../build/doc/overview/R_overview.rst:84
 msgid ""
 "**Community Support:** https://cran.r-project.org/web/views/Spatial.html"
-msgstr ""
-"**Gemenskapssupport:** https://cran.r-project.org/web/views/Spatial.html"
+msgstr "**Stöd från användargemenskapen:** https://cran.r-project.org/web/views/Spatial.html"
 
 #: ../../build/doc/overview/R_overview.rst:86
 msgid ""
@@ -220,8 +188,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

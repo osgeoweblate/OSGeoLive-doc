@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-02 14:41+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "xygrib_overview/sv/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/overview/xygrib_overview.rst:14
 msgid "XyGrib"
@@ -40,17 +40,15 @@ msgid ""
 "members of the sailing community, private and sport aviators, farmers, "
 "weather buffs and many more."
 msgstr ""
-"XyGrib är en Grib-filläsare som visualiserar meteorologiska data och ger en "
-"off-line-funktion för att analysera väderprognoser eller hindcasts. XyGrib "
-"är en fortsättning på mjukvarupaketet zyGrib med ett nytt team av "
-"volontärer. Det är avsett att användas som en kapabel väderarbetsstation för "
-"alla som har ett seriöst intresse av att undersöka väder. Detta skulle "
-"inkludera medlemmar i segelsamhället, privata och sportflygare, jordbrukare, "
-"väderfantaster och många fler."
+"XyGrib läser GRIB-filer och visualiserar meteorologiska data så att "
+"väderprognoser och efterhandsprognoser kan analyseras offline. XyGrib är en "
+"fortsättning på zyGrib med ett nytt team av volontärer. Det är en "
+"väderarbetsstation för alla som är seriöst intresserade av väder, däribland "
+"seglare, privat- och sportflygare, jordbrukare och väderentusiaster."
 
 #: ../../build/doc/overview/xygrib_overview.rstNone
 msgid "xygrib screenshot"
-msgstr "xygrib skärmdump"
+msgstr "Skärmbild av XyGrib"
 
 #: ../../build/doc/overview/xygrib_overview.rst:29
 msgid "Core Features"
@@ -130,8 +128,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-01-17 21:23+0000\n"
-"PO-Revision-Date: 2025-06-04 09:45+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "saga_overview/sv/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/overview/saga_overview.rst:14
 msgid "SAGA"
@@ -28,7 +28,7 @@ msgstr "SAGA"
 
 #: ../../build/doc/overview/saga_overview.rst:17
 msgid "Desktop GIS"
-msgstr "Desktop GIS"
+msgstr "GIS för skrivbordet"
 
 #: ../../build/doc/overview/saga_overview.rst:19
 msgid ""
@@ -42,13 +42,12 @@ msgid ""
 " a GUI, the command line or by using the C++ API."
 msgstr ""
 "SAGA (System for Automated Geoscientific Analyses) är ett geografiskt "
-"informationssystem (GIS) med öppen källkod som används för att redigera och "
-"analysera spatiala data. Det innehåller ett stort antal moduler för analys "
-"av vektor- (punkt, linje och polygon), tabell-, rutnäts- och bilddata. "
-"Paketet innehåller bl.a. moduler för geostatistik, bildklassificering, "
-"projektioner, simulering av dynamiska processer (hydrologi, "
-"landskapsutveckling) och terränganalys. Funktionaliteten kan nås via ett "
-"GUI, kommandoraden eller genom att använda C++ API."
+"informationssystem (GIS) med öppen källkod för att redigera och analysera "
+"rumsliga data. Det innehåller många moduler för analys av vektor-, tabell-, "
+"rutnäts- och bilddata. Bland annat finns moduler för geostatistik, "
+"bildklassificering, projektioner, simulering av dynamiska processer "
+"(hydrologi och landskapsutveckling) samt terränganalys. Funktionerna nås via "
+"ett grafiskt gränssnitt, kommandoraden eller C++-API:et."
 
 #: ../../build/doc/overview/saga_overview.rst:28
 msgid ""
@@ -56,13 +55,13 @@ msgid ""
 "is located in the Institute of Geography at the University of Hamburg, with "
 "contributions from the growing world wide community."
 msgstr ""
-"SAGA har varit under utveckling sedan 2001, och centrum för SAGA-"
-"utvecklingen ligger vid Institute of Geography vid Hamburgs universitet, med "
-"bidrag från den växande världsomspännande gemenskapen."
+"SAGA har utvecklats sedan 2001. Utvecklingens centrum finns vid geografiska "
+"institutet vid Hamburgs universitet, med bidrag från en växande "
+"internationell användargemenskap."
 
 #: ../../build/doc/overview/saga_overview.rstNone
 msgid "saga screenshot"
-msgstr "saga skärmdump"
+msgstr "Skärmbild av SAGA"
 
 #: ../../build/doc/overview/saga_overview.rst:39
 msgid "Core Features"
@@ -82,15 +81,15 @@ msgstr "Importera/exportera till olika filformat"
 
 #: ../../build/doc/overview/saga_overview.rst:44
 msgid "Reprojection/Resampling of data"
-msgstr "Reprojicering/omsampling av data"
+msgstr "Omprojektion och omsampling av data"
 
 #: ../../build/doc/overview/saga_overview.rst:45
 msgid "Manipulation of vector data (merging/intersection/attributes)"
-msgstr "Manipulering av vektordata (sammanslagning/korsning/attribut)"
+msgstr "Bearbetning av vektordata (sammanslagning, skärning, attribut)"
 
 #: ../../build/doc/overview/saga_overview.rst:46
 msgid "Manipulation of point clouds from lidar data"
-msgstr "Manipulering av punktmoln från lidardata"
+msgstr "Bearbetning av punktmoln från lidardata"
 
 #: ../../build/doc/overview/saga_overview.rst:47
 msgid "Raster data: interpolation, cost analysis, ..."
@@ -106,8 +105,8 @@ msgid ""
 "Digital Terrain Analysis: generate geomorphometric indexes, channel "
 "networks, profiles, contour lines, ..."
 msgstr ""
-"Digital Terrain Analysis: generera geomorfometriska index, kanalnätverk, "
-"profiler, konturlinjer, ..."
+"Digital terränganalys: skapa geomorfometriska index, kanalnät, profiler och "
+"höjdkurvor …"
 
 #: ../../build/doc/overview/saga_overview.rst:50
 msgid "Geostatistics: modules for variogram fitting and kriging"
@@ -181,8 +180,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

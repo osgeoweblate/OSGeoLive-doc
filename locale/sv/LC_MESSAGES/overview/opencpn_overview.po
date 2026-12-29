@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-02 14:41+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "opencpn_overview/sv/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/overview/opencpn_overview.rst:16
 msgid "OpenCPN"
@@ -37,10 +37,10 @@ msgid ""
 "developed by a team of active sailors using real world conditions for "
 "program testing and refinement."
 msgstr ""
-"OpenCPN tillhandahåller gratis navigationsprogramvara för användning vid "
-"rodret på fartyg av alla typer och storlekar, samt offline för "
-"ruttplanering. Den har utvecklats av ett team av aktiva seglare som använder "
-"verkliga förhållanden för programtestning och förfining."
+"OpenCPN erbjuder kostnadsfri navigationsprogramvara för användning vid "
+"rodret på fartyg av alla typer och storlekar, och för ruttplanering utan "
+"nätanslutning. Den har utvecklats av ett team aktiva seglare som testar och "
+"förbättrar programmet under verkliga förhållanden."
 
 #: ../../build/doc/overview/opencpn_overview.rst:22
 msgid ""
@@ -49,10 +49,10 @@ msgid ""
 "predictions. Information received by standard radio links describing the "
 "position and intent of other vessels can also be shown."
 msgstr ""
-"OpenCPN visar användaren fartygets aktuella position, hastighet och kurs "
-"överlagrade på noggranna sjökortsbilder, tidvatten- och strömförutsägelser. "
-"Information som tas emot via standardradiolänkar och som beskriver andra "
-"fartygs position och avsikter kan också visas."
+"OpenCPN visar fartygets aktuella position, hastighet och kurs ovanpå "
+"detaljerade sjökort samt prognoser för tidvatten och strömmar. Det kan också "
+"visa information som tas emot via vanliga radiolänkar om andra fartygs "
+"positioner och avsikter."
 
 #: ../../build/doc/overview/opencpn_overview.rst:24
 msgid ""
@@ -61,14 +61,13 @@ msgid ""
 "waypoints allowing interface to an external autopilot for precise course "
 "following."
 msgstr ""
-"När värdfartyget rör sig väljs nya sjökort ut och visas med den upplösning "
-"och detaljrikedom som användaren har angett. Dessutom kan användaren ange "
-"rutter och waypoints, vilket möjliggör gränssnitt till en extern autopilot "
-"för exakt kursföljning."
+"När det egna fartyget rör sig väljs nya sjökort och visas med den upplösning "
+"och detaljrikedom som användaren angett. Användaren kan också ange rutter "
+"och brytpunkter för att styra en extern autopilot längs kursen."
 
 #: ../../build/doc/overview/opencpn_overview.rstNone
 msgid "opencpn screenshot"
-msgstr "opencpn skärmdump"
+msgstr "Skärmbild av OpenCPN"
 
 #: ../../build/doc/overview/opencpn_overview.rst:34
 msgid "Core Features"
@@ -80,7 +79,7 @@ msgstr "OpenCPN stöder:"
 
 #: ../../build/doc/overview/opencpn_overview.rst:38
 msgid "BSB raster, C-MAP (CM93/2) and S-57 ENC vector charts"
-msgstr "BSB raster, C-MAP (CM93/2) och S-57 ENC vektorkartor"
+msgstr "BSB-raster, C-MAP (CM93/2) och S-57 ENC-vektorkort"
 
 #: ../../build/doc/overview/opencpn_overview.rst:39
 msgid "AIS input decoding"
@@ -90,12 +89,12 @@ msgstr "Avkodning av AIS-ingång"
 msgid ""
 "NMEA GPS or `Gpsd <https://www.berlios.de/software/gpsd/>`_ daemon input"
 msgstr ""
-"Inmatning av NMEA GPS eller `Gpsd <https://www.berlios.de/software/gpsd/>`_ "
-"daemon"
+"Indata från NMEA GPS eller demonen `Gpsd <https://www.berlios.de/software/"
+"gpsd/>`_"
 
 #: ../../build/doc/overview/opencpn_overview.rst:41
 msgid "Waypoint / autopilot navigation"
-msgstr "Navigering med waypoint/autopilot"
+msgstr "Navigering med vägpunkter/autopilot"
 
 #: ../../build/doc/overview/opencpn_overview.rst:42
 msgid "Unlimited route/mark creation"
@@ -103,7 +102,7 @@ msgstr "Obegränsat skapande av rutter/markeringar"
 
 #: ../../build/doc/overview/opencpn_overview.rst:43
 msgid "Quilted charts"
-msgstr "Quiltade sjökort"
+msgstr "Sammanfogade sjökort"
 
 #: ../../build/doc/overview/opencpn_overview.rst:44
 msgid "International language support"
@@ -127,7 +126,7 @@ msgstr "**Webbplats:** https://www.opencpn.org"
 
 #: ../../build/doc/overview/opencpn_overview.rst:53
 msgid "**Licence:** GNU General Public License (GPL) version 2"
-msgstr "* * Licens: * * GNU General Public License (GPL) version 2"
+msgstr "**Licens:** GNU General Public License (GPL) version 2"
 
 #: ../../build/doc/overview/opencpn_overview.rst:55
 msgid "**Software Version:** |version-opencpn|"
@@ -159,8 +158,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-16 19:00+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "josm_overview/sv/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/overview/josm_overview.rst:15
 msgid "JOSM"
@@ -28,15 +28,15 @@ msgstr "JOSM"
 
 #: ../../build/doc/overview/josm_overview.rst:18
 msgid "Desktop Editor for OpenStreetMap data"
-msgstr "Skrivbordredigerare för OpenStreetMap-data"
+msgstr "Skrivbordsredigerare för OpenStreetMap-data"
 
 #: ../../build/doc/overview/josm_overview.rst:20
 msgid ""
 "JOSM is a feature rich, extensible, offline desktop editor for OpenStreetMap"
 " (OSM) data, written in Java."
 msgstr ""
-"JOSM är en funktionsrik, utbyggbar, offline skrivbordsredigerare för "
-"OpenStreetMap (OSM) data, skriven i Java."
+"JOSM är en funktionsrik och utbyggbar skrivbordsredigerare för OpenStreetMap-"
+"data (OSM) som fungerar offline och är skriven i Java."
 
 #: ../../build/doc/overview/josm_overview.rst:22
 msgid ""
@@ -46,23 +46,22 @@ msgid ""
 "OSM database. GPX tracks, are usually downloaded in advance from a GPS "
 "receiver or from other sources."
 msgstr ""
-"Det stöder inläsning av fristående GPX-spår och GPX-spårdata samt redigering "
-"av befintliga noder (punkter), vägar (linjer), metadatataggar (namn/"
-"värdeinformation) och relationer (ordnad sekvens av punkter och linjer) från "
-"OSM-databasen. GPX-spår laddas vanligtvis ner i förväg från en GPS-mottagare "
-"eller från andra källor."
+"Det går att läsa in fristående GPX-spår och GPX-spårdata samt redigera "
+"befintliga noder (punkter), vägar (linjer), metadatataggar (namn och värde) "
+"och relationer (ordnade följder av punkter och linjer) från OSM-databasen. "
+"GPX-spår hämtas vanligtvis i förväg från en GPS-mottagare eller andra källor."
 
 #: ../../build/doc/overview/josm_overview.rst:25
 msgid ""
 "A number of specialised plugins have been written for JOSM, which are "
 "available for download and install."
 msgstr ""
-"Ett antal specialiserade plugins har skrivits för JOSM, som finns "
-"tillgängliga för nedladdning och installation."
+"Det finns flera specialiserade insticksmoduler för JOSM att hämta och "
+"installera."
 
 #: ../../build/doc/overview/josm_overview.rstNone
 msgid "josm screenshot"
-msgstr "josm skärmdump"
+msgstr "Skärmbild av JOSM"
 
 #: ../../build/doc/overview/josm_overview.rst:34
 msgid "Core Features"
@@ -70,7 +69,7 @@ msgstr "Kärnfunktioner"
 
 #: ../../build/doc/overview/josm_overview.rst:36
 msgid "Common GIS Desktop Interface tools:"
-msgstr "Vanliga GIS Desktop Interface-verktyg:"
+msgstr "Vanliga verktyg i GIS-skrivbordets gränssnitt:"
 
 #: ../../build/doc/overview/josm_overview.rst:38
 msgid ""
@@ -106,7 +105,7 @@ msgstr "bilder (.jpg)"
 
 #: ../../build/doc/overview/josm_overview.rst:49
 msgid "Imagery:"
-msgstr "Bildspråk:"
+msgstr "Bildmaterial:"
 
 #: ../../build/doc/overview/josm_overview.rst:51
 msgid ""
@@ -130,12 +129,13 @@ msgstr ""
 
 #: ../../build/doc/overview/josm_overview.rst:56
 msgid "Ways: split, combine, reverse, simplify, unglue ways, and more."
-msgstr "Sätt: dela, kombinera, vända, förenkla, limma fast sätt och mycket mer."
+msgstr "Linjer: dela, kombinera, vända, förenkla och lossa linjer, med mera."
 
 #: ../../build/doc/overview/josm_overview.rst:57
 msgid "Areas: join overlapping areas, create multi-polygon, and more."
 msgstr ""
-"Areas: sammanfoga överlappande områden, skapa multipolygon och mycket mer."
+"Områden: sammanfoga överlappande områden, skapa multipolygoner och mycket "
+"mer."
 
 #: ../../build/doc/overview/josm_overview.rst:59
 msgid "Audio mapping: survey recording management."
@@ -148,8 +148,8 @@ msgstr "Fotokartläggning: hantering av kartläggningsbilder."
 #: ../../build/doc/overview/josm_overview.rst:63
 msgid "Plugins: A list of specialized plugins are available for download."
 msgstr ""
-"Insticksprogram: En lista över specialiserade plugins finns tillgängliga för "
-"nedladdning."
+"Insticksmoduler: En lista över specialiserade insticksmoduler finns att "
+"ladda ner."
 
 #: ../../build/doc/overview/josm_overview.rst:67
 msgid "Implemented Standards"
@@ -177,8 +177,8 @@ msgid ""
 "**Licence:** GNU General Public License (GPL) version 2. Note: JOSM plugins "
 "may use other licences."
 msgstr ""
-"**Licens:** GNU General Public License (GPL) version 2. Obs: JOSM-plugins "
-"kan använda andra licenser."
+"**Licens:** GNU General Public License (GPL) version 2. Obs! JOSM:s "
+"insticksmoduler kan använda andra licenser."
 
 #: ../../build/doc/overview/josm_overview.rst:79
 msgid "**Software Version:** r11427"
@@ -210,8 +210,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

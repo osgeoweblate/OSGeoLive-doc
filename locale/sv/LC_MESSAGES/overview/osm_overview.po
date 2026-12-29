@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-13 19:39+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "osm_overview/sv/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/overview/osm_overview.rst:15
 msgid "OpenStreetMap"
@@ -39,12 +39,12 @@ msgid ""
 "holding back people from using them in creative, productive or unexpected "
 "ways."
 msgstr ""
-"openStreetMap <https://www.openstreetmap.org>`_ är ett projekt som syftar "
-"till att skapa och tillhandahålla gratis geografiska data, t.ex. gatukartor, "
-"till alla som vill ha dem. Projektet startades eftersom de flesta kartor som "
-"du tänker på som fria faktiskt har juridiska eller tekniska begränsningar "
-"för deras användning, vilket hindrar människor från att använda dem på "
-"kreativa, produktiva eller oväntade sätt."
+"`OpenStreetMap <https://www.openstreetmap.org>`_ är ett projekt som skapar "
+"och tillhandahåller fria geografiska data, till exempel gatukartor, till "
+"alla som vill ha dem. Projektet startades eftersom de flesta kartor som "
+"uppfattas som fria i själva verket har juridiska eller tekniska "
+"begränsningar som hindrar människor från att använda dem på kreativa, "
+"produktiva eller oväntade sätt."
 
 #: ../../build/doc/overview/osm_overview.rst:27
 msgid ""
@@ -53,13 +53,13 @@ msgid ""
 "sample data for the FOSS4G host city and a number of JOSM plugins have been "
 "included."
 msgstr ""
-"Ett antal program har inkluderats: JOSM, Merkaartor, Osmosis, Osm2pgsql och "
-"ett antal små kommandoverktyg. Dessutom ingår aktuella exempeldata för "
-"FOSS4G-värdstaden och ett antal JOSM-plugins."
+"Här ingår JOSM, Merkaartor, Osmosis, osm2pgsql och ett antal små "
+"kommandoradsverktyg. Dessutom ingår då aktuella exempeldata för värdstaden "
+"för FOSS4G och ett antal insticksmoduler för JOSM."
 
 #: ../../build/doc/overview/osm_overview.rstNone
 msgid "osm screenshot"
-msgstr "osm skärmdump"
+msgstr "Skärmbild av OSM"
 
 #: ../../build/doc/overview/osm_overview.rst:38
 msgid "Core Features"
@@ -67,7 +67,7 @@ msgstr "Kärnfunktioner"
 
 #: ../../build/doc/overview/osm_overview.rst:40
 msgid "Global massively crowd-sourced dataset"
-msgstr "Globalt dataset med massiv insamling från massor av människor"
+msgstr "Global datamängd som samlas in av många frivilliga"
 
 #: ../../build/doc/overview/osm_overview.rst:42
 msgid "A number of editors to choose from"
@@ -76,8 +76,8 @@ msgstr "Ett antal redigerare att välja mellan"
 #: ../../build/doc/overview/osm_overview.rst:44
 msgid "A number of renderers to choose from (including custom and online)"
 msgstr ""
-"Ett antal renderingsmaskiner att välja mellan (inklusive anpassade och "
-"online)"
+"Flera renderare att välja mellan (inklusive anpassade renderare och "
+"onlinetjänster)"
 
 #: ../../build/doc/overview/osm_overview.rst:46
 msgid "Free to use"
@@ -85,7 +85,7 @@ msgstr "Gratis att använda"
 
 #: ../../build/doc/overview/osm_overview.rst:48
 msgid "Widespread geo-application integration"
-msgstr "Utbredd integration av geoapplikationer"
+msgstr "Bred integration med geografiska program"
 
 #: ../../build/doc/overview/osm_overview.rst:52
 msgid "Details"
@@ -109,7 +109,7 @@ msgstr "JOSM: GNU General Public License (GPL) version 2"
 
 #: ../../build/doc/overview/osm_overview.rst:64
 msgid "JOSM plugins collection: Ranging from Public Domain to GPLv3"
-msgstr "Samling av insticksprogram för JOSM: Allt från Public Domain till GPLv3"
+msgstr "Samling insticksmoduler för JOSM: från allmän egendom till GPLv3"
 
 #: ../../build/doc/overview/osm_overview.rst:66
 msgid "Merkaartor: GNU General Public License (GPL) version 2"
@@ -129,7 +129,7 @@ msgstr "Merkaartor: 0.18.2"
 
 #: ../../build/doc/overview/osm_overview.rst:75
 msgid "Osmosis: 0.44.1"
-msgstr "Osmos: 0,44,1"
+msgstr "Osmosis: 0.44.1"
 
 #: ../../build/doc/overview/osm_overview.rst:77
 msgid "osm2pgsql: 0.88.1"
@@ -165,8 +165,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

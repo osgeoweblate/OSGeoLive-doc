@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-08-17 15:05-0600\n"
-"PO-Revision-Date: 2025-06-02 14:41+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "odc_quickstart/sv/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 "Generated-By: Babel 2.11.0\n"
 
 #: ../../build/doc/quickstart/odc_quickstart.rst:20
@@ -30,9 +30,9 @@ msgid ""
 "environment for decades of analysis ready earth observation satellite and"
 " related data from multiple satellite and other acquisition systems."
 msgstr ""
-"Open Data Cube Core tillhandahåller en integrerad miljö för analys av data i "
-"rutnät för decennier av analys av färdiga jordobservationssatelliter och "
-"relaterade data från flera satelliter och andra förvärvssystem."
+"Open Data Cube Core erbjuder en integrerad miljö för analys av rutnätsdata "
+"med årtionden av analysfärdiga jordobservationsdata från satelliter och "
+"relaterade data från flera satelliter och andra insamlingssystem."
 
 #: ../../build/doc/quickstart/odc_quickstart.rst:30
 msgid "This Open Data Cube tutorial section"
@@ -124,8 +124,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

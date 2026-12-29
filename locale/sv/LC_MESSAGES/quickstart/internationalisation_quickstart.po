@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-02 14:41+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "internationalisation_quickstart/sv/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/quickstart/internationalisation_quickstart.rst:10
 msgid "Change language or keyboard type"
@@ -32,8 +32,7 @@ msgstr "Byta språk"
 
 #: ../../build/doc/quickstart/internationalisation_quickstart.rst:15
 msgid "Many common languages are included on OSGeoLive. To switch languages:"
-msgstr ""
-"Många vanliga språk är inkluderade på OSGeoLive. Så här byter du språk:"
+msgstr "OSGeoLive innehåller många vanliga språk. Så här byter du språk:"
 
 #: ../../build/doc/quickstart/internationalisation_quickstart.rst:17
 msgid "Log out"
@@ -67,11 +66,10 @@ msgid ""
 "volunteering to write a translation. Contact the program of interest "
 "directly for more information."
 msgstr ""
-"Systemmenyerna och många av applikationerna kommer nu att visas på det valda"
-" språket. Om ett visst program fortsätter att visas på engelska, så har "
-"programmet inte en översättning tillgänglig - vänligen överväg "
-"volontärarbete för att skriva en översättning. Kontakta programmet av "
-"intresse direkt för mer information."
+"Systemmenyerna och många av applikationerna kommer nu att visas på det valda "
+"språket. Om ett visst program fortsätter att visas på engelska, då saknar "
+"programmet en översättning. Överväg gärna att skriva en översättning. "
+"Kontakta programmet av intresse direkt för mer information."
 
 #: ../../build/doc/quickstart/internationalisation_quickstart.rst:33
 msgid ""
@@ -123,8 +121,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

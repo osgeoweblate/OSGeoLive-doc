@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-01-21 20:28+0000\n"
-"PO-Revision-Date: 2025-06-02 14:41+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "opencpn_quickstart/sv/>\n"
@@ -17,18 +17,18 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/quickstart/opencpn_quickstart.rst:19
 msgid "OpenCPN Quickstart"
-msgstr "OpenCPN Snabbstart"
+msgstr "Snabbstart för OpenCPN"
 
 #: ../../build/doc/quickstart/opencpn_quickstart.rst:21
 msgid "OpenCPN is a concise Chart Plotter and Navigator (CPN). As always, never use a piece of software or electronic equipment as your only means of navigation and keep an eye out the window."
 msgstr ""
-"OpenCPN är en kortfattad kartplotter och navigator (CPN). Som alltid ska du "
-"aldrig använda programvara eller elektronisk utrustning som enda "
-"navigationshjälpmedel och alltid hålla ett öga ut genom fönstret."
+"OpenCPN är en smidig kartplotter och navigator (CPN). Använd aldrig enbart "
+"programvara eller elektronisk utrustning för navigation och håll alltid "
+"utkik ut genom fönstret."
 
 #: ../../build/doc/quickstart/opencpn_quickstart.rst:27
 msgid "Contents"
@@ -36,7 +36,7 @@ msgstr "Innehåll"
 
 #: ../../build/doc/quickstart/opencpn_quickstart.rst:30
 msgid "Setting up your charts"
-msgstr "Konfigurera dina diagram"
+msgstr "Konfigurera dina sjökort"
 
 #: ../../build/doc/quickstart/opencpn_quickstart.rst:32
 msgid "Before running OpenCPN on the LiveDVD you should activate the sample data. This is a condition of redistributing NOAA's free nautical charts. The first time you open OpenCPN you are presented with the option to do this automatically."
@@ -81,8 +81,8 @@ msgstr "och"
 #: ../../build/doc/quickstart/opencpn_quickstart.rst:60
 msgid "BlueTooth GPS users should take special care to read up about the no-probe option."
 msgstr ""
-"BlueTooth GPS-användare bör vara särskilt noga med att läsa på om "
-"alternativet utan sond."
+"Användare av Bluetooth-GPS bör läsa på särskilt noga om alternativet no-"
+"probe."
 
 #: ../../build/doc/quickstart/opencpn_quickstart.rst:66
 msgid "'`xgps`' is a good program to check that Gpsd can see your GPS ok."
@@ -137,8 +137,8 @@ msgstr ""
 #: ../../build/doc/quickstart/opencpn_quickstart.rst:84
 msgid "There is no need to uncompress the file. Click on the \">\" to the left of the filename and select from the list of available forecast times."
 msgstr ""
-"Det finns inget behov av att komprimera filen. Klicka på \">\" till vänster "
-"om filnamnet och välj från listan över tillgängliga prognostider."
+"Du behöver inte packa upp filen. Klicka på \">\" till vänster om filnamnet "
+"och välj bland de tillgängliga prognostiderna."
 
 #: ../../build/doc/quickstart/opencpn_quickstart.rst:88
 msgid "What next?"
@@ -168,9 +168,9 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

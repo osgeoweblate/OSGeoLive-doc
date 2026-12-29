@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-02 14:41+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "jupyter_overview/sv/>\n"
@@ -20,15 +20,15 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/overview/jupyter_overview.rst:16
 msgid "Jupyter Notebook"
-msgstr "Jupyter anteckningsbok"
+msgstr "Jupyter Notebook"
 
 #: ../../build/doc/overview/jupyter_overview.rst:19
 msgid "Mixing rich media in documentation"
-msgstr "Blandning av rich media i dokumentationen"
+msgstr "Kombinera olika medietyper i dokumentation"
 
 #: ../../build/doc/overview/jupyter_overview.rst:21
 msgid ""
@@ -49,8 +49,8 @@ msgid ""
 "A web application providing browser-based, interactive authoring of notebook"
 " documents."
 msgstr ""
-"En webbapplikation som tillhandahåller webbläsarbaserad, interaktiv skapande "
-"av anteckningsboksdokument."
+"En webbapplikation för interaktiv redigering av notebook-dokument i "
+"webbläsaren."
 
 #: ../../build/doc/overview/jupyter_overview.rst:29
 msgid ""
@@ -59,14 +59,13 @@ msgid ""
 "explanatory text, mathematics, code, images, videos, graphs, maps, and other"
 " rich media representations of objects."
 msgstr ""
-"Notebook-dokument som lagrar en representation av allt innehåll som är "
-"synligt i webbapplikationen, inklusive in- och utdata från beräkningar, "
-"förklarande text, matematik, kod, bilder, videor, grafer, kartor och andra "
-"rich media-representationer av objekt."
+"Notebook-dokument som lagrar allt innehåll som visas i webbapplikationen, "
+"bland annat in- och utdata från beräkningar, förklarande text, matematik, "
+"kod, bilder, videor, diagram, kartor och andra objekt i olika medieformat."
 
 #: ../../build/doc/overview/jupyter_overview.rstNone
 msgid "jupyter screenshot"
-msgstr "jupyter skärmdump"
+msgstr "Skärmbild av Jupyter"
 
 #: ../../build/doc/overview/jupyter_overview.rst:37
 msgid ""
@@ -81,7 +80,7 @@ msgid ""
 "Uses include: data cleaning and transformation, numerical simulation, "
 "statistical modeling, machine learning and much more."
 msgstr ""
-"Användningsområdena omfattar: datarengöring och -omvandling, numerisk "
+"Användningsområdena omfattar datarensning och dataomvandling, numerisk "
 "simulering, statistisk modellering, maskininlärning och mycket mer."
 
 #: ../../build/doc/overview/jupyter_overview.rst:45
@@ -90,11 +89,11 @@ msgstr "Kärnfunktioner"
 
 #: ../../build/doc/overview/jupyter_overview.rst:47
 msgid "Create Jupyter Notebooks which can contain:"
-msgstr "Skapa Jupyter Notebooks som kan innehålla:"
+msgstr "Skapa Jupyter-anteckningsböcker som kan innehålla:"
 
 #: ../../build/doc/overview/jupyter_overview.rst:49
 msgid "Marked up text (with headings, styles, paragraphs, etc)"
-msgstr "Markerad text (med rubriker, stilar, stycken etc.)"
+msgstr "Formaterad text (med rubriker, stilar, stycken etc.)"
 
 #: ../../build/doc/overview/jupyter_overview.rst:50
 msgid "Formulas, mathematics, plots, maps, ..."
@@ -102,7 +101,7 @@ msgstr "Formler, matematik, diagram, kartor, ..."
 
 #: ../../build/doc/overview/jupyter_overview.rst:51
 msgid "Imported external libraries to add functionality"
-msgstr "Importerade externa bibliotek för att lägga till funktionalitet"
+msgstr "Externa bibliotek som importeras för att lägga till funktioner"
 
 #: ../../build/doc/overview/jupyter_overview.rst:52
 msgid ""
@@ -172,8 +171,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

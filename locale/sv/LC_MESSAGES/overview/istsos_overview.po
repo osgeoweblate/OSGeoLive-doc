@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-02 14:41+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "istsos_overview/sv/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/overview/istsos_overview.rst:17
 msgid "istSOS"
@@ -45,12 +45,12 @@ msgid ""
 "istSOS strictly implements the SOS 1.0.0 standard, and has passed the OGC "
 "CITE (Compliance + Interopability Testing + Evaluation) units tests."
 msgstr ""
-"istSOS implementerar strikt SOS 1.0.0-standarden och har klarat OGC CITE ("
-"Compliance + Interopability Testing + Evaluation) enhetstester."
+"istSOS följer strikt SOS 1.0.0-standarden och har klarat OGC:s CITE-"
+"enhetstester (Compliance + Interoperability Testing + Evaluation)."
 
 #: ../../build/doc/overview/istsos_overview.rstNone
 msgid "istsos screenshot"
-msgstr "istsos skärmdump"
+msgstr "Skärmbild av istSOS"
 
 #: ../../build/doc/overview/istsos_overview.rst:35
 msgid "Core Features"
@@ -74,9 +74,9 @@ msgid ""
 "clients to create interactive charts, display sensor on a dynamic map or "
 "just write some maintenance scripts."
 msgstr ""
-"Använd ett komplett RestFul API för att komma åt istSOS-funktionalitet från "
-"externa klienter för att skapa interaktiva diagram, visa sensorer på en "
-"dynamisk karta eller bara skriva några underhållsskript."
+"Använd ett fullständigt RESTful-API för att från externa klienter komma åt "
+"istSOS-funktioner, skapa interaktiva diagram, visa sensorer på en dynamisk "
+"karta eller skriva underhållsskript."
 
 #: ../../build/doc/overview/istsos_overview.rst:40
 msgid ""
@@ -99,15 +99,15 @@ msgid ""
 "Create Virtual Procedures that look like normal stations but whose data "
 "results from on-the-fly elaboration of other sensor data."
 msgstr ""
-"Skapa virtuella procedurer som ser ut som vanliga stationer men vars data är "
-"resultatet av en snabb bearbetning av andra sensordata."
+"Skapa virtuella procedurer som ser ut som vanliga stationer men vars data "
+"bearbetas i realtid utifrån andra sensordata."
 
 #: ../../build/doc/overview/istsos_overview.rst:43
 msgid ""
 "Associate quality indexes to each observation thanks to embedded validation "
 "tests."
 msgstr ""
-"Koppla kvalitetsindex till varje observation tack vare inbäddade "
+"Koppla kvalitetsindex till varje observation med hjälp av inbyggda "
 "valideringstester."
 
 #: ../../build/doc/overview/istsos_overview.rst:44
@@ -115,8 +115,8 @@ msgid ""
 "Online editing of data with a seamless interface and advanced observation "
 "calculator."
 msgstr ""
-"Online-redigering av data med ett smidigt gränssnitt och avancerad "
-"observationsräknare."
+"Redigera data online med ett smidigt gränssnitt och en avancerad "
+"observationskalkylator."
 
 #: ../../build/doc/overview/istsos_overview.rst:48
 msgid "Implemented Standards"
@@ -136,7 +136,7 @@ msgstr "**Webbplats:** http://istsos.org"
 
 #: ../../build/doc/overview/istsos_overview.rst:56
 msgid "**Licence:** GNU General Public License (GPL) version 2"
-msgstr "* * Licens: * * GNU General Public License (GPL) version 2"
+msgstr "**Licens:** GNU General Public License (GPL) version 2"
 
 #: ../../build/doc/overview/istsos_overview.rst:58
 msgid "**Software Version:** |version-istsos|"
@@ -172,8 +172,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

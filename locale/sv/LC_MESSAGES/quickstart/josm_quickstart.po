@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-16 19:00+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "josm_quickstart/sv/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/quickstart/josm_quickstart.rst:20
 msgid "JOSM Quickstart"
@@ -26,23 +26,22 @@ msgstr "Snabbstart för JOSM"
 #: ../../build/doc/quickstart/josm_quickstart.rst:22
 msgid "JOSM is a feature rich, extensible, offline desktop editor for OpenStreetMap (OSM) data, written in Java."
 msgstr ""
-"JOSM är en funktionsrik, utbyggbar, offline skrivbordsredigerare för "
-"OpenStreetMap (OSM) data, skriven i Java."
+"JOSM är en funktionsrik och utbyggbar skrivbordsredigerare för OpenStreetMap-"
+"data (OSM) som fungerar offline och är skriven i Java."
 
 #: ../../build/doc/quickstart/josm_quickstart.rst:24
 msgid "It supports loading stand-alone GPX tracks and GPX track data as well as editing existing nodes (points), ways (lines), metadata tags (name/value information) and relations (ordered sequence of points and lines) from the OSM database. GPX tracks, are usually downloaded in advance from a GPS receiver or from other sources."
 msgstr ""
-"Det stöder inläsning av fristående GPX-spår och GPX-spårdata samt redigering "
-"av befintliga noder (punkter), vägar (linjer), metadatataggar (namn/"
-"värdeinformation) och relationer (ordnad sekvens av punkter och linjer) från "
-"OSM-databasen. GPX-spår laddas vanligtvis ner i förväg från en GPS-mottagare "
-"eller från andra källor."
+"Det går att läsa in fristående GPX-spår och GPX-spårdata samt redigera "
+"befintliga noder (punkter), vägar (linjer), metadatataggar (namn och värde) "
+"och relationer (ordnade följder av punkter och linjer) från OSM-databasen. "
+"GPX-spår hämtas vanligtvis i förväg från en GPS-mottagare eller andra källor."
 
 #: ../../build/doc/quickstart/josm_quickstart.rst:26
 msgid "This quickstart covers basic usage of the Java OpenStreetMap editor."
 msgstr ""
-"Denna snabbstart täcker grundläggande användning av Java OpenStreetMap-"
-"redigeraren."
+"Den här snabbstarten behandlar grundläggande användning av OpenStreetMap-"
+"redigeraren i Java."
 
 #: ../../build/doc/quickstart/josm_quickstart.rst:32
 msgid "Start JOSM"
@@ -56,11 +55,11 @@ msgstr ""
 
 #: ../../build/doc/quickstart/josm_quickstart.rst:None
 msgid "JOSM splash page"
-msgstr "JOSM startsida"
+msgstr "JOSM:s välkomstskärm"
 
 #: ../../build/doc/quickstart/josm_quickstart.rst:41
 msgid "Load a sample (ficticious) map"
-msgstr "Ladda ett exempel på en (fiktiv) karta"
+msgstr "Läs in en exempelvisning av en fiktiv karta"
 
 #: ../../build/doc/quickstart/josm_quickstart.rst:43
 msgid "Now let’s open up a sample OSM file which we will use to learn the basic ways to draw maps with JOSM. Note that this map is not real, in that it is not a real map of a real place, so we will not save it on OpenStreetMap."
@@ -412,9 +411,9 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

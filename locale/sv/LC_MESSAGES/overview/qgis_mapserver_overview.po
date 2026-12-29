@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-02 14:41+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "qgis_mapserver_overview/sv/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/overview/qgis_mapserver_overview.rst:14
 msgid "QGIS Server"
@@ -39,16 +39,16 @@ msgid ""
 "exactly the same as in the desktop. QGIS Server is usually run as "
 "CGI/FastCGI module within the Apache Webserver."
 msgstr ""
-"QGIS Server tillhandahåller webbkartor och funktionstjänster (WMS & WFS) med "
-"samma bibliotek som skrivbordsprogrammet för GIS (QGIS). Kartor och "
-"utskriftsmallar som skapats i QGIS desktop kan publiceras som webbkartor "
-"genom att helt enkelt kopiera QGIS-projektfilen till serverkatalogen. De "
-"resulterande webbkartorna ser exakt likadana ut som i skrivbordet. QGIS "
-"Server körs vanligtvis som en CGI/FastCGI-modul i Apache Webserver."
+"QGIS Server tillhandahåller webbkarte- och geoobjektstjänster (WMS och WFS) "
+"med samma bibliotek som skrivbordsprogrammet QGIS. Kartor och "
+"utskriftsmallar som skapats i QGIS kan publiceras som webbkartor genom att "
+"kopiera QGIS-projektfilen till serverkatalogen. Webbkartorna ser då likadana "
+"ut som i skrivbordsprogrammet. QGIS Server körs vanligtvis som CGI/FastCGI-"
+"modul i Apache HTTP Server."
 
 #: ../../build/doc/overview/qgis_mapserver_overview.rstNone
 msgid "qgis_mapserver screenshot"
-msgstr "qgis_mapserver skärmdump"
+msgstr "Skärmbild av QGIS Server"
 
 #: ../../build/doc/overview/qgis_mapserver_overview.rst:30
 msgid "Core Features"
@@ -65,7 +65,7 @@ msgstr "OGC Web Map Tile Service (WMTS) 1.0.0"
 
 #: ../../build/doc/overview/qgis_mapserver_overview.rst:34
 msgid "Web Feature Service (WFS) - vectors"
-msgstr "Web Feature Service (WFS) - vektorer"
+msgstr "Web Feature Service (WFS) – vektordata"
 
 #: ../../build/doc/overview/qgis_mapserver_overview.rst:35
 msgid "Built-in PDF output"
@@ -85,7 +85,7 @@ msgstr "Stöd för SLD (Styled Layer Descriptor)"
 
 #: ../../build/doc/overview/qgis_mapserver_overview.rst:39
 msgid "Extra parameters like f.e. FILTER, SELECTION, DPI"
-msgstr "Extra parametrar som t.ex. FILTER, URVAL, DPI"
+msgstr "Extra parametrar som FILTER, SELECTION och DPI"
 
 #: ../../build/doc/overview/qgis_mapserver_overview.rst:42
 msgid "Implemented Standards"
@@ -156,8 +156,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

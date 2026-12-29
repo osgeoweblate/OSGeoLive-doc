@@ -4,40 +4,19 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 msgid ""
-msgstr ""
-"Project-Id-Version: OSGeoLive 17.0.0\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-16 19:00+0000\n"
-"Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
-"Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
-"ideditor_quickstart/sv/>\n"
-"Language: sv\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+msgstr "Project-Id-Version: OSGeoLive 17.0.0\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2023-02-15 20:42-0600\nPO-Revision-Date: 2026-12-29 22:39+0000\nLast-Translator: Daniel Nylander <daniel@danielnylander.se>\nLanguage-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/ideditor_quickstart/sv/>\nLanguage: sv\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/quickstart/ideditor_quickstart.rst:20
 msgid "iD editor Quickstart"
-msgstr "Snabbstart för iD-redigerare"
+msgstr "Snabbstart för iD editor"
 
 #: ../../build/doc/quickstart/ideditor_quickstart.rst:22
 msgid "The iD editor is the de facto, browser-based OpenStreetMap editor. iD is fast and easy to use, and allows mapping from various data sources such as satellite and aerial imageries, GPS, Field Papers or Mapillary."
-msgstr ""
-"ID-redigeraren är de facto den webbläsarbaserade OpenStreetMap-redigeraren. "
-"iD är snabb och enkel att använda och möjliggör kartläggning från olika "
-"datakällor, t.ex. satellit- och flygbilder, GPS, Field Papers eller "
-"Mapillary."
+msgstr "iD är den etablerade webbläsarbaserade redigeraren för OpenStreetMap. Den är snabb och lätt att använda och låter dig kartlägga utifrån olika datakällor, t.ex. satellit- och flygbilder, GPS, Field Papers eller Mapillary."
 
 #: ../../build/doc/quickstart/ideditor_quickstart.rst:26
 msgid "The iD editor is a great way to edit for small and easy changes that don't require the advanced features of JOSM (a more advanced mapping editor). This chapter demonstrates the basics of editing with iD."
-msgstr ""
-"ID-redigeraren är ett utmärkt sätt att redigera små och enkla ändringar som "
-"inte kräver de avancerade funktionerna i JOSM (en mer avancerad "
-"mappningsredigerare). I det här kapitlet beskrivs grunderna för redigering "
-"med iD."
+msgstr "iD-redigeraren passar bra för små och enkla ändringar som inte kräver de avancerade funktionerna i JOSM, en mer avancerad kartredigerare. I det här kapitlet går vi igenom grunderna i att redigera med iD."
 
 #: ../../build/doc/quickstart/ideditor_quickstart.rst:31
 msgid "Contents"
@@ -49,7 +28,7 @@ msgstr "Starta iD-redigerare"
 
 #: ../../build/doc/quickstart/ideditor_quickstart.rst:36
 msgid "The iD editor requires an active connection to the Internet."
-msgstr "ID-redigeraren kräver en aktiv anslutning till Internet."
+msgstr "iD-redigeraren kräver en aktiv internetanslutning."
 
 #: ../../build/doc/quickstart/ideditor_quickstart.rst:38
 msgid "Open your Internet browser, and go to the OpenStreetMap website at https://www.openstreetmap.org."
@@ -59,7 +38,7 @@ msgstr ""
 
 #: ../../build/doc/quickstart/ideditor_quickstart.rst:40
 msgid "**Login** using your OpenStreetMap account."
-msgstr "** Logga in** med ditt OpenStreetMap-konto."
+msgstr "**Logga in** med ditt OpenStreetMap-konto."
 
 #: ../../build/doc/quickstart/ideditor_quickstart.rst:41
 msgid "Pan and zoom the map to the area that you want to edit. You can pan by holding the left mouse button and dragging the map to your desired area."
@@ -706,9 +685,9 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

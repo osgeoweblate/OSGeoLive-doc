@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-13 19:39+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "mapbender_overview/sv/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/overview/mapbender_overview.rst:14
 msgid "Mapbender"
@@ -36,10 +36,10 @@ msgid ""
 "a web based geoportal framework to publish, register, view, navigate, "
 "monitor and grant secure access to spatial data infrastructure services."
 msgstr ""
-"mapbender <https://mapbender.org/en>`_ är ett avslutat OSGeo-projekt. Det är "
-"ett webbaserat geoportalramverk för att publicera, registrera, visa, "
-"navigera, övervaka och bevilja säker åtkomst till infrastrukturtjänster för "
-"spatiala data."
+"`Mapbender <https://mapbender.org/en>`_ är ett etablerat OSGeo-projekt med "
+"status som graduated project. Det är ett webbaserat ramverk för geoportaler "
+"som gör det möjligt att publicera, registrera, visa, navigera i och övervaka "
+"tjänster i en geodatainfrastruktur samt ge säker åtkomst till dem."
 
 #: ../../build/doc/overview/mapbender_overview.rst:21
 msgid ""
@@ -50,13 +50,11 @@ msgid ""
 "integrate with server functionality to provide advanced functionality like "
 "security proxying, digitizing, auto snapping and more."
 msgstr ""
-"Mapbender är toppen på isberget, ett metalager av programvara som ger "
-"tillgång till SDI-komponenter som följer internationella standarder. "
-"Mapbender gör det möjligt för användare att enkelt skapa anpassade "
-"webbläsarklienter från ett brett utbud av widgets (utan någon/med minimal) "
-"programmering krävs. Widgets integreras med serverfunktionalitet för att "
-"tillhandahålla avancerade funktioner som säkerhetsproxy, digitalisering, "
-"auto snapping med mera."
+"Mapbender ger åtkomst till SDI-komponenter som följer internationella "
+"standarder. Med ett brett utbud av gränssnittskomponenter kan användare "
+"enkelt skapa anpassade webbläsarklienter med liten eller ingen "
+"programmering. Komponenterna samverkar med serverfunktioner för att ge stöd "
+"för bland annat säkerhetsproxy, digitalisering och automatisk snappning."
 
 #: ../../build/doc/overview/mapbender_overview.rst:23
 msgid ""
@@ -69,13 +67,12 @@ msgid ""
 "to take advantage of interoperable services from a multitude of server "
 "platforms."
 msgstr ""
-"Mapbenders hanteringsapplikationer är enkla och lättanvända och ger mycket "
-"fokuserad funktionalitet för drift av storskaliga distribuerade SDI-"
-"komponenter. Det är det självklara verktyget för SDI-administratörer som "
-"behöver underhålla, kategorisera och övervaka kart- och funktionstjänster. "
-"Mapbender ger åtkomst till individer och grupper och hanterar åtkomst från "
-"maskin till maskin. Genom att följa standardiserade tjänster, t.ex. OGC WMS, "
-"kan man dra nytta av interoperabla tjänster från en mängd olika "
+"Mapbenders lättanvända administrationsprogram har särskilda funktioner för "
+"drift av storskaliga, distribuerade SDI-komponenter. Verktyget hjälper SDI-"
+"administratörer att underhålla, kategorisera och övervaka kart- och "
+"objekttjänster. Mapbender ger enskilda användare och grupper åtkomst och "
+"hanterar även maskin-till-maskin-åtkomst. Standardiserade tjänster som OGC "
+"WMS gör det möjligt att använda interoperabla tjänster från många "
 "serverplattformar."
 
 #: ../../build/doc/overview/mapbender_overview.rst:25
@@ -84,7 +81,7 @@ msgstr "Mapbender är baserad på Symfony, OpenLayers och jQuery."
 
 #: ../../build/doc/overview/mapbender_overview.rstNone
 msgid "mapbender screenshot"
-msgstr "mapbender skärmdump"
+msgstr "Skärmbild av Mapbender"
 
 #: ../../build/doc/overview/mapbender_overview.rst:34
 msgid "Core Features"
@@ -101,7 +98,7 @@ msgstr "lägga till/ta bort/anpassa applikationer"
 
 #: ../../build/doc/overview/mapbender_overview.rst:39
 msgid "Create applications with digitize functionality"
-msgstr "Skapa applikationer med digitaliserad funktionalitet"
+msgstr "Skapa applikationer med stöd för digitalisering"
 
 #: ../../build/doc/overview/mapbender_overview.rst:40
 msgid "Create mobile Applications"
@@ -117,7 +114,9 @@ msgstr "Digitalisering via SQL"
 
 #: ../../build/doc/overview/mapbender_overview.rst:44
 msgid "Upload and share remote OGC WMS (Capabilities caching)"
-msgstr "Ladda upp och dela OGC WMS på distans (cachelagring av funktioner)"
+msgstr ""
+"Ladda upp och dela externa OGC WMS-tjänster (cachelagring av "
+"tjänstebeskrivningar)"
 
 #: ../../build/doc/overview/mapbender_overview.rst:46
 msgid "arrange uploaded WMS for overlay"
@@ -129,7 +128,7 @@ msgstr "redigering av lagrets synlighet"
 
 #: ../../build/doc/overview/mapbender_overview.rst:48
 msgid "order"
-msgstr "order"
+msgstr "ordning"
 
 #: ../../build/doc/overview/mapbender_overview.rst:49
 msgid "format"
@@ -145,15 +144,16 @@ msgstr ""
 msgid ""
 "Restrict user access with the OWS security proxy module via trusted servers"
 msgstr ""
-"Begränsa användaråtkomst med OWS säkerhetsproxymodul via betrodda servrar"
+"Begränsa användaråtkomst med OWS-modulen för säkerhetsproxy via betrodda "
+"servrar"
 
 #: ../../build/doc/overview/mapbender_overview.rst:52
 msgid ""
 "Encrypted protocols monitoring and status notification and auto-update "
 "service for remote OGC services"
 msgstr ""
-"Krypterad protokollövervakning och statusmeddelande samt automatisk "
-"uppdateringstjänst för OGC-fjärrtjänster"
+"Övervakning av krypterade protokoll, statusmeddelanden och automatisk "
+"uppdatering av externa OGC-tjänster"
 
 #: ../../build/doc/overview/mapbender_overview.rst:53
 msgid "... and more!"
@@ -210,8 +210,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

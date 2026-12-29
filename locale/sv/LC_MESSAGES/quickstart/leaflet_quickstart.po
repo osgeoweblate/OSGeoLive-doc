@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-13 19:39+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "leaflet_quickstart/sv/>\n"
@@ -17,19 +17,18 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/quickstart/leaflet_quickstart.rst:18
 msgid "Leaflet Quickstart"
-msgstr "Broschyr Snabbstart"
+msgstr "Snabbstart för Leaflet"
 
 #: ../../build/doc/quickstart/leaflet_quickstart.rst:20
 msgid "Leaflet is a JavaScript library for browser-based, mobile-friendly, interactive maps. It is lightweight, yet has all the features most developers ever need for online maps. Leaflet is designed with simplicity, performance and usability in mind."
 msgstr ""
-"Leaflet är ett JavaScript-bibliotek för webbläsarbaserade, mobilvänliga, "
-"interaktiva kartor. Det är lättviktigt, men har ändå alla funktioner som de "
-"flesta utvecklare någonsin behöver för onlinekartor. Leaflet är utformat med "
-"enkelhet, prestanda och användbarhet i åtanke."
+"Leaflet är ett lättviktigt JavaScript-bibliotek för webbläsarbaserade, "
+"mobilvänliga och interaktiva kartor. Det innehåller de funktioner som de "
+"flesta utvecklare behöver för webbkartor."
 
 #: ../../build/doc/quickstart/leaflet_quickstart.rst:22
 msgid "Contents"
@@ -243,9 +242,9 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

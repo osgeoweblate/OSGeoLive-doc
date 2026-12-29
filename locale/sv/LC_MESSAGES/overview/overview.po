@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-04 09:45+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "overview/sv/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/overview/overview.rst:6
 msgid "|osgeolive-version| Contents"
@@ -47,7 +47,7 @@ msgstr "|osgeo_project| Är ett OSGeo-projekt"
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/overview/overview.rst:14
 msgid "|osgeo_community| Is an OSGeo Community Project"
@@ -59,7 +59,7 @@ msgstr "|osgeo_community| Är ett OSGeo Community-projekt"
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"
 
 #: ../../build/doc/overview/overview.rst:15
 msgid "|vmdk| Included only on OSGeoLive VMDK version"
@@ -76,7 +76,7 @@ msgstr "vmdk"
 
 #: ../../build/doc/overview/overview.rst:19
 msgid "Desktop GIS"
-msgstr "Desktop GIS"
+msgstr "GIS för skrivbordet"
 
 #: ../../build/doc/overview/overview.rst:21
 msgid "General GIS viewing, editing, and analysis on the desktop"
@@ -147,10 +147,12 @@ msgid ""
 "|nologo| |vmdk| :doc:`udig_overview` - [:doc:`Quickstart "
 "<../quickstart/udig_quickstart>`]"
 msgstr ""
+"|nologo| |vmdk| :doc:`udig_overview` - [:doc:`Snabbstart <../quickstart/"
+"udig_quickstart>`]"
 
 #: ../../build/doc/overview/overview.rst:53
 msgid "Browser Facing GIS"
-msgstr "Webbläsarvänd GIS"
+msgstr "Webbläsarbaserade GIS"
 
 #: ../../build/doc/overview/overview.rst:55
 msgid "General GIS viewing, editing and analysis in the browser"
@@ -349,6 +351,8 @@ msgid ""
 "|nologo| |vmdk| :doc:`ncWMS_overview` - [:doc:`Quickstart "
 "<../quickstart/ncWMS_quickstart>`] - Web Map Service"
 msgstr ""
+"|nologo| |vmdk| :doc:`ncWMS_overview` - [:doc:`Snabbstart <../quickstart/"
+"ncWMS_quickstart>`] - Webbkarttjänst"
 
 #: ../../build/doc/overview/overview.rst:173
 msgid ""
@@ -419,6 +423,8 @@ msgid ""
 "|OSGeo_incubation| |vmdk| :doc:`rasdaman_overview` - [:doc:`Quickstart "
 "<../quickstart/rasdaman_quickstart>`] - Multi-Dimensional Raster Database"
 msgstr ""
+"|OSGeo_incubation| |vmdk| :doc:`rasdaman_overview` - [:doc:`Snabbstart <../"
+"quickstart/rasdaman_quickstart>`] - Flerdimensionell rasterdatabas"
 
 #: ../../build/doc/overview/overview.rst:207
 msgid ""
@@ -531,7 +537,7 @@ msgstr ""
 
 #: ../../build/doc/overview/overview.rst:275
 msgid "Domain Specific GIS"
-msgstr "Domänspecifik GIS"
+msgstr "Domänspecifika GIS"
 
 #: ../../build/doc/overview/overview.rst:277
 msgid "Applications targeted at a specific domain"

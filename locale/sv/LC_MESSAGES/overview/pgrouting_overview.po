@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-02 14:41+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "pgrouting_overview/sv/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/overview/pgrouting_overview.rst:19
 msgid "pgRouting"
@@ -36,9 +36,9 @@ msgid ""
 "<https://www.postgresql.org>`__ geospatial database to provide geospatial "
 "routing and other network analysis functionality."
 msgstr ""
-"pgRouting utökar :doc:`postgis_overview`/`PostgreSQL <https://www.postgresql."
-"org>`__ geospatial databas för att tillhandahålla geospatial routing och "
-"annan nätverksanalysfunktionalitet."
+"pgRouting utökar den geospatiala databasen :doc:`postgis_overview`/ "
+"`PostgreSQL <https://www.postgresql.org>`__ med geografisk ruttberäkning och "
+"andra funktioner för nätverksanalys."
 
 #: ../../build/doc/overview/pgrouting_overview.rst:28
 msgid "Advantages of the database routing approach are:"
@@ -50,14 +50,17 @@ msgid ""
 ":doc:`qgis_overview` and :doc:`udig_overview` through JDBC, ODBC, or "
 "directly using Pl/pgSQL. The clients can either be PCs or mobile devices."
 msgstr ""
+"Data och attribut kan modifieras av många klienter, som :doc:`qgis_overview` "
+"och :doc:`udig_overview` via JDBC, ODBC eller direkt med Pl/pgSQL. "
+"Klienterna kan antingen vara datorer eller mobila enheter."
 
 #: ../../build/doc/overview/pgrouting_overview.rst:33
 msgid ""
 "Data changes can be reflected instantaneously through the routing engine. "
 "There is no need for precalculation."
 msgstr ""
-"Dataförändringar kan återspeglas omedelbart genom routningsmotorn. Det finns "
-"inget behov av förkalkylering."
+"Ändringar i data kan återspeglas omedelbart av ruttmotorn. Ingen "
+"förberäkning behövs."
 
 #: ../../build/doc/overview/pgrouting_overview.rst:35
 msgid ""
@@ -91,7 +94,7 @@ msgstr "pgRouting tillhandahåller funktioner för:"
 msgid ""
 "All Pairs Shortest Path * Johnson’s Algorithm * Floyd-Warshall Algorithm"
 msgstr ""
-"Kortaste vägen för alla par * Johnsons algoritm * Floyd-Warshalls algoritm"
+"Kortaste väg mellan alla par * Johnsons algoritm * Floyd-Warshalls algoritm"
 
 #: ../../build/doc/overview/pgrouting_overview.rst:55
 msgid "Shortest Path * A* algorithm * Dijkstra algorithm"
@@ -99,19 +102,20 @@ msgstr "Kortaste vägen * A*-algoritm * Dijkstra-algoritm"
 
 #: ../../build/doc/overview/pgrouting_overview.rst:58
 msgid "Bi-directional Shortest Path * A* algorithm * Dijkstra algorithm"
-msgstr "Dubbelriktad kortaste väg * A*-algoritm * Dijkstra-algoritm"
+msgstr ""
+"Dubbelriktad sökning efter kortaste väg * A*-algoritmen * Dijkstras algoritm"
 
 #: ../../build/doc/overview/pgrouting_overview.rst:61
 msgid "Driving Distance"
-msgstr "Körsträcka"
+msgstr "Köravstånd"
 
 #: ../../build/doc/overview/pgrouting_overview.rst:62
 msgid "K-Shortest Path * Yen's algorithm"
-msgstr "K-kortaste vägen * Yens algoritm"
+msgstr "De k kortaste vägarna * Yens algoritm"
 
 #: ../../build/doc/overview/pgrouting_overview.rst:64
 msgid "Traveling Sales Person"
-msgstr "Resande säljare"
+msgstr "Handelsresande"
 
 #: ../../build/doc/overview/pgrouting_overview.rst:65
 msgid "And many more"
@@ -134,7 +138,7 @@ msgstr "**Webbplats:** https://pgrouting.org/"
 
 #: ../../build/doc/overview/pgrouting_overview.rst:75
 msgid "**Licence:** GNU General Public License (GPL) version 2"
-msgstr "* * Licens: * * GNU General Public License (GPL) version 2"
+msgstr "**Licens:** GNU General Public License (GPL) version 2"
 
 #: ../../build/doc/overview/pgrouting_overview.rst:77
 msgid "**Software Version:** |version-pgrouting|"
@@ -170,8 +174,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

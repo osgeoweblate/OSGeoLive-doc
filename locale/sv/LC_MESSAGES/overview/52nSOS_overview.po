@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-01-17 21:23+0000\n"
-"PO-Revision-Date: 2025-06-02 14:41+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "52nsos_overview/sv/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/overview/52nSOS_overview.rst:18
 msgid "52 North SOS"
@@ -36,10 +36,9 @@ msgid ""
 " sensor observation data. A sensor could be a water level meter in a stream,"
 " a weather station, or an air quality monitoring station."
 msgstr ""
-"52°North |SOS| stöder interoperabelt tillhandahållande av live- och "
-"arkiverade sensorobservationsdata. En sensor kan vara en vattennivåmätare i "
-"ett vattendrag, en väderstation eller en station för övervakning av "
-"luftkvalitet."
+"52°North |SOS| stöder interoperabel leverans av aktuella och arkiverade "
+"sensorobservationer. Sensorn kan till exempel vara en vattennivåmätare i ett "
+"vattendrag, en väderstation eller en station som övervakar luftkvaliteten."
 
 #: ../../build/doc/overview/52nSOS_overview.rstNone
 msgid "52nSOS screenshot"
@@ -56,10 +55,9 @@ msgid ""
 "instance, as well as sending test requests for SOS operations; appropriate "
 "sample requests are included."
 msgstr ""
-"**Webbläsarklient**: SOS levereras med en webbläsarbaserad applikation. "
-"Detta ger möjlighet för administration och konfiguration av tjänstinstansen,"
-" samt att skicka testbegäran för SOS-åtgärder. Lämpliga exempelbegäran "
-"ingår."
+"**Webbläsarklient**: SOS levereras med ett webbläsarbaserat program för att "
+"administrera och konfigurera tjänsteinstansen samt skicka testförfrågningar "
+"för SOS-åtgärder. Exempel på förfrågningar ingår."
 
 #: ../../build/doc/overview/52nSOS_overview.rst:41
 msgid ""
@@ -68,9 +66,9 @@ msgid ""
 " of use, e.g. hydrology, meteorology, environmental monitoring, traffic "
 "management."
 msgstr ""
-"**Helgoland**: SOS innehåller Helgoland-applikationen för prospektering, "
-"analys och visualisering av sensor webb data inom olika användningsområden, "
-"t ex hydrologi, meteorologi, miljöövervakning, trafikledning."
+"**Helgoland**: SOS innehåller programmet Helgoland för att utforska, "
+"analysera och visualisera sensordata från webben inom bland annat hydrologi, "
+"meteorologi, miljöövervakning och trafikledning."
 
 #: ../../build/doc/overview/52nSOS_overview.rst:44
 msgid ""
@@ -128,12 +126,11 @@ msgid ""
 "found in the `SOS webapp <http://localhost:8080/52nSOS/static/doc/api-"
 "doc/>`_."
 msgstr ""
-"**Sensor Web REST-API**: Från och med version 4.1.1. finns en paketversion "
-"tillgänglig som direkt tillhandahåller `RESTful API <https://wiki.52north."
-"org/SensorWeb/SensorWebClientRESTInterface>`_, finns tillgänglig. Därmed kan "
-"observationsdata begäras på ett RESTful-sätt och returneras i JSON-kodade "
-"svar. Mer information inklusive dokumentation finns i `SOS webapp "
-"<http://localhost:8080/52nSOS/static/doc/api-doc/>`_."
+"**Sensor Web REST-API**: Från och med version 4.1.1 finns ett paket som "
+"direkt tillhandahåller `RESTful API <https://wiki.52north.org/SensorWeb/"
+"SensorWebClientRESTInterface>`_. Observationer kan därmed begäras via REST "
+"och returneras i JSON-kodade svar. Mer information och dokumentation finns i "
+"`SOS webbapp <http://localhost:8080/52nSOS/static/doc/api-doc/>`_."
 
 #: ../../build/doc/overview/52nSOS_overview.rst:66
 msgid ""
@@ -177,8 +174,8 @@ msgid ""
 "different projects, organizations, and persons. More details can be found in"
 " the `52°North SOS client <http://localhost:8080/52nSOS/index>`_."
 msgstr ""
-"Utvecklingen av den här versionen av 52°North SOS stöddes av olika projekt, "
-"organisationer och personer. Mer information finns i `52°North SOS client "
+"Utvecklingen av denna version av 52°North SOS fick stöd från olika projekt, "
+"organisationer och personer. Mer information finns i `52°North SOS-klienten "
 "<http://localhost:8080/52nSOS/index>`_."
 
 #: ../../build/doc/overview/52nSOS_overview.rst:78
@@ -195,7 +192,7 @@ msgstr ""
 
 #: ../../build/doc/overview/52nSOS_overview.rst:86
 msgid "SOS Operations"
-msgstr "SOS funktioner"
+msgstr "SOS-åtgärder"
 
 #: ../../build/doc/overview/52nSOS_overview.rst:88
 msgid "**Queries**:"
@@ -214,8 +211,8 @@ msgid ""
 "GetFeatureOfInterest / GetFeatureOfInterestTime (from 1.0): for requesting "
 "features (e.g. sensor/measurement locations)."
 msgstr ""
-"GetFeatureOfInterest/GetFeatureOfInterestTime (från 1.0): för att begära "
-"egenskaper (t. ex. sensor-/mätplatser)."
+"GetFeatureOfInterest / GetFeatureOfInterestTime (från 1.0): för att begära "
+"objekt (t.ex. sensor- eller mätplatser)."
 
 #: ../../build/doc/overview/52nSOS_overview.rst:94
 msgid "GetObservationById / GetObservation: for requesting observations."
@@ -234,7 +231,7 @@ msgid ""
 "request."
 msgstr ""
 "GetResultTemplate (från specifikationsversion 2.0): för att begära en mall "
-"för resultat strukturen som returneras av en GetResult-begäran."
+"för resultatstrukturen som returneras av en GetResult-begäran."
 
 #: ../../build/doc/overview/52nSOS_overview.rst:98
 msgid ""
@@ -287,8 +284,8 @@ msgid ""
 "DeleteObservation (extension for SOS specification 2.0): for deleting an "
 "observation."
 msgstr ""
-"DeleteObservation (förlängning för SOS-specifikation 2.0): för radering av "
-"en observation."
+"DeleteObservation (tillägg till SOS-specifikation 2.0): för att radera en "
+"observation."
 
 #: ../../build/doc/overview/52nSOS_overview.rst:110
 msgid ""
@@ -320,7 +317,8 @@ msgid ""
 "Within these operations, the following filter operators are possible where "
 "applicable:"
 msgstr ""
-"Inom dessa funktioner är följande filterfunktioner möjliga där tillämpbart:"
+"För dessa operationer kan följande filteroperatorer användas där de är "
+"tillämpliga:"
 
 #: ../../build/doc/overview/52nSOS_overview.rst:119
 msgid "Spatial filter: BBOX, using a bounding box."
@@ -360,7 +358,7 @@ msgstr "**Webbplats:** https://52north.org/software/software-projects/sos"
 
 #: ../../build/doc/overview/52nSOS_overview.rst:137
 msgid "**Licence:** GNU General Public License (GPL) version 2"
-msgstr "* * Licens: * * GNU General Public License (GPL) version 2"
+msgstr "**Licens:** GNU General Public License (GPL) version 2"
 
 #: ../../build/doc/overview/52nSOS_overview.rst:139
 msgid "**Software Version:** |version-52nSOS|"
@@ -433,8 +431,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

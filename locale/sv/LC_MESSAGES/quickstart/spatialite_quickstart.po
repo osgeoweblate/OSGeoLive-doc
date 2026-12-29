@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-01-21 20:28+0000\n"
-"PO-Revision-Date: 2025-06-13 19:39+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "spatialite_quickstart/sv/>\n"
@@ -17,11 +17,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/quickstart/spatialite_quickstart.rst:27
 msgid "SpatiaLite Quickstart"
-msgstr "SpatiaLite Snabbstart"
+msgstr "Snabbstart för SpatiaLite"
 
 #: ../../build/doc/quickstart/spatialite_quickstart.rst:29
 msgid "SpatiaLite is an SQLite database engine with spatial functions added."
@@ -30,10 +30,10 @@ msgstr "SpatiaLite är en SQLite-databasmotor med spatiala funktioner."
 #: ../../build/doc/quickstart/spatialite_quickstart.rst:31
 msgid "SQLite is a Database Management System (DBMS) which is simple, robust, easy to use and very lightweight. Each SQLite database is simply a file. You can freely copy it, compress it, and port it between Windows, Linux, MacOs etc."
 msgstr ""
-"SQLite är ett databashanteringssystem (DBMS) som är enkelt, robust, "
-"lättanvänt och mycket lättviktigt. Varje SQLite-databas är helt enkelt en "
-"fil. Du kan fritt kopiera den, komprimera den och porta den mellan Windows, "
-"Linux, MacOs etc."
+"SQLite är ett enkelt, robust och lättanvänt databashanteringssystem (DBMS) "
+"med låg resursförbrukning. Varje SQLite-databas är en enda fil. Du kan fritt "
+"kopiera och komprimera den och flytta den mellan Windows, Linux, macOS med "
+"flera."
 
 #: ../../build/doc/quickstart/spatialite_quickstart.rst:33
 msgid "This Quick Start describes how to open a spatialite database from both GUI applications and the command line. Some sample SQL queries are shown."
@@ -215,9 +215,9 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

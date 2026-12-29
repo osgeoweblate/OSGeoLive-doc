@@ -4,32 +4,15 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 msgid ""
-msgstr ""
-"Project-Id-Version: OSGeoLive 17.0.0\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-13 19:39+0000\n"
-"Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
-"Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
-"geonetwork_quickstart/sv/>\n"
-"Language: sv\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+msgstr "Project-Id-Version: OSGeoLive 17.0.0\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2023-02-15 20:42-0600\nPO-Revision-Date: 2026-12-29 22:39+0000\nLast-Translator: Daniel Nylander <daniel@danielnylander.se>\nLanguage-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/geonetwork_quickstart/sv/>\nLanguage: sv\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/quickstart/geonetwork_quickstart.rst:27
 msgid "GeoNetwork Quickstart"
-msgstr "GeoNetwork Snabbstart"
+msgstr "Snabbstart för GeoNetwork"
 
 #: ../../build/doc/quickstart/geonetwork_quickstart.rst:29
 msgid "GeoNetwork is a catalog application to manage spatially referenced resources. It provides powerful metadata editing and search functions as well as an interactive web map viewer. It is currently used in numerous Spatial Data Infrastructure initiatives across the world."
-msgstr ""
-"GeoNetwork är en katalogapplikation för att hantera resurser med spatial "
-"referens. Den innehåller kraftfulla redigerings- och sökfunktioner för "
-"metadata samt en interaktiv webbkartvisare. Den används för närvarande i "
-"många initiativ för infrastruktur för spatiala data över hela världen."
+msgstr "GeoNetwork är en katalogapplikation för att hantera georefererade resurser. Den har kraftfulla verktyg för att redigera och söka i metadata samt en interaktiv webbkartvisare. Den används i många initiativ för geodatainfrastruktur världen över."
 
 #: ../../build/doc/quickstart/geonetwork_quickstart.rst:35
 msgid "Prerequisites"
@@ -37,19 +20,11 @@ msgstr "Förutsättningar"
 
 #: ../../build/doc/quickstart/geonetwork_quickstart.rst:37
 msgid "GeoNetwork can directly be started from the OSGeo Live start menu and will be available at http://localhost:8080/geonetwork some moments later. Check the `Installation Guide <https://geonetwork-opensource.org/manuals/trunk/en/install-guide/index.html>`__ if you are using GeoNetwork in some other context."
-msgstr ""
-"GeoNetwork kan startas direkt från startmenyn i OSGeo Live och kommer att "
-"finnas tillgängligt på http://localhost:8080/geonetwork en stund senare. Se "
-"installationsguiden <https://geonetwork-opensource.org/manuals/trunk/en/"
-"install-guide/index.html>`__ om du använder GeoNetwork i något annat "
-"sammanhang."
+msgstr "GeoNetwork kan startas direkt från startmenyn i OSGeoLive och blir efter en stund tillgängligt på http://localhost:8080/geonetwork. Se `Installationsguiden <https://geonetwork-opensource.org/manuals/trunk/en/install-guide/index.html>`__ om du använder GeoNetwork i något annat sammanhang."
 
 #: ../../build/doc/quickstart/geonetwork_quickstart.rst:39
 msgid "Throughout this guide we will use the URL ``http://localhost:8880/geonetwork`` to refer to the catalog, please substitute a different URL if this is not correct for your system."
-msgstr ""
-"I den här handboken använder vi URL:en ``http://localhost:8880/geonetwork`` "
-"för att hänvisa till katalogen. Använd en annan URL om den inte är korrekt "
-"för ditt system."
+msgstr "I den här guiden hänvisar vi till katalogen med URL:en ``http://localhost:8880/geonetwork``. Byt ut den om en annan URL gäller för ditt system."
 
 #: ../../build/doc/quickstart/geonetwork_quickstart.rst:43
 msgid "Access the catalog"
@@ -57,11 +32,7 @@ msgstr "Öppna katalogen"
 
 #: ../../build/doc/quickstart/geonetwork_quickstart.rst:45
 msgid "In the Web Services folder on the Desktop (or via the start menu), double-click **start GeoNetwork**. This will open the Firefox web browser at the URL ``http://localhost:8880/geonetwork``. This will be referred to throughout this document as the *homepage*."
-msgstr ""
-"I mappen Web Services på skrivbordet (eller via startmenyn) dubbelklickar du "
-"på **starta GeoNetwork**. Detta öppnar webbläsaren Firefox på webbadressen "
-"``http://localhost:8880/geonetwork``. I det här dokumentet kallas den här "
-"adressen för *hemsidan*."
+msgstr "I mappen Web Services på skrivbordet (eller via startmenyn) dubbelklickar du på **start GeoNetwork**. Då öppnas Firefox på adressen ``http://localhost:8880/geonetwork``. I resten av dokumentet kallas den för *startsidan*."
 
 #: ../../build/doc/quickstart/geonetwork_quickstart.rst:47
 msgid "You can return to the homepage at any point by selecting the catalogue logo in the top left of the top toolbar. In the screenshot below, this is labelled “My GeoNetwork catalogue” but it may have a different name and logo."
@@ -97,10 +68,7 @@ msgstr "Ladda exempeldata"
 
 #: ../../build/doc/quickstart/geonetwork_quickstart.rst:72
 msgid "Select **Admin console** in the top toolbar to access the administrative functions in the catalog, then select the **Metadata and templates** menuitem to access the sample data and templates tab."
-msgstr ""
-"Välj **Admin console** i det övre verktygsfältet för att komma åt de "
-"administrativa funktionerna i katalogen, välj sedan menyalternativet **"
-"Metadata och mallar** för att komma till fliken Sample data and templates."
+msgstr "Välj **Admin console** i det övre verktygsfältet för att öppna katalogens administrationsfunktioner. Välj sedan **Metadata and templates** för att öppna fliken Sample data and templates."
 
 #: ../../build/doc/quickstart/geonetwork_quickstart.rst:74
 msgid "This page lists all the metadata standards loaded in the catalog. The default standards in GeoNetwork are:"
@@ -130,10 +98,7 @@ msgstr "Geografisk information - Metodik för katalogisering av objekt (iso9110)
 
 #: ../../build/doc/quickstart/geonetwork_quickstart.rst:82
 msgid "For the purposes of this Quick Start Guide, select ``Geographic information - Metadata (iso19139:2007)`` and then select first the **Load samples for selected standards** button below the list."
-msgstr ""
-"I den här snabbstartsguiden väljer du \"Geografisk information - Metadata "
-"(iso19139:2007)\" och väljer sedan först knappen **Ladda prover för valda "
-"standarder** under listan."
+msgstr "I den här snabbstartsguiden väljer du ``Geographic information - Metadata (iso19139:2007)`` och klickar sedan på den första knappen **Load samples for selected standards** under listan."
 
 #: ../../build/doc/quickstart/geonetwork_quickstart.rst:87
 msgid "*When this process is complete, a notice will appear in the right of the window indicating that 5 record(s) have been added for schema ‘iso19139’.*"
@@ -156,7 +121,7 @@ msgstr ""
 
 #: ../../build/doc/quickstart/geonetwork_quickstart.rst:97
 msgid "Select **Search** in the top toolbar to access the Search page."
-msgstr "Välj **Sök** i det övre verktygsfältet för att komma till söksidan."
+msgstr "Välj **Search** i det övre verktygsfältet för att öppna söksidan."
 
 #: ../../build/doc/quickstart/geonetwork_quickstart.rst:99
 msgid "The Search page provides different ways for search:"
@@ -199,14 +164,11 @@ msgstr ""
 
 #: ../../build/doc/quickstart/geonetwork_quickstart.rst:131
 msgid "Select a card to take you to a page showing the full details for that record. Select the blue **Back to search** button to return to the Search page when you’re done."
-msgstr ""
-"Välj ett kort för att komma till en sida som visar alla detaljer för den "
-"posten. Välj den blå knappen **Tillbaka till sökning** för att återgå till "
-"söksidan när du är klar."
+msgstr "Välj ett kort för att visa postens fullständiga uppgifter. Klicka på den blå knappen **Back to search** för att återgå till söksidan när du är klar."
 
 #: ../../build/doc/quickstart/geonetwork_quickstart.rst:137
 msgid "In the top right of the record are icons for:"
-msgstr "Längst upp till höger på skivan finns ikoner för:"
+msgstr "Längst upp till höger i posten finns ikoner för:"
 
 #: ../../build/doc/quickstart/geonetwork_quickstart.rst:139
 msgid "Editing the record (when logged in)"
@@ -224,18 +186,15 @@ msgstr ""
 
 #: ../../build/doc/quickstart/geonetwork_quickstart.rst:142
 msgid "Downloading the record as multiple formats"
-msgstr "Nedladdning av skivan i flera format"
+msgstr "Nedladdning av posten i flera format"
 
 #: ../../build/doc/quickstart/geonetwork_quickstart.rst:143
 msgid "Switching to **Full view** or **XML view**"
-msgstr "Växla till **Full vy** eller **XML-vy**"
+msgstr "Växla till **Full view** eller **XML view**"
 
 #: ../../build/doc/quickstart/geonetwork_quickstart.rst:145
 msgid "Switching to **Full view** will show more detailed metadata. To switch back to the original view select **Default view** from the list."
-msgstr ""
-"Om du växlar till **Full view** visas mer detaljerade metadata. För att "
-"växla tillbaka till den ursprungliga vyn väljer du **Default view** från "
-"listan."
+msgstr "Med **Full view** visas mer detaljerade metadata. Välj **Default view** i listan för att återgå till den ursprungliga vyn."
 
 #: ../../build/doc/quickstart/geonetwork_quickstart.rst:148
 msgid "Add layers to the map"
@@ -243,10 +202,7 @@ msgstr "Lägga till lager på kartan"
 
 #: ../../build/doc/quickstart/geonetwork_quickstart.rst:150
 msgid "From the **Search tab**, click on the card for **Physiographic Map of North and Central Eurasia (Sample record, please remove!)** to view the metadata. Move down the page until the **Download and links** section is visible."
-msgstr ""
-"På fliken **Search** klickar du på kortet för **Physiographic Map of North "
-"and Central Eurasia (Sample record, please remove!)** för att se metadata. "
-"Gå ner på sidan tills avsnittet **Download and links** är synligt."
+msgstr "På fliken **Search** klickar du på kortet för **Physiographic Map of North and Central Eurasia (Sample record, please remove!)** för att visa metadata. Gå nedåt på sidan tills avsnittet **Download and links** visas."
 
 #: ../../build/doc/quickstart/geonetwork_quickstart.rst:152
 msgid "The **Download and links** section shows external resources associated with the metadata record, such as:"
@@ -401,10 +357,7 @@ msgstr ""
 
 #: ../../build/doc/quickstart/geonetwork_quickstart.rst:223
 msgid "Follow up by visiting subsequent chapters to learn how to associate resources with your metadata, tag it with keywords and add it to categories, and publish your metadata to the outside world."
-msgstr ""
-"Följ upp med att besöka de följande kapitlen för att lära dig hur du "
-"associerar resurser med dina metadata, taggar dem med nyckelord och lägger "
-"till dem i kategorier samt publicerar dina metadata till omvärlden."
+msgstr "I de följande kapitlen kan du läsa hur du kopplar resurser till dina metadata, taggar dem med nyckelord, lägger till dem i kategorier och publicerar dina metadata för andra."
 
 #: ../../build/doc/<rst_epilog>:13
 msgid "vmdk"
@@ -416,9 +369,9 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

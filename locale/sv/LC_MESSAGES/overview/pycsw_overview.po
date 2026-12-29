@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-13 19:39+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "pycsw_overview/sv/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/overview/pycsw_overview.rst:19
 msgid "pycsw"
@@ -38,12 +38,11 @@ msgid ""
 "setup within an Apache web server (or any WSGI server) and can access "
 "metadata records stored as XML files within a database."
 msgstr ""
-"pycsw gör det möjligt för användare att publicera en katalog med "
-"beskrivningar av dataset (metadata) på webben, med hjälp av standardbaserade "
-"gränssnitt och format, så att den kan efterfrågas och uppdateras av "
-"katalogklienter. pycsw är enkelt att installera i en Apache-webbserver ("
-"eller någon WSGI-server) och kan komma åt metadataposter som lagras som XML-"
-"filer i en databas."
+"pycsw gör det möjligt att publicera en katalog med beskrivningar av "
+"datamängder (metadata) på webben med standardbaserade gränssnitt och format. "
+"Katalogklienter kan sedan söka i och uppdatera katalogen. pycsw är enkelt "
+"att installera på en Apache-webbserver eller annan WSGI-server och kan komma "
+"åt metadataposter som lagras som XML-filer i en databas."
 
 #: ../../build/doc/overview/pycsw_overview.rst:26
 msgid ""
@@ -63,22 +62,22 @@ msgid ""
 "standard defines common interfaces to discover, browse and query metadata "
 "about spatial data, web services and related resources."
 msgstr ""
-"pycsw är en `Python`_-implementering av |CSW|. Projektet är certifierat `OGC "
-"Compliant`_, och är en `OGC Reference Implementation`_. CSW-standarden "
-"definierar gemensamma gränssnitt för att upptäcka, bläddra och fråga "
-"metadata om spatiala data, webbtjänster och relaterade resurser."
+"pycsw är en `Python`_-implementering av |CSW|. Projektet är certifierat som "
+"`OGC Compliant`_ och är en `OGC Reference Implementation`_. CSW-standarden "
+"definierar gemensamma gränssnitt för att hitta, bläddra i och söka efter "
+"metadata om geografiska data, webbtjänster och relaterade resurser."
 
 #: ../../build/doc/overview/pycsw_overview.rst:30
 msgid ""
 "pycsw is Open Source, released under an MIT license, and runs on all major "
 "platforms (Windows, Linux, Mac OS X)."
 msgstr ""
-"pycsw är Open Source, släppt under en MIT-licens och körs på alla större "
-"plattformar (Windows, Linux, Mac OS X)."
+"pycsw är programvara med öppen källkod som ges ut under MIT-licensen och "
+"körs på alla större plattformar (Windows, Linux, Mac OS X)."
 
 #: ../../build/doc/overview/pycsw_overview.rstNone
 msgid "pycsw screenshot"
-msgstr "pycsw skärmdump"
+msgstr "Skärmbild av pycsw"
 
 #: ../../build/doc/overview/pycsw_overview.rst:39
 msgid "Core Features"
@@ -94,7 +93,7 @@ msgstr ""
 
 #: ../../build/doc/overview/pycsw_overview.rst:42
 msgid "harvesting support for WMS, WFS, WCS, WPS, WAF, CSW, SOS"
-msgstr "avverkningsstöd för WMS, WFS, WCS, WPS, WAF, CSW, SOS"
+msgstr "stöd för insamling av metadata från WMS, WFS, WCS, WPS, WAF, CSW, SOS"
 
 #: ../../build/doc/overview/pycsw_overview.rst:43
 msgid "implements INSPIRE Discovery Services 3.0"
@@ -146,7 +145,7 @@ msgstr "transaktionella förmågor (CSW-T)"
 
 #: ../../build/doc/overview/pycsw_overview.rst:55
 msgid "flexible repository configuration"
-msgstr "flexibel konfiguration av förrådet"
+msgstr "flexibel konfiguration av datalagringen"
 
 #: ../../build/doc/overview/pycsw_overview.rst:56
 msgid "GeoNode connectivity"
@@ -166,15 +165,15 @@ msgstr "CKAN-anslutning"
 
 #: ../../build/doc/overview/pycsw_overview.rst:60
 msgid "federated catalogue distributed searching"
-msgstr "federerad katalog distribuerad sökning"
+msgstr "distribuerad sökning i federerade kataloger"
 
 #: ../../build/doc/overview/pycsw_overview.rst:61
 msgid "realtime XML Schema validation"
-msgstr "xML Schema-validering i realtid"
+msgstr "validering av XML-scheman i realtid"
 
 #: ../../build/doc/overview/pycsw_overview.rst:62
 msgid "extensible profile plugin architecture"
-msgstr "utdragbar arkitektur för profilplugin"
+msgstr "utbyggbar arkitektur med insticksmoduler för profiler"
 
 #: ../../build/doc/overview/pycsw_overview.rst:63
 msgid "very lightweight (Python + CGI)"
@@ -306,8 +305,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

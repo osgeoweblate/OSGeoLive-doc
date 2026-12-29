@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-02 14:41+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "openlayers_overview/sv/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/overview/openlayers_overview.rst:21
 msgid "OpenLayers"
@@ -28,9 +28,7 @@ msgstr "OpenLayers"
 
 #: ../../build/doc/overview/openlayers_overview.rst:24
 msgid "A high-performance, feature-packed library for all your mapping needs"
-msgstr ""
-"Ett högpresterande bibliotek med många funktioner för alla dina "
-"kartläggningsbehov"
+msgstr "Ett snabbt och funktionsrikt bibliotek för kartor"
 
 #: ../../build/doc/overview/openlayers_overview.rst:26
 msgid ""
@@ -40,15 +38,15 @@ msgid ""
 "of all kinds. It is completely free, Open Source JavaScript, released under "
 "the 2-clause BSD License (also known as the FreeBSD)."
 msgstr ""
-"OpenLayers gör det enkelt att lägga in en dynamisk karta på en webbsida. Den "
-"kan visa kartplattor, vektordata och markörer som laddats från valfri källa. "
-"OpenLayers har utvecklats för att främja användningen av alla typer av "
-"geografisk information. Det är helt gratis, Open Source JavaScript, som "
-"släpps under 2-clause BSD License (även känd som FreeBSD)."
+"OpenLayers gör det enkelt att lägga in en dynamisk karta på en webbsida. Det "
+"kan visa kartplattor, vektordata och markörer från valfri källa. OpenLayers "
+"har utvecklats för att främja användningen av alla typer av geografisk "
+"information. Det är ett helt fritt JavaScript-bibliotek med öppen källkod "
+"som ges ut under BSD-licensen med två klausuler."
 
 #: ../../build/doc/overview/openlayers_overview.rstNone
 msgid "openlayers screenshot"
-msgstr "openlayers skärmdump"
+msgstr "Skärmbild av OpenLayers"
 
 #: ../../build/doc/overview/openlayers_overview.rst:35
 msgid "Core Features"
@@ -56,7 +54,7 @@ msgstr "Kärnfunktioner"
 
 #: ../../build/doc/overview/openlayers_overview.rst:37
 msgid "Layers"
-msgstr "Sikt"
+msgstr "Lager"
 
 #: ../../build/doc/overview/openlayers_overview.rst:39
 msgid ""
@@ -69,8 +67,7 @@ msgstr ""
 #: ../../build/doc/overview/openlayers_overview.rst:40
 msgid ""
 "Vector: WFS, KML, GeoJSON, TopoJSON, GPX, GML, and MapBox vector tiles."
-msgstr ""
-"Vektorer: WFS, KML, GeoJSON, TopoJSON, GPX, GML och MapBox vektorplattor."
+msgstr "Vektor: WFS, KML, GeoJSON, TopoJSON, GPX, GML och MapBox-vektorplattor."
 
 #: ../../build/doc/overview/openlayers_overview.rst:41
 msgid "Heatmaps."
@@ -88,26 +85,27 @@ msgstr "Kontroller och interaktioner"
 msgid ""
 "Overview map, zoom slider, zoom in/out buttons, scale line, rotate map, etc."
 msgstr ""
-"Översiktskarta, zoomreglage, zoom in/ut-knappar, skalningslinje, rotera "
-"kartan etc."
+"Översiktskarta, zoomreglage, knappar för att zooma in och ut, skalstock, "
+"rotering av kartan etc."
 
 #: ../../build/doc/overview/openlayers_overview.rst:47
 msgid "Map pan, zoom and rotation, feature selection, modification, etc."
 msgstr ""
-"Panorering, zoomning och rotation av kartan, val och ändring av funktioner "
-"etc."
+"Panorering, zoomning och rotation av kartan samt val och redigering av "
+"objekt m.m."
 
 #: ../../build/doc/overview/openlayers_overview.rst:49
 msgid "Styling and customization"
-msgstr "Styling och anpassning"
+msgstr "Stilsättning och anpassning"
 
 #: ../../build/doc/overview/openlayers_overview.rst:51
 msgid "Powerful styling of features: points, lines, polygons and icons."
-msgstr "Kraftfull styling av funktioner: punkter, linjer, polygoner och ikoner."
+msgstr ""
+"Avancerad stilsättning av objekt som punkter, linjer, polygoner och ikoner."
 
 #: ../../build/doc/overview/openlayers_overview.rst:52
 msgid "Customize controls look and feel using CSS."
-msgstr "Anpassa kontrollernas utseende och känsla med hjälp av CSS."
+msgstr "Anpassa kontrollernas utseende och beteende med CSS."
 
 #: ../../build/doc/overview/openlayers_overview.rst:54
 msgid "Overlays"
@@ -123,11 +121,11 @@ msgstr "Stor flexibilitet när det gäller att skapa verktygstips och markörer.
 
 #: ../../build/doc/overview/openlayers_overview.rst:58
 msgid "Mix the power of HTML5 capabilities with a mapping application."
-msgstr "Kombinera kraften i HTML5-funktionerna med en kartapplikation."
+msgstr "Kombinera HTML5-funktionerna med en kartapplikation."
 
 #: ../../build/doc/overview/openlayers_overview.rst:60
 msgid "Events"
-msgstr "Evenemang"
+msgstr "Händelser"
 
 #: ../../build/doc/overview/openlayers_overview.rst:62
 msgid "Attach listener functions to map events."
@@ -151,7 +149,7 @@ msgstr "Reprojektion av raster."
 
 #: ../../build/doc/overview/openlayers_overview.rst:69
 msgid "Light-weight library. Build customized packages to reduce size."
-msgstr "Lättviktigt bibliotek. Bygg anpassade paket för att minska storleken."
+msgstr "Litet bibliotek. Bygg anpassade paket för att minska storleken."
 
 #: ../../build/doc/overview/openlayers_overview.rst:70
 msgid "Render maps using different technologies: Canvas, WebGL."
@@ -159,7 +157,7 @@ msgstr "Rendera kartor med hjälp av olika tekniker: Canvas, WebGL."
 
 #: ../../build/doc/overview/openlayers_overview.rst:71
 msgid "Raster analysis (change hue/saturation)."
-msgstr "Rasteranalys (ändra nyans/mättnad)."
+msgstr "Rasteranalys (ändra nyans och mättnad)."
 
 #: ../../build/doc/overview/openlayers_overview.rst:74
 msgid "Details"
@@ -208,8 +206,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-08-17 21:19+0000\n"
-"PO-Revision-Date: 2025-06-02 14:42+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "qfield_overview/sv/>\n"
@@ -17,12 +17,12 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 "Generated-By: Babel 2.11.0\n"
 
 #: ../../build/doc/overview/qfield_overview.rst:13
 msgid "QField"
-msgstr "Q-fält"
+msgstr "QField"
 
 #: ../../build/doc/overview/qfield_overview.rst:16
 msgid "Mobile GIS"
@@ -37,23 +37,22 @@ msgid ""
 "mapping functionalities. QField is available for Android, iOS, Linux, "
 "MacOS and Windows."
 msgstr ""
-"qField for QGIS <https://qfield.org>`_ är ett förenklat och pekoptimerat "
+"`QField for QGIS <https://qfield.org>`_ är ett förenklat, pekoptimerat "
 "gränssnitt för QGIS i fält. Det innehåller professionella verktyg för "
-"datainsamling med integrering av positioneringsenheter för mätning samt stöd "
-"för ett stort antal avancerade funktioner för attributinhämtning och mobil "
-"kartläggning. QField finns tillgängligt för Android, iOS, Linux, MacOS och "
-"Windows."
+"datainsamling med stöd för positioneringsutrustning med mätprecision samt "
+"ett brett utbud av avancerade funktioner för attributinsamling och mobil "
+"kartläggning. QField finns för Android, iOS, Linux, macOS och Windows."
 
 #: ../../build/doc/overview/qfield_overview.rst:24
 msgid ""
 "It is perfectly integrated with :doc:`QGIS <qgis_overview>` and the "
 "development of the two projects collaborate closely."
 msgstr ""
-"Det är perfekt integrerat med :doc:`QGIS <qgis_overview>` och utvecklingen "
-"av de två projekten sker i nära samarbete."
+"Det är väl integrerat med :doc:`QGIS <qgis_overview>` och de två projekten "
+"utvecklas i nära samarbete."
 
 msgid "qfield screenshot"
-msgstr "qfield skärmdump"
+msgstr "Skärmbild av QField"
 
 #: ../../build/doc/overview/qfield_overview.rst:34
 msgid "Core Features"
@@ -65,7 +64,7 @@ msgstr "Användarvänligt grafiskt användargränssnitt:"
 
 #: ../../build/doc/overview/qfield_overview.rst:37
 msgid "identify/select features"
-msgstr "identifiera/välja funktioner"
+msgstr "identifiera och välja objekt"
 
 #: ../../build/doc/overview/qfield_overview.rst:38
 msgid "edit/view/search attributes"
@@ -73,7 +72,7 @@ msgstr "redigera/visa/söka attribut"
 
 #: ../../build/doc/overview/qfield_overview.rst:39
 msgid "on the fly reprojection"
-msgstr "reprojektion i farten"
+msgstr "omprojektion vid behov"
 
 #: ../../build/doc/overview/qfield_overview.rst:40
 msgid "beautiful cartography"
@@ -81,11 +80,11 @@ msgstr "vacker kartografi"
 
 #: ../../build/doc/overview/qfield_overview.rst:41
 msgid "photo and multimedia capturing"
-msgstr "foto- och multimediainspelning"
+msgstr "insamling av foton och multimedia"
 
 #: ../../build/doc/overview/qfield_overview.rst:42
 msgid "live feedback on data quality via constraints"
-msgstr "direkt återkoppling om datakvalitet via begränsningar"
+msgstr "direkt återkoppling om datakvalitet genom villkor"
 
 #: ../../build/doc/overview/qfield_overview.rst:47
 msgid "Easy Viewing of many Vector and Raster Formats"
@@ -96,16 +95,14 @@ msgid ""
 "most vector formats: including ESRI shapefiles, MapInfo, SDTS and GML, "
 "OpenStreetMap vectors"
 msgstr ""
-"de flesta vektorformat: inklusive ESRI shapefiler, MapInfo, SDTS och GML, "
+"de flesta vektorformat, inklusive Esri Shapefile, MapInfo, SDTS och GML samt "
 "OpenStreetMap-vektorer"
 
 #: ../../build/doc/overview/qfield_overview.rst:46
 msgid ""
 "raster formats such as digital elevation models, aerial photography or "
 "landsat imagery"
-msgstr ""
-"rasterformat såsom digitala höjdmodeller, flygfotografier eller landsat-"
-"bilder"
+msgstr "rasterformat som digitala höjdmodeller, flygfoton eller Landsat-bilder"
 
 #: ../../build/doc/overview/qfield_overview.rst:47
 msgid "online web services: WMS, WFS and OGC API"
@@ -117,7 +114,7 @@ msgstr "Exportera data"
 
 #: ../../build/doc/overview/qfield_overview.rst:50
 msgid "printing to pdf"
-msgstr "utskrift till pdf"
+msgstr "utskrift till PDF"
 
 #: ../../build/doc/overview/qfield_overview.rst:56
 msgid "Sensor integration"
@@ -165,7 +162,7 @@ msgstr "**Webbplats:** https://qfield.org/"
 
 #: ../../build/doc/overview/qfield_overview.rst:71
 msgid "**Licence:** GNU General Public License (GPL) version 2"
-msgstr "* * Licens: * * GNU General Public License (GPL) version 2"
+msgstr "**Licens:** GNU General Public License (GPL) version 2"
 
 #: ../../build/doc/overview/qfield_overview.rst:73
 msgid "**Software Version:** |version-qfield|"
@@ -178,7 +175,8 @@ msgstr "**Plattformar som stöds:** Windows, Linux, Mac, Unix, iOS, Android"
 #: ../../build/doc/overview/qfield_overview.rst:77
 msgid "**Community Support:** https://docs.qfield.org/get-started/support/"
 msgstr ""
-"**Support till samhället:** https://docs.qfield.org/get-started/support/"
+"**Stöd från användargemenskapen:** https://docs.qfield.org/get-started/"
+"support/"
 
 #: ../../build/doc/overview/qfield_overview.rst:79
 msgid "**Commercial Support:** https://docs.qfield.org/get-started/support/"
@@ -206,8 +204,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

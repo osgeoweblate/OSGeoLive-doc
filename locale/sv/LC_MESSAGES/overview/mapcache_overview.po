@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-02 14:41+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "mapcache_overview/sv/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/overview/mapcache_overview.rst:16
 msgid "MapCache"
@@ -37,10 +37,10 @@ msgid ""
 "offering the essential features (and more!) expected from a tile caching "
 "solution."
 msgstr ""
-"MapCache är en server som implementerar cachelagring av plattor för att "
-"snabba upp åtkomsten till WMS-lager. De primära målen är att vara snabb och "
-"lätt att distribuera, samtidigt som den erbjuder de viktigaste funktionerna ("
-"och mer!) som förväntas av en lösning för cachelagring av plattor."
+"MapCache är en server som cachelagrar kartplattor för att ge snabbare "
+"åtkomst till WMS-lager. Målet är hög hastighet och enkel driftsättning, "
+"samtidigt som de viktigaste funktionerna för cachelagring av plattor finns "
+"med, och fler därtill."
 
 #: ../../build/doc/overview/mapcache_overview.rst:24
 msgid ""
@@ -49,14 +49,14 @@ msgid ""
 " Apache as a module or on any web server that supports CGI/FastCGI such as "
 "IIS, Nginx, and Jetty."
 msgstr ""
-"MapCache är en del av MapServer-familjen, men kan konfigureras för att "
-"cachelagra och servera data från alla geospatiala servrar som använder WMS. "
-"MapCache kan köras på Apache som en modul eller på vilken webbserver som "
-"helst som stöder CGI/FastCGI, t.ex. IIS, Nginx och Jetty."
+"MapCache ingår i MapServer-familjen men kan konfigureras för att cachelagra "
+"och leverera data från alla geospatiala servrar som använder WMS. Det kan "
+"köras som en Apache-modul eller på valfri webbserver med stöd för CGI/"
+"FastCGI, till exempel IIS, Nginx och Jetty."
 
 #: ../../build/doc/overview/mapcache_overview.rstNone
 msgid "mapcache screenshot"
-msgstr "mapcache skärmdump"
+msgstr "Skärmbild av MapCache"
 
 #: ../../build/doc/overview/mapcache_overview.rst:34
 msgid "Core Features"
@@ -64,7 +64,7 @@ msgstr "Kärnfunktioner"
 
 #: ../../build/doc/overview/mapcache_overview.rst:36
 msgid "Allows tile caches to be stored in"
-msgstr "Tillåter att cachelagring av plattor lagras i"
+msgstr "Kartplattor kan cachelagras"
 
 #: ../../build/doc/overview/mapcache_overview.rst:38
 msgid "on disk"
@@ -84,7 +84,7 @@ msgstr "i Memcache"
 
 #: ../../build/doc/overview/mapcache_overview.rst:43
 msgid "Includes a seeder application"
-msgstr "Inkluderar en såmaskinstillämpning"
+msgstr "Innehåller ett verktyg för att fylla cachen"
 
 #: ../../build/doc/overview/mapcache_overview.rst:44
 msgid "Caching based on dimensions (such as time)"
@@ -103,14 +103,12 @@ msgid ""
 "Allows tiles to be \"assembled\" together - allowing tiles for different "
 "datasets to be merged together into a single tile to send to the client"
 msgstr ""
-"Gör det möjligt att \"montera\" ihop plattor - så att plattor för olika "
-"dataset kan slås ihop till en enda platta som skickas till klienten"
+"Gör det möjligt att slå ihop plattor från olika datamängder till en enda "
+"platta som skickas till klienten"
 
 #: ../../build/doc/overview/mapcache_overview.rst:49
 msgid "Includes a seeder application to pre-fill caches from the command line"
-msgstr ""
-"Inkluderar en seeder-applikation för att förfylla cacheminnen från "
-"kommandoraden"
+msgstr "Innehåller ett verktyg för att förfylla cacheminnen från kommandoraden"
 
 #: ../../build/doc/overview/mapcache_overview.rst:50
 msgid "Allows requests to be proxied back to a server"
@@ -167,7 +165,7 @@ msgstr "Dokumentation"
 
 #: ../../build/doc/overview/mapcache_overview.rst:75
 msgid "`MapCache Documentation <https://mapserver.org/mapcache/>`_"
-msgstr "dokumentation om MapCache <https://mapserver.org/mapcache/>`_"
+msgstr "`Dokumentation om MapCache <https://mapserver.org/mapcache/>`_"
 
 #: ../../build/doc/overview/mapcache_overview.rst:78
 msgid "Details"
@@ -214,8 +212,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

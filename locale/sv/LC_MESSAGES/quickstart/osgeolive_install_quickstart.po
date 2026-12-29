@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-02 14:41+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "osgeolive_install_quickstart/sv/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/quickstart/osgeolive_install_quickstart.rst:8
 msgid "Install OSGeoLive to Hard Disk"
@@ -31,16 +31,16 @@ msgid ""
 "OSGeoLive can be installed onto your hard disk, the same way an Ubuntu "
 "distribution is installed."
 msgstr ""
-"OSGeoLive kan installeras på din hårddisk, på samma sätt en Ubuntu-"
-"distribution är installerad."
+"OSGeoLive kan installeras på hårddisken på samma sätt som en Ubuntu-"
+"distribution."
 
 #: ../../build/doc/quickstart/osgeolive_install_quickstart.rst:13
 msgid ""
 "This process can also be run inside a Virtual Machine to create a permanent "
 "OSGeoLive Virtual Machine from a DVD or ISO image."
 msgstr ""
-"Den här processen kan också köras i en virtuell maskin för att skapa en "
-"permanent OSGeoLive virtuell maskin från en DVD-eller ISO-avbildning."
+"Processen kan också köras i en virtuell maskin för att skapa en permanent "
+"virtuell OSGeoLive-maskin från en DVD- eller ISO-avbildning."
 
 #: ../../build/doc/quickstart/osgeolive_install_quickstart.rst:17
 msgid "System Requirements"
@@ -154,8 +154,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

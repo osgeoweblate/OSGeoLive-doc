@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-01-21 20:28+0000\n"
-"PO-Revision-Date: 2025-06-13 19:39+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "istsos_quickstart/sv/>\n"
@@ -17,11 +17,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/quickstart/istsos_quickstart.rst:21
 msgid "istSOS Quickstart"
-msgstr "istSOS Snabbstart"
+msgstr "Snabbstart för istSOS"
 
 #: ../../build/doc/quickstart/istsos_quickstart.rst:23
 msgid "istSOS is an OGC |SOS| server implementation written in `Python <https://www.python.org/>`__. istSOS allows for managing and dispatch observations from monitoring sensors according to the Sensor Observation Service standard."
@@ -34,14 +34,14 @@ msgstr ""
 msgid "The project provides also a Graphical user Interface that allows for easing the daily operations and a RESTFull Web api for automatizing administration procedures."
 msgstr ""
 "Projektet tillhandahåller också ett grafiskt användargränssnitt som "
-"underlättar den dagliga driften och ett RESTFull Web Api för att "
-"automatisera administrationsprocedurer."
+"underlättar det dagliga arbetet och ett RESTful-API för att automatisera "
+"administrationen."
 
 #: ../../build/doc/quickstart/istsos_quickstart.rst:28
 msgid "istSOS is released under the GPLv2 licence, and runs on all major platforms (Windows, Linux, Mac OS X), even though it has been used in production in linux environment only."
 msgstr ""
-"istSOS släpps under GPLv2-licensen och körs på alla större plattformar ("
-"Windows, Linux, Mac OS X), även om det endast har använts i produktion i "
+"istSOS ges ut under GPLv2-licensen och körs på alla större plattformar "
+"(Windows, Linux, Mac OS X), även om det bara har använts i produktion i "
 "Linux-miljö."
 
 #: ../../build/doc/quickstart/istsos_quickstart.rst:32
@@ -50,7 +50,7 @@ msgstr "Innehåll"
 
 #: ../../build/doc/quickstart/istsos_quickstart.rst:35
 msgid "Create postgis database"
-msgstr "Skapa postgis-databas"
+msgstr "Skapa en PostGIS-databas"
 
 #: ../../build/doc/quickstart/istsos_quickstart.rst:37
 msgid "Open a terminal and execute the following commands:"
@@ -379,9 +379,9 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

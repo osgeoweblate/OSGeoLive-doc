@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-16 19:00+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "pycsw_quickstart/sv/>\n"
@@ -17,11 +17,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/quickstart/pycsw_quickstart.rst:22
 msgid "pycsw Quickstart"
-msgstr "pycsw Snabbstart"
+msgstr "Snabbstart för pycsw"
 
 #: ../../build/doc/quickstart/pycsw_quickstart.rst:24
 msgid "pycsw is an OGC CSW server implementation written in `Python <https://www.python.org>`_. pycsw allows for the publishing and discovery of geospatial metadata. Existing repositories of geospatial metadata can be exposed via OGC:CSW 2.0.2 or OGC:CSW 3.0.0."
@@ -207,7 +207,7 @@ msgstr ""
 #: ../../build/doc/quickstart/pycsw_quickstart.rst:117
 msgid "The database created is an |SFS| compliant database, and can be used with any implementing software. For example, to use with `OGR`_:"
 msgstr ""
-"Den databas som skapas är en databas som uppfyller kraven för SSFS och kan "
+"Den databas som skapas är en databas som uppfyller kraven för |SFS| och kan "
 "användas med alla programvaror. Till exempel för att användas med `OGR`_:"
 
 #: ../../build/doc/quickstart/pycsw_quickstart.rst:129
@@ -289,9 +289,9 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

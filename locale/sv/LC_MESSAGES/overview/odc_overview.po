@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-08-17 15:05-0600\n"
-"PO-Revision-Date: 2025-06-02 14:41+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "odc_overview/sv/>\n"
@@ -17,13 +17,13 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 "Generated-By: Babel 2.11.0\n"
 
 #: ../../build/doc/overview/odc_overview.rst:16
 #: ../../build/doc/overview/odc_overview.rst:19
 msgid "Open Data Cube"
-msgstr "Kub för öppna data"
+msgstr "Open Data Cube"
 
 #: ../../build/doc/overview/odc_overview.rst:21
 msgid ""
@@ -33,11 +33,11 @@ msgid ""
 " the core together we have a group of organisations collaborating on "
 "strategy and who may maintain specific implementations of the ODC."
 msgstr ""
-"Open Data Cube (ODC) är en gemenskap av människor och organisationer som "
-"bygger kapacitet för att arbeta med jordobservationsdata. Kärnan i ODC är "
-"ett programvarubibliotek och en uppsättning kommandoradsverktyg. Och för att "
-"hålla ihop kärnan har vi en grupp organisationer som samarbetar om strategi "
-"och som kan underhålla specifika implementeringar av ODC."
+"Open Data Cube (ODC) är en gemenskap av personer och organisationer som "
+"utvecklar sin förmåga att arbeta med jordobservationsdata. Kärnan består av "
+"ett programbibliotek och en uppsättning kommandoradsverktyg. En grupp "
+"organisationer samarbetar kring strategin och kan underhålla särskilda "
+"implementationer av ODC."
 
 #: ../../build/doc/overview/odc_overview.rst:26
 msgid ""
@@ -46,17 +46,16 @@ msgid ""
 "a community to develop, sustain, and grow the breadth and depth of "
 "applications."
 msgstr ""
-"Målet med ODC är att öka effekten av satellitdata genom att tillhandahålla "
-"ett öppet och fritt tillgängligt exploateringsverktyg och att främja en "
-"gemenskap för att utveckla, upprätthålla och öka bredden och djupet i "
-"applikationerna."
+"Målet med ODC är att öka nyttan av satellitdata genom ett öppet och fritt "
+"tillgängligt verktyg för att utnyttja dem samt att främja en gemenskap som "
+"utvecklar, underhåller och breddar tillämpningarna."
 
 #: ../../build/doc/overview/odc_overview.rst:30
 msgid ""
 "At a technical level, an implementation of the ODC is made up of three "
 "things: data, an index and software:"
 msgstr ""
-"På en teknisk nivå består en implementering av ODC av tre saker: data, ett "
+"På teknisk nivå består en implementation av ODC av tre delar: data, ett "
 "index och programvara:"
 
 #: ../../build/doc/overview/odc_overview.rst:33
@@ -93,14 +92,13 @@ msgid ""
 "standard data format) and a wide range of other functions related to "
 "managing data."
 msgstr ""
-"Programvaran som utgör kärnan i ODC är ett Python-bibliotek som gör det "
-"möjligt för en användare att indexera data (lägga till poster i indexet), ta "
-"in data (optimera indexerade data för prestanda), ställa frågor om data ("
-"returnera data i ett standardformat) och ett stort antal andra funktioner "
-"relaterade till datahantering."
+"Kärnan i ODC är ett Python-bibliotek som gör det möjligt att indexera data "
+"(lägga till poster i indexet), läsa in data (optimera indexerade data för "
+"bättre prestanda), göra datafrågor (returnera data i ett standardformat) och "
+"utföra en rad andra datahanteringsuppgifter."
 
 msgid "odc screenshot"
-msgstr "odc skärmdump"
+msgstr "Skärmbild av Open Data Cube"
 
 #: ../../build/doc/overview/odc_overview.rst:55
 msgid "Core Features"
@@ -115,7 +113,7 @@ msgstr ""
 
 #: ../../build/doc/overview/odc_overview.rst:58
 msgid "Gridding and contouring functions"
-msgstr "Funktioner för rutnät och konturering"
+msgstr "Funktioner för rutnätsindelning och konturlinjer"
 
 #: ../../build/doc/overview/odc_overview.rst:61
 msgid "Details"
@@ -163,8 +161,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

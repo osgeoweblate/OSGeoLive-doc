@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-01-17 21:23+0000\n"
-"PO-Revision-Date: 2025-06-04 09:45+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "saga_quickstart/sv/>\n"
@@ -17,23 +17,22 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/quickstart/saga_quickstart.rst:20
 msgid "SAGA Quickstart"
-msgstr "SAGA Snabbstart"
+msgstr "Snabbstart för SAGA"
 
 #: ../../build/doc/quickstart/saga_quickstart.rst:22
 msgid "SAGA (System for Automated Geoscientific Analyses) is an open source geographic information system (GIS) used for editing and analysing spatial data. It includes a large number of modules for the analysis of vector (point, line and polygon), table, grid and image data. Among others the package includes modules for geostatistics, image classification, projections, simulation of dynamic processes (hydrology, landscape development) and terrain analysis. The functionality can be accessed through a GUI, the command line or by using the C++ API."
 msgstr ""
 "SAGA (System for Automated Geoscientific Analyses) är ett geografiskt "
-"informationssystem (GIS) med öppen källkod som används för att redigera och "
-"analysera spatiala data. Det innehåller ett stort antal moduler för analys "
-"av vektor- (punkt, linje och polygon), tabell-, rutnäts- och bilddata. "
-"Paketet innehåller bl.a. moduler för geostatistik, bildklassificering, "
-"projektioner, simulering av dynamiska processer (hydrologi, "
-"landskapsutveckling) och terränganalys. Funktionaliteten kan nås via ett "
-"GUI, kommandoraden eller genom att använda C++ API."
+"informationssystem (GIS) med öppen källkod för att redigera och analysera "
+"rumsliga data. Det innehåller många moduler för analys av vektor-, tabell-, "
+"rutnäts- och bilddata. Bland annat finns moduler för geostatistik, "
+"bildklassificering, projektioner, simulering av dynamiska processer "
+"(hydrologi och landskapsutveckling) samt terränganalys. Funktionerna nås via "
+"ett grafiskt gränssnitt, kommandoraden eller C++-API:et."
 
 #: ../../build/doc/quickstart/saga_quickstart.rst:32
 msgid "Contents"
@@ -197,7 +196,7 @@ msgstr ""
 msgid "Have a look at the Data tab of the Workspace window - you will find the newly created dataset."
 msgstr ""
 "Ta en titt på fliken Data i fönstret Workspace - där hittar du den nyskapade "
-"datasetet."
+"datamängden."
 
 #: ../../build/doc/quickstart/saga_quickstart.rst:129
 msgid "Double click on the 'Analytical Hillshading' dataset and select New in the dialog popping up. This will display the dataset in a new map view. After inspecting the dataset, close the Map window by selecting Close from the Window menu."
@@ -274,8 +273,8 @@ msgstr "Skapa konturlinjer"
 #: ../../build/doc/quickstart/saga_quickstart.rst:182
 msgid "As a short introduction to SAGA vector capabilities, we will now generate Contour Lines from the digital elevation model."
 msgstr ""
-"Som en kort introduktion till SAGAs vektorfunktioner kommer vi nu att "
-"generera konturlinjer från den digitala höjdmodellen."
+"Som en kort introduktion till SAGAs verktyg för vektordata skapar vi nu "
+"höjdkurvor från den digitala höjdmodellen."
 
 #: ../../build/doc/quickstart/saga_quickstart.rst:185
 msgid "This can be done by using the **Shapes - Grid | Contour Lines From Grid** if you open the tools tab in the manager, or you can equally well open the module using the menu: **Geoprocessing|Shapes|Grid|Vectorization**."
@@ -422,9 +421,9 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

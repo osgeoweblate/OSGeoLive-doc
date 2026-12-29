@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: OSGeoLive 17.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-13 19:39+0000\n"
+"PO-Revision-Date: 2026-12-29 22:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
 "leaflet_overview/sv/>\n"
@@ -20,11 +20,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/overview/leaflet_overview.rst:16
 msgid "Leaflet"
-msgstr "Broschyr"
+msgstr "Leaflet"
 
 #: ../../build/doc/overview/leaflet_overview.rst:19
 msgid "Browser/Mobile Map Library"
@@ -36,9 +36,9 @@ msgid ""
 "interactive maps. It is light weight, yet has all the features most "
 "developers ever need for online maps."
 msgstr ""
-"Leaflet är ett JavaScript-bibliotek för webbläsarbaserade, mobilvänliga, "
-"interaktiva kartor. Det är lättviktigt, men har ändå alla funktioner som de "
-"flesta utvecklare någonsin behöver för onlinekartor."
+"Leaflet är ett lättviktigt JavaScript-bibliotek för webbläsarbaserade, "
+"mobilvänliga och interaktiva kartor. Det har ändå de funktioner som de "
+"flesta utvecklare behöver för webbkartor."
 
 #: ../../build/doc/overview/leaflet_overview.rst:23
 msgid ""
@@ -49,16 +49,15 @@ msgid ""
 "beautiful, easy to use and well-documented API and a simple, readable source"
 " code that is a joy to contribute to."
 msgstr ""
-"Leaflet är utformat med enkelhet, prestanda och användbarhet i åtanke. Det "
-"fungerar effektivt på alla större stationära och mobila plattformar direkt "
-"från start och drar nytta av HTML5 och CSS3 i moderna webbläsare samtidigt "
-"som det är tillgängligt även i äldre webbläsare. Det kan utökas med många "
-"plugins, har ett vackert, lättanvänt och väldokumenterat API och en enkel, "
-"läsbar källkod som det är en glädje att bidra till."
+"Leaflet är utformat för att vara enkelt, snabbt och lättanvänt. Det fungerar "
+"direkt på alla större dator- och mobilplattformar och utnyttjar HTML5 och "
+"CSS3 i moderna webbläsare samtidigt som det fungerar i äldre webbläsare. Det "
+"kan utökas med många insticksmoduler, har ett lättanvänt och väldokumenterat "
+"API och en enkel, lättläst källkod som är trevlig att bidra till."
 
 #: ../../build/doc/overview/leaflet_overview.rstNone
 msgid "leaflet screenshot"
-msgstr "skärmdump av broschyr"
+msgstr "Skärmbild av Leaflet"
 
 #: ../../build/doc/overview/leaflet_overview.rst:37
 msgid "Core Features"
@@ -86,7 +85,7 @@ msgstr "Funktioner för kundanpassning"
 
 #: ../../build/doc/overview/leaflet_overview.rst:47
 msgid "Pure CSS3 popups and controls for easy restyling"
-msgstr "Ren CSS3 popup-fönster och kontroller för enkel restyling"
+msgstr "Popup-fönster och kontroller i ren CSS3 för enkel omformgivning"
 
 #: ../../build/doc/overview/leaflet_overview.rst:48
 msgid "Image- and HTML-based markers"
@@ -136,7 +135,7 @@ msgstr "Prestandaegenskaper"
 
 #: ../../build/doc/overview/leaflet_overview.rst:62
 msgid "Hardware acceleration"
-msgstr "Acceleration av hårdvara"
+msgstr "Maskinvaruacceleration"
 
 #: ../../build/doc/overview/leaflet_overview.rst:63
 msgid "Utilizing CSS3 features to make panning and zooming really smooth"
@@ -162,7 +161,7 @@ msgstr "Kart-kontroller"
 
 #: ../../build/doc/overview/leaflet_overview.rst:70
 msgid "Zoom buttons, Attribution, Layer switcher, Scale"
-msgstr "Zoomknappar, Tilldelning, Lagerväxlare, Skala"
+msgstr "Zoomknappar, källangivelse, lagerväljare, skala"
 
 #: ../../build/doc/overview/leaflet_overview.rst:72
 msgid "Desktop Browser Support"
@@ -178,7 +177,7 @@ msgstr "Firefox"
 
 #: ../../build/doc/overview/leaflet_overview.rst:76
 msgid "Safari 5+"
-msgstr "Safari 5+ (på engelska)"
+msgstr "Safari 5+"
 
 #: ../../build/doc/overview/leaflet_overview.rst:77
 msgid "Opera 12+"
@@ -232,7 +231,7 @@ msgstr "Inga externa beroenden"
 msgid ""
 "Keeps your JS environment clean — no global or native prototypes pollution"
 msgstr ""
-"Håller din JS-miljö ren - ingen förorening från globala eller inbyggda "
+"Håller JavaScript-miljön ren utan att förorena globala objekt eller inbyggda "
 "prototyper"
 
 #: ../../build/doc/overview/leaflet_overview.rst:97
@@ -281,8 +280,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"

@@ -7,20 +7,7 @@
 # Anne Ylinen, 2019
 # 
 msgid ""
-msgstr ""
-"Project-Id-Version: OSGeoLive 17.0.0\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-02-15 20:42-0600\n"
-"PO-Revision-Date: 2025-06-13 19:39+0000\n"
-"Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
-"Language-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/"
-"grass_overview/sv/>\n"
-"Language: sv\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+msgstr "Project-Id-Version: OSGeoLive 17.0.0\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2023-02-15 20:42-0600\nPO-Revision-Date: 2026-12-29 22:39+0000\nLast-Translator: Daniel Nylander <daniel@danielnylander.se>\nLanguage-Team: Swedish <https://weblate.osgeo.org/projects/osgeolive/grass_overview/sv/>\nLanguage: sv\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 2026.10.1\n"
 
 #: ../../build/doc/overview/grass_overview.rst:21
 msgid "GRASS GIS"
@@ -43,18 +30,7 @@ msgid ""
 "large geospatial data analysis. It also can produce sophisticated "
 "presentation graphics and hardcopy maps. GRASS GIS has been translated into "
 "many languages and supports a huge array of data formats."
-msgstr ""
-"Geographic Resources Analysis Support System, vanligen kallat GRASS, är ett "
-"geografiskt informationssystem (GIS) som innehåller kraftfulla raster-, "
-"vektor- och geospatiala bearbetningsmotorer i en enda integrerad "
-"programvarusvit. GRASS GIS innehåller verktyg för spatial modellering, "
-"visualisering av raster- och vektordata, hantering och analys av geospatiala "
-"data samt bearbetning av satellit- och flygbilder. Det levereras med ett "
-"temporalt ramverk för avancerad bearbetning av tidsserier och ett Python API "
-"för snabb geospatial programmering. GRASS GIS har optimerats för prestanda "
-"och analys av stora mängder geospatiala data. Det kan också producera "
-"sofistikerad presentationsgrafik och kartor i pappersformat. GRASS GIS har "
-"översatts till många språk och stöder ett stort antal dataformat."
+msgstr "Geographic Resources Analysis Support System, vanligen kallat GRASS, är ett geografiskt informationssystem (GIS) med kraftfulla motorer för bearbetning av rasterdata, vektordata och geospatiala data i ett enda integrerat programpaket. GRASS GIS innehåller verktyg för rumslig modellering, visualisering av raster- och vektordata, hantering och analys av geospatiala data samt bearbetning av satellit- och flygbilder. Det har ett ramverk för avancerad bearbetning av tidsserier och ett Python-API för snabb geospatial programmering. GRASS GIS har optimerats för hög prestanda och analys av stora mängder geospatiala data. Det kan också skapa avancerad presentationsgrafik och tryckta kartor. GRASS GIS har översatts till många språk och stöder ett stort antal dataformat."
 
 #: ../../build/doc/overview/grass_overview.rst:40
 msgid ""
@@ -63,11 +39,7 @@ msgid ""
 "companies. It runs on a variety of popular hardware platforms and is Free "
 "open-source software released under the terms of the GNU General Public "
 "License."
-msgstr ""
-"GRASS GIS används över hela världen i akademiska och kommersiella miljöer "
-"samt av många statliga myndigheter och miljökonsultföretag. Det körs på en "
-"mängd olika populära hårdvaruplattformar och är en fri programvara med öppen "
-"källkod som släpps enligt villkoren i GNU General Public License."
+msgstr "GRASS GIS används världen över inom forskning och näringsliv samt av många myndigheter och miljökonsultföretag. Det körs på många vanliga hårdvaruplattformar och är fri programvara med öppen källkod som ges ut enligt villkoren i GNU General Public License."
 
 #: ../../build/doc/overview/grass_overview.rst:45
 msgid ""
@@ -78,19 +50,11 @@ msgid ""
 "Open Source GIS available. It is easily scriptable and versatile enough to "
 "be used both for batch data processing on massively-parallel supercomputers "
 "as well as a handy desktop GIS for handheld PDAs or netbooks."
-msgstr ""
-"Programvaran GRASS GIS innehåller mer än 400 inbyggda analysmoduler. "
-"Dessutom finns över 100 moduler och verktygslådor som tillhandahålls av "
-"gemenskapen tillgängliga gratis från tilläggsförrådet. Efter mer än 30 års "
-"kontinuerlig utveckling är GRASS GIS både det mest underhållna och det "
-"största GIS med öppen källkod som finns tillgängligt. Det är lätt att skriva "
-"skript och tillräckligt mångsidigt för att kunna användas både för "
-"batchdatabehandling på massivt parallella superdatorer och som ett praktiskt "
-"skrivbords-GIS för handhållna PDA:er eller netbooks."
+msgstr "GRASS GIS innehåller fler än 400 inbyggda analysmoduler. Dessutom finns över 100 moduler och verktygslådor från användargemenskapen att hämta kostnadsfritt från tilläggsförrådet. Efter mer än 30 års kontinuerlig utveckling är GRASS GIS både det längst underhållna och det största GIS-systemet med öppen källkod. Det är lätt att skriptstyra och tillräckligt mångsidigt för såväl batchbearbetning på massivt parallella superdatorer som praktisk användning som skrivbords-GIS på handhållna PDA:er eller nätböcker."
 
 #: ../../build/doc/overview/grass_overview.rstNone
 msgid "grass screenshot"
-msgstr "skärmdump av gräs"
+msgstr "Skärmbild av GRASS"
 
 #: ../../build/doc/overview/grass_overview.rst:63
 msgid "Core Features"
@@ -100,16 +64,13 @@ msgstr "Kärnfunktioner"
 msgid ""
 "You name it, there's a `tool for it <https://grass.osgeo.org/grass-"
 "stable/manuals/keywords.html>`_."
-msgstr ""
-"Det finns ett verktyg för det mesta <https://grass.osgeo.org/grass-stable/"
-"manuals/keywords.html>`_."
+msgstr "Det finns ett `verktyg för det mesta <https://grass.osgeo.org/grass-stable/manuals/keywords.html>`_."
 
 #: ../../build/doc/overview/grass_overview.rst:66
 msgid ""
 "Explore the `screenshot collection "
 "<https://grass.osgeo.org/learn/gallery/>`_."
-msgstr ""
-"Utforska `skärmdumpssamlingen <https://grass.osgeo.org/learn/gallery/>`_."
+msgstr "Utforska `samlingen av skärmbilder <https://grass.osgeo.org/learn/gallery/>`_."
 
 #: ../../build/doc/overview/grass_overview.rst:69
 msgid "Details"
@@ -157,8 +118,8 @@ msgstr "nologo"
 
 #: ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Project"
-msgstr "OSGeo-projektet"
+msgstr "OSGeo-projekt"
 
 #: ../../build/doc/<rst_epilog>:0 ../../build/doc/<rst_epilog>:0
 msgid "OSGeo Community"
-msgstr "OSGeo Gemenskap"
+msgstr "OSGeo:s användargemenskap"
