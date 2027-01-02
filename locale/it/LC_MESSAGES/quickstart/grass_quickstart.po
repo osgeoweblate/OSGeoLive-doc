@@ -49,8 +49,8 @@ msgid "Start GRASS"
 msgstr "Avvia GRASS"
 
 #: ../../build/doc/quickstart/grass_quickstart.rst:37
-msgid "Click on |menu_grass82|."
-msgstr "Cliccare su |menu_grass82|."
+msgid "Click on |menu_grass84|."
+msgstr "Cliccare su |menu_grass84|."
 
 #: ../../build/doc/quickstart/grass_quickstart.rst:38
 msgid ""

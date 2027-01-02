@@ -42,8 +42,8 @@ msgid "Start GRASS"
 msgstr "GRASS の起動"
 
 #: ../../build/doc/quickstart/grass_quickstart.rst:37
-msgid "Click on |menu_grass82|."
-msgstr "|menu_grass82| をクリックします。"
+msgid "Click on |menu_grass84|."
+msgstr "|menu_grass84| をクリックします。"
 
 #: ../../build/doc/quickstart/grass_quickstart.rst:38
 msgid ""

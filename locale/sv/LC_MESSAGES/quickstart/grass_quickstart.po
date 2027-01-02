@@ -38,8 +38,8 @@ msgid "Start GRASS"
 msgstr "Start GRASS"
 
 #: ../../build/doc/quickstart/grass_quickstart.rst:37
-msgid "Click on |menu_grass82|."
-msgstr "Klicka på |menu_grass82|."
+msgid "Click on |menu_grass84|."
+msgstr "Klicka på |menu_grass84|."
 
 #: ../../build/doc/quickstart/grass_quickstart.rst:38
 msgid "From the \"Welcome to GRASS GIS\" window, select the \"nc_basic_spm_grass7\" dataset for the location, and \"user1\" for the mapset"

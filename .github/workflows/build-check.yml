@@ -1,10 +1,10 @@
-name: Check Documentation Links
+name: Check build
 
 on:
   workflow_dispatch:
   push:
     paths:
-      - '.github/workflows/linkcheck.yml'
+      - '.github/workflows/build_check.yml'
       - 'doc/**'
       - 'locale/**'
       - 'CMakeLists.txt'
@@ -14,7 +14,7 @@ on:
 
   pull_request:
     paths:
-      - '.github/workflows/doc-check.yml'
+      - '.github/workflows/build_check.yml'
       - 'doc/**'
       - 'locale/**'
       - 'CMakeLists.txt'

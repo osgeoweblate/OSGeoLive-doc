@@ -44,8 +44,8 @@ msgid "Start GRASS"
 msgstr "GRASS indítása"
 
 #: ../../build/doc/quickstart/grass_quickstart.rst:37
-msgid "Click on |menu_grass82|."
-msgstr "Kattintson a |menu_grass82|-re."
+msgid "Click on |menu_grass84|."
+msgstr "Kattintson a |menu_grass84|-re."
 
 #: ../../build/doc/quickstart/grass_quickstart.rst:38
 msgid ""
