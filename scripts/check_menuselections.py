@@ -2,7 +2,7 @@
 # Copyright (c) 2026 OSGeoLive Developers
 """Compare menu name substitutions between the docs and menuselections.conf.
 
-The docs use substitutions such as ``|menu_grass82|``. Each one must be
+The docs use substitutions such as ``|menu_grass84|``. Each one must be
 defined in ``menuselections.conf`` or the Sphinx build fails.
 
 This tool only reports the differences. It never changes any file.

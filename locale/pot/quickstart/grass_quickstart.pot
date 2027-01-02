@@ -33,7 +33,7 @@ msgid "Start GRASS"
 msgstr ""
 
 #: ../../build/doc/quickstart/grass_quickstart.rst:37
-msgid "Click on |menu_grass82|."
+msgid "Click on |menu_grass84|."
 msgstr ""
 
 #: ../../build/doc/quickstart/grass_quickstart.rst:38
