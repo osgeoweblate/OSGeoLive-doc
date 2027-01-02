@@ -335,6 +335,7 @@ rst_epilog="""
 .. |SUPPORT| replace:: `OSGeo service providers <https://www.osgeo.org/service-providers>`__
 .. |CC BY 3.0| replace:: `CC BY 3.0 <https://creativecommons.org/licenses/by/3.0/>`__
 .. |CC BY-SA 3.0| replace:: `Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0) <https://creativecommons.org/licenses/by-sa/3.0/>`__
+.. |menu_mapnik| replace:: :menuselection:`Geospatial --> Spatial Tools --> mapnik(TBD)`
 @PROJECT_menuselections@
 
 
